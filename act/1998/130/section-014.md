@@ -1,0 +1,2 @@
+# s. 14
+14. ( 1) The Appeal Board must(u) hear and determine any question of law referred to it in terms of this Act; (b) hear and determine any appeal lodged in terms of this Act; (c) advise the Minister or Standing Committee regarding any matter which the Minister or Standing Committee refers to the Appeal Board. (2) The Appeal Board may determine its own practice and make its own rules. (3) Rules made under subsection (2) must be published in the Gnzette. Meetings of Standing Committee and Appeal Board

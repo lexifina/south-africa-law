@@ -1,0 +1,2 @@
+# s. 6
+6. (1) This Act must be interpreted and applied with due regard to(a) the Convention Relating to the Status of Refugees (UN, 195 I); (b) the Protocol Relating to the Status of Refugees (UN, 1967); (c) the OAU Convention Governing the Specific Aspects of Refugee Problems in Africa (OAU, 1969); (d) the Universal Declaration of Human Rights (UN, 1948); and (e) any other relevant convention or international agreement to which the Republic is or becomes a party. (2) The Minister is responsible for the administration of this Act. Delegation of powers and duties
