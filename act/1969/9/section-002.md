@@ -1,0 +1,6 @@
+# s. 2
+2. The provisions of this Act and any amendment thereof
+shall apply also in the territory of South-West Africa, including
+that portion of the said territory known as the Eastern Caprivi
+Zipfel and referred to in section 38 (5) of the South-West Africa
+Constitution Act, 1968 (Act No. 39 of 1968).

@@ -1,0 +1,17 @@
+# s. 1
+1. (I) When in any action, the cause of which arose after the
+commencement of this Act, damages are assessed for loss of
+support as a result of a person's death, no insurance money,
+pension or benefit which has been or will or may be paid as a
+result of the death, shall be taken into account.
+(2) For the purposes of subsection (1}-
+(i) "benefit" means any payment by a friendly society or
+trade union for the relief or maintenance of a member's
+dependants; (iii)
+(ii) "insurance money" includes a refund of premiums and
+any payment of interest on such premiums; (ii)
+(iii) "pension" includes a refund of contributions and any
+payment of interest on such contributions, and also
+any payment of a gratuity or other lump sum by a
+pension or provident fund or by an employer in respect
+of a person's employment. (i)
