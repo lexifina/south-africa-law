@@ -1,0 +1,7 @@
+# s. 5
+5. Any person who wilfully interrupts the proceedings of a
+commission or who wilfully hinders or obstructs a commission
+in the performance of its functions shall be guilty of an offence
+and liable on conviction to a fine not exceeding fifty pounds
+or to imprisonment for a period not exceeding six months or
+to both such fine and imprisonment.
