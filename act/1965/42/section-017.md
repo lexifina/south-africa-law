@@ -1,0 +1,6 @@
+# s. 17
+17. If not recorded by the arbitration tribunal itself, the oral
+evidence of witnesses shall be recorded in such manner and to
+such extent as the parties to the reference may agree or, failing
+such agreement, as the arbitration tribunal may from time to
+time direct after consultation with the parties.
