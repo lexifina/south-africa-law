@@ -1,0 +1,7 @@
+# s. 5
+5. A person who attests the execution of any will or who
+signs a will in the presence and by direction of the testator or
+the person who is the spouse of such person at the time of
+attestation or signing of the will or any person claiming under
+such person or his spouse, shall be incapable of taking any
+benefit whatsoever under that will.
