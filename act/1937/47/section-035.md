@@ -1,0 +1,7 @@
+# s. 35
+35. Any person who is, by virtue of more than one title
+deed, the owner of undivided shares in one or more than one
+piece of land may, subject to the provisions of section thirtyseven, obtain a certificate of registered title in respect of his
+aggregate share in the land: Provided that if there are two
+or more pieces of land the several pieces of land or shares
+therein shall be described in separate paragraphs.
