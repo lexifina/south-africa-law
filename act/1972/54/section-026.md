@@ -1,0 +1,9 @@
+# s. 26
+26. A defect in the form of a notice, order, certificate, report Defect in form .
+or other document issued, made or furnished in terms of this not to invalidate.
+Act shall not invalidate any administrative proceedings to
+which such notice, order, certificate, report or other document
+relates or be a ground for exception in legal proceedings,
+provided the requirements for such a notice, order, certificate,
+report· or other document are substantially complied with and
+its meaning is clear.
