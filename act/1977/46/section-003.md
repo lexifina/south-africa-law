@@ -1,0 +1,3 @@
+# s. 3
+3. This Act shall apply also in the territory of South West
+Africa, including the Eastern Caprivi Zipfel.
