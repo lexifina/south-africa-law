@@ -1,0 +1,48 @@
+# s. 6
+6. (1) Within twelve months after the registration under this Allocation ?f
+Act of a pension fun~ the business wher~of is ~r ha~ been .carried blri~l~sab~t~!;n on by any undertakmg as part of or m conJunctiOn With any pension fund
+other business in which that undertaking is or has been engaged, organization and
+the person having control of the business of that undertaking oth~r associated
+shall submit to the registrar proposals as to the apportionment busmess.
+of the assets, rights, liabilities and obligations of that undertaking between the fund and such other business.
+(2) If the proposals mentioned in sub-section (l) are not
+received within the period specified in that sub-section the
+registrar shall prepare proposals for the apportionment of
+the assets, rights, liabilities and obligations of that undertaking
+between the fund and such other business in such a manner
+as he may with due regard to all the circumstances consider
+equitable.
+(3) The registrar may for the purpose of preparing any
+proposals under sub-section (2), require any person having
+control of the undertaking in question, to lodge with him,
+within such period as he may specify, any information relating
+to the business or any part of the business which is or has been
+carried on by that undertaking, including the business of such
+pension fund, together with such reports by a valuator or (at
+the discretion of the registrar) by the auditor of that undertaking, as the registrar may direct.
+( 4) As soon as practicable after having received any proposals
+under sub-section (1) or after having prepared any proposals
+as provided in sub-section (2), the registrar shall transmit a
+copy thereof to the principal officer of the fund and publish
+at the expense of the fund in the Gazette and in at least one
+English and one Afrikaans newspaper circulating in the district
+in which the head office of the undertaking is situate, a notice-
+( a) indicating that such apportionment is contemplated;
+(b) stating the place or places where copies of the proposals
+in question will be available for inspection by interested
+persons for a period of thirty days from a date specified
+in the notice; and
+(c) calling upon interested persons to submit to the registrar whatever representations they may deem necessary
+within the said period of thirty days.
+(5) Upon the expiration of the period mentioned in paragraph (c) of sub-section (4), the registrar shall proceed to
+consider any written representations lodged with him in pursuance of the relevant notice and 'lny oral representations
+which any person who lodged such written representations
+or the person having control of the business of the undertaking
+may desire to submit to him, and shall thereafter approve of
+the proposals in question as drafted or with such modifications
+as he may deem necessary.
+(6) A decision made by the registrar under sub-section (5)
+shall be binding upon all persons affected thereby.
+CHAPTER III.
+MANNER OF AD~!IKISTRATION AND POWERS OF REGISTERED
+FUNDS.
