@@ -1,0 +1,15 @@
+# s. 15
+IO
+
+15. (1) The National Centre must, subjectto other provisions of this Act, do all that is necessary to achieve its objective set out in section 9, and. for this purposeas ( a ) must specialise in issues concerning disasters and disaster management; (6) must monitor whether organs of state and statutory functionaries comply with this Act and the national disaster management framework and must monitor progress with post-disaster recovery and rehabilitation; ( c ) must act as a repository of. and conduit for, information concerning disasters, impending disasters and disaster management; (dl may act as an advisory and consultative body on issues concerning disasters and disaster management 1.0(i) organs of state and statutory functionaries; (ii) the private sector and non-governmental organisations; (iii) communities and individuals; and (iv) other governments and institutions in southern Africa: ( e ) must make recommendations regarding the funding of disaster management and initiate and facilitate efforts to make such funding available; cf, must makerecommendationsto anyrelevantorgan of state or statutory functionary(i) on draft legislation affecting this Act, the national disaster management framework or any other disaster managementissue; (ii) on the alignment of national, provincial or municipal legislation with this Act and the national disaster management framework; or (iii) in the event of a national disaster, on whether a national state of disaster should be declared in terms of section 27; (g) must promote the recruitment, trainingandparticipation of volunteers in disaster management; (11) must promote disaster management capacity building, training and education throughout the Republic, including in schools, and, to the extent that it may be appropriate, in other southt:m African states; (ij must promote research into all aspects of disaster management; ( j ) may assist in theimplementation of legislation referred to in section 2( 1 )(b)to the extent required by the administrator of such legislation and approved by the Minister; and ( k ) may exercise any other powers conferred on it, and must perform any other duties assigned to it in terms of this Act. ( 2 ) The National Centre may(a) engage inanylawfulactivity,whether aloneor togetherwithany other organisation in the Republic or elsewhere, aimed at promoting the effective exercise of its powers or theeffective performance of its duties; (b) exchange information relevant to disaster management institutions with performing functions similar to thoseof the National Centre in the Republic and elsewhere. (3) The National Centre must exercise its powers andperform its duties( a ) within the national disaster management framework; (b) subject to the directions of the Minister;
+
+No. 24252
+
+I5 JASU.ARY 200.7
+
+(c) in accordance with the administrative instructions of the Director-General of
+
+the Department; and
+( d ) subject to the Public Finance Management Act, 1999 (Act No. 1 of 1999).
+
+(4) The National Centre must liaise and co-ordinate its activities with the provincial and municipal disaster management centres.
