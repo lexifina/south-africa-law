@@ -1,0 +1,10 @@
+# s. 10
+10. (I) The Secretary may in writing appoint any person he
+may deem fit, as an analyst in respect of Group I and Group II
+hazardous substances to analyse or examine samples of any
+substance for the purposes of this Act.
+(2) An analyst shall, for the purpose of analysing or examining
+any ·such sample or reporting the result, employ or use such
+methods or forms or complete such certificates or reports· as
+may be prescribed, and shall be vested with such other powers,
+duties or functions as may be prescribed.
