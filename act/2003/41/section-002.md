@@ -1,0 +1,4 @@
+# s. 2
+CHAPTER 2
+TRADITIONAL COMMUNITIES AND TRADITIONAL COUNCILS
+2. Recognition of traditional communities
