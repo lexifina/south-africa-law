@@ -1,0 +1,7 @@
+# s. 31
+31. The registrar may address enqumes to any registered Enquiries.
+society in relation to any matter connected with its business or
+transactions, and it shall be the duty of the society to reply in
+writing thereto within a period of thirty days as from the date
+upon which the registrar addressed the enquiry to it or within
+such further period as the registrar may allow.

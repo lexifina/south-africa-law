@@ -1,0 +1,8 @@
+# s. 12
+12. No registered society shall carry on any business other Business wh!ch
+than the business connected with the objects for which a friendly may be earned on.
+society may be established as set out in section two: Provided
+that the registrar may approve of a society carrying on such other
+business on such conditions and for such period as he may
+determine if the registrar is satisfied that this is necessary in
+order to safeguard an investment made by the society.
