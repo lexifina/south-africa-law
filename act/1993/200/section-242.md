@@ -1,0 +1,7 @@
+# s. 242
+Rationalisation of court structures
+(1) All jurisdictional areas and court structures appropriate thereto existing immediately before the commencement of this Constitution, shall as soon as possible after such commencement be rationalised in accordance with an Act of Parliament with a view to establishing the jurisdictional areas and court structures contemplated in Chapter 7.
+(2) The rationalisation of the jurisdictional areas and court structures referred to in subsection (1) shall be the responsibility of the national government after consultation with the Judicial Service Commission.
+(3) The rationalisation contemplated in subsection (1) includes-
+(a) the amendment, repeal or replacement of any law regulating the establishment, functions, jurisdiction and other matters relating to a court referred to in section 241 (1), or of any law referred to in section 241 (2), or of any law which deals with any of the aforegoing matters in a consequential manner: Provided that if a law referred to in section 241 (2) is repealed, provision shall be made for the application of any law of general application regulating the service of judicial officers or any class of judicial officers, to the judicial officers or class of judicial officers affected by such repeal; and
+(b) measures relating to the transfer or secondment of judicial officers, or the allocation of property, including court and administrative records, in order to establish the said jurisdictional areas or court structures.

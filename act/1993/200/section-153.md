@@ -1,0 +1,6 @@
+# s. 153
+Accountability of members of Executive Councils
+(1) A member of an Executive Council of a province shall be accountable individually both to the Premier and the provincial legislature of the province for the administration of the portfolio allocated to him or her, and all members of an Executive Council shall correspondingly be accountable collectively for the performance of the functions of the provincial government and for its policies.
+(2) A member of an Executive Council shall administer his or her portfolio in accordance with the policy determined by the Executive Council.
+(3) If a member of an Executive Council of a province fails to administer his or her portfolio in accordance with the policy of the Executive Council, the Premier of the province may require the member concerned to bring the administration of the portfolio into conformity with such policy.
+(4) If the member concerned fails to comply with a requirement of the Premier under subsection (3), the Premier may, after consultation with the member, and if the member is not a member of the Premier's party, or is not the leader of a participating party, also after consultation with the leader of such member's party, remove the member from office.

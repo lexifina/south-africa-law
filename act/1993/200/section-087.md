@@ -1,0 +1,3 @@
+# s. 87
+Removal from office of President or Executive Deputy President
+The President or an Executive Deputy President shall cease to hold office on a resolution adopted at a joint sitting of the National Assembly and the Senate by a majority of at least two-thirds of the total number of members of the Houses and impeaching the President or such Executive Deputy President on the ground of a serious violation of this Constitution or the other laws of the Republic, or of misconduct or inability rendering him or her unfit to exercise and perform his or her powers and functions in accordance with section 81 or 84 (4) , as the case may be.

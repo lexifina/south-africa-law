@@ -1,0 +1,5 @@
+# s. 35
+Interpretation
+(1) In interpreting the provisions of this Chapter a court of law shall promote the values which underlie an open and democratic society based on freedom and equality and shall, where applicable, have regard to public international law applicable to the protection of the rights entrenched in this Chapter, and may have regard to comparable foreign case law.
+(2) No law which limits any of the rights entrenched in this Chapter, shall be constitutionally invalid solely by reason of the fact that the wording used prima facie exceeds the limits imposed in this Chapter, provided such a law is reasonably capable of a more restricted interpretation which does not exceed such limits, in which event such law shall be construed as having a meaning in accordance with the said more restricted interpretation.
+(3) In the interpretation of any law and the application and development of the common law and customary law, a court shall have due regard to the spirit, purport and objects of this Chapter.

@@ -1,0 +1,7 @@
+# s. 161
+Development of provincial constitutional dispensation
+(1) The development of a system of provincial government shall receive the priority attention of the Constitutional Assembly, and in this regard it shall take into consideration any recommendations of the Commission on Provincial Government and any comments thereon by the respective provincial governments.
+(2) Any recommendations of the Commission to the Constitutional Assembly shall include draft provisions for inclusion in the new constitutional text in so far as they relate to matters falling within the ambit of the Commission's object in terms of section 164.
+(3) The Constitutional Assembly shall deal with such draft provisions in the same manner as it is required in terms of this Constitution to deal with other constitutional proposals.
+(4) Draft provisions recommended by the Commission which are not adopted by the Constitutional Assembly shall lapse, except if the Constitutional Assembly by resolution of a majority of the members present and voting refers the recommended provisions back to the Commission for further consideration.
+(5) Draft provisions referred back to the Commission may again be presented to the Constitutional Assembly, provided that if amended in one or more substantive respects, the provisions of this section regarding the acceptance, rejection or referral of the recommendations of the Commission shall apply mutatis mutandis.

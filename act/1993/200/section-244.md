@@ -1,0 +1,7 @@
+# s. 244
+Transitional arrangements: Auditor-General
+(1) A person who immediately before the commencement of this Constitution was-
+(a) the Auditor-General in terms of the Auditor-General Act, 1989 (Act 52 of 1989), shall continue in office subject to section 191 and the laws applicable to such office;
+(b) employed in terms of the Audit Arrangements Act, 1992 (Act 122 of 1992), shall continue in such employment subject to and in accordance with this Constitution, the said Act and any other applicable law regulating such employment; and
+(c) the auditor-general of any area which forms part of the national territory (other than the Auditor-General referred to in paragraph (a)), shall continue in such office or employment in accordance with the laws regulating such office or employment, until such office of auditor-general is abolished by law: Provided that any such auditor-general shall be eligible for appointment under section 194: Provided further that should such a person not be appointed, he or she shall have the right to retire and if he or she so retires he or she shall be entitled to such pension as he or she would have been entitled to under the pensions law applicable to him or her if he or she had been compelled to retire from the public service owing to the abolition of his or her post.
+(2) For the purpose of subsection (1), the persons referred to in that subsection shall not be dealt with less favourably than an officer or employee in a public service.

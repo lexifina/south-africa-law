@@ -1,0 +1,12 @@
+# s. 238
+Transitional arrangements: Public service commissions
+(1) A public service commission established for a public service referred to in section 236 (1) shall, subject to subsections(3) and (4), after the commencement of this Constitution continue to function as such in accordance with the laws applicable to it.
+(2)
+(a) A person who immediately before the commencement of this Constitution was the chairperson or member of a public service commission referred to in subsection (1) shall, subject to subsections (3) and (4) and section 237, after such commencement, continue in office in accordance with the laws regulating his or her appointment.
+(b) Section 236 (3), (4) and (5) shall apply mutatis mutandis in respect of a person referred to in paragraph (a) of this subsection.
+(3) The Commission for Administration established by the Commission for Administration Act, 1984 (Act 65 of 1984), shall cease to exist upon the appointment of the members of the Public Service Commission referred to in section 209: Provided that a person who immediately before such appointment held office as the chairperson or a member of the Commission for Administration shall be entitled to be appointed as a member of the Public Service Commission.
+(4) A public service commission, other than the Commission for Administration referred to in subsection (3), which continues to perform its functions in any part of the national territory, shall mutatis mutandis be subject to rationalisation under section 237 and shall cease to exist to the extent that it is superseded by the establishment of a provincial service commission contemplated in section 213 or otherwise rationalised or abolished under section 237.
+(5) If-
+(a)the chairperson or a member referred to in the proviso to subsection (3) elects not to be appointed to the Public Service Commission; or
+(b)the chairperson or a member of a public service commission referred to in subsection (4), is not upon the abolition of such public service commission appointed to any provincial service commission, the period of office for which such a chairperson or member has been appointed shall for the purpose of any applicable law regulating retirement benefits, be deemed to have been completed.
+(6) Any reference in any law to the Commission for Administration referred to in subsection (3), shall be deemed to be a reference to the Public Service Commission.

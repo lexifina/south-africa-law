@@ -1,0 +1,6 @@
+# s. 135
+Powers, privileges and immunities of provincial legislatures and benefits of members
+(1) A provincial legislature shall have full power to control, regulate and dispose of its internal affairs and shall have all such other powers, privileges and immunities as may, subject to this Constitution, be prescribed by a law of such legislature.
+(2) Subject to the rules and orders of a provincial legislature there shall be freedom of speech and debate in or before such legislature and any committee thereof, and such freedom shall not be impeached or questioned in any court.
+(3) A member of a provincial legislature shall not be liable to any civil or criminal proceedings, arrest, imprisonment or damages by reason of anything which he or she has said, produced or submitted in or before or to such legislature or any committee thereof or by reason of anything which may have been revealed as a result of what he or she has said, produced or submitted in or before or to such legislature or any committee thereof.
+(4) There shall, subject to section 207 (2), be paid out of and as a charge on the Provincial Revenue Fund of a province to a member of the legislature of that province such remuneration and allowances as may be prescribed by or determined under a law of the provincial legislature. [Sub-s. (4) substituted by s. 10 of Act 13 of 1994.]

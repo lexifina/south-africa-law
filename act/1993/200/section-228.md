@@ -1,0 +1,15 @@
+# s. 228
+Accountability
+(1) The Minister responsible for defence shall be accountable to Parliament for the National Defence Force.
+(2) Parliament shall annually approve a budget for the defence of the Republic.
+(3)
+(a) A joint standing committee of Parliament on defence shall be established, consisting of members of all political parties holding more than 10 seats in the National Assembly and willing to participate in the committee.
+(b) The total membership of the committee shall be as determined by or under the rules and orders.
+(c) Such a party shall be entitled to designate a member or members on the committee in accordance with the principle of proportional representation and as determined in accordance with the following formula:
+(i)A quota of seats per member of the committee shall be determined by dividing the total number of seats in the National Assembly held jointly by all the parties referred to in paragraph (a) by the total number of members of the committee plus one.
+(ii)The result, disregarding third and subsequent decimals, if any, shall be the quota of seats per member.
+(iii)The number of members that a participating party shall be entitled to designate on the committee, shall be determined by dividing the total number of seats held by such party in the National Assembly by the quota referred to in subparagraph (ii).
+(iv)The result shall, subject to subparagraph (v), indicate the number of members that such party is entitled to designate on the committee.
+(v)Where the application of the above formula yields a surplus not absorbed by the number of members allocated to a party, such surplus shall compete with other similar surpluses accruing to another party or parties, and any member or members which remain unallocated shall be allocated to the party or parties concerned in sequence of the highest surplus. (d) The committee shall be competent to investigate and make recommendations regarding the budget functioning, organisation, armaments, policy, morale and state of preparedness of the National Defence Force and to perform such other functions relating to parliamentary supervision of the Force as may be prescribed by law.
+(4) (a) The President shall, when the National Defence Force is employed for service referred to in section 227 (1) (a), (b) or (e), forthwith inform Parliament of the reasons for such employment. (b) If, in the case of such an employment referred to in section 227 (1) (a) or (b), Parliament is not sitting, the President shall summon the joint standing committee referred to in subsection (3) to meet expeditiously, but not later than 14 days after the commencement of such employment, and shall inform the committee of the reasons for such employment.
+(5) Parliament may by resolution terminate any employment referred to in section 227 (1) (a), (b) or (e), but such termination of employment shall not affect the validity of anything done in terms of such employment up to the date of such termination, or any right, privilege, obligation or liability acquired, accrued or incurred as at the said date under and by virtue of such employment.

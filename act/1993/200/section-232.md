@@ -1,0 +1,21 @@
+# s. 232
+Interpretation
+(1) Unless it is inconsistent with the context or clearly inappropriate, a reference in a law referred to in section 229-
+(a)to the Republic or to any territory which after the commencement of this Constitution forms part of the national territory-
+(i)as a constitutional institution, shall be construed as a reference to the Republic referred to in section 1; or
+(ii)as a territorial area, shall be construed as a reference to that part of the national territory in which the law in question was in force immediately before such commencement, unless such law is applied by a law of a competent authority to the whole or any part of the national territory;
+(b)to a Parliament, House of a Parliament or legislative assembly or body of any territory which after the commencement of this Constitution forms part of the national territory, shall-
+(i)if the administration of such a law is allocated in terms of this Constitution to the national government, be construed as a reference to Parliament referred to in section 36; or
+(ii)if the administration of such law is allocated or assigned in terms of this Constitution to a government of a province, be construed as a reference to the provincial legislature of that province;
+(c)to a State President, Chief Minister, Administrator or other chief executive, Cabinet, Ministers' Council or executive council of any territory which after the commencement of this Constitution forms part of the national territory, shall-
+(i)if the administration of such law is allocated in terms of this Constitution to the national government, be construed as a reference to the President acting in accordance with this Constitution; or
+(ii)if the administration of such law is allocated or assigned in terms of this Constitution to a government of a province, be construed as a reference to the Premier of such province acting in terms of this Constitution;
+(d)to an official language or to both official languages, shall be construed, with due regard to section 3, as a reference to any of the official South African languages under this Constitution.
+(2)
+(a) Any reference in this Constitution to any particular law shall be construed as a reference to that law as it exists from time to time after any amendment or replacement thereof by a competent authority.
+(b) An amendment, replacement or repeal of a law referred to in paragraph (a), shall for the purposes of section 62 not be considered to be an amendment of this Constitution, and any such amendment, replacement or repeal of a law shall for its validity be dependent on its consistency with this Constitution in terms of section 4 (1).
+(3) No law shall be constitutionally invalid solely by reason of the fact that the wording used is prima facie capable of an interpretation which is inconsistent with a provision of this Constitution, provided such a law is reasonably capable of a more restricted interpretation which is not inconsistent with any such provision, in which event such law shall be construed as having a meaning in accordance with the said more restricted interpretation.
+(4) In interpreting this Constitution a provision in any Schedule, including the provision under the heading 'National Unity and Reconciliation', to this Constitution shall not by reason only of the fact that it is contained in a Schedule, have a lesser status than any other provision of this Constitution which is not contained in a Schedule, and such provision shall for all purposes be deemed to form part of the substance of this Constitution.
+(5)
+(a) Notwithstanding the provisions of the Independent Electoral Commission Act, 1993 (Act 150 of 1993),the President may at any time after the dissolution of the Independent Electoral Commission in terms of section 9 of that Act, by proclamation in the Gazette, reconvene the Commission for the purposes of a referendum or election referred to in section 124.
+(b) If any person who before its dissolution was a member of the Commission, cannot or is unwilling to serve as a member after it has been reconvened under paragraph (a), Parliament may, by resolution adopted at a joint sitting of the National Assembly and the Senate by a majority of at least two-thirds of the total number of members of both Houses, appoint any suitably qualified person to replace any such member.

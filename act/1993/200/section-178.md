@@ -1,0 +1,5 @@
+# s. 178
+Administration and finance
+(1)A local government shall ensure that its administration is based on sound principles of public administration, good government and public accountability so as to render efficient services to the persons within its area of jurisdiction and effective administration of its affairs.
+(2) A local government shall, subject to such conditions as may be prescribed by law of a competent legislature after taking into consideration any recommendations of the Financial and Fiscal Commission, be competent to levy and recover such property rates, levies, fees, taxes and tariffs as may be necessary to exercise its powers and perform its functions: Provided that within each local government such rates, levies, fees, taxes and tariffs shall be based on a uniform structure for its area of jurisdiction.
+(3) A local government shall be entitled to an equitable allocation by the provincial government of funds, and the Financial and Fiscal Commission shall make recommendations regarding criteria for such allocations, taking into account the different categories of local government referred to in section 174(2).

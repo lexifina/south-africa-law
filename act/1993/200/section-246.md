@@ -1,0 +1,3 @@
+# s. 246
+Transitional arrangements: Pension of political office-bearers
+The right of any person in terms of any law which at the commencement of this Constitution provides for the payment of pensions from the exchequer or from any pension fund or arrangement to which the state contributes or has contributed, to or in respect of political office-bearers or former political office-bearers (including members and former members of Parliament and of any other legislative assembly which exercised legislative powers in respect of any area which forms part of the national territory) shall continue and shall not be diminished: Provided that those who have already received benefits that were due to them shall not benefit again by reason of the provisions of this section.

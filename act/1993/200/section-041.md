@@ -1,0 +1,12 @@
+# s. 41
+Speaker and Deputy Speaker of National Assembly
+(1) At its first sitting after it has been convened under section 46 (2), and after the election of the President, the National Assembly, with the Chief Justice or a judge of the Supreme Court designated by him or her acting as the chairperson, shall elect one of its members to be the Speaker, and shall thereafter elect another of its members to be the Deputy Speaker.
+(2) The provisions of Schedule 5 shall apply mutatis mutandis to the election of the Speaker and the Deputy Speaker.
+(3) The Speaker shall be vested with all powers and functions assigned to him or her by this Constitution, an Act of Parliament and the rules and orders.
+(4) If the Speaker is absent or for any reason unable to exercise or perform the powers or functions vested in the office of Speaker, or when the office of Speaker is vacant, the Deputy Speaker shall act as Speaker during the Speaker's absence or inability or until a Speaker is elected.
+(5) If any of the circumstances described in subsection (4) applies with reference to both the Speaker and the Deputy Speaker, a member of the National Assembly designated in terms of the rules and orders shall act as Speaker while the said circumstances prevail.
+(6) The Deputy Speaker or the member designated under subsection (5), while acting as Speaker, may exercise the powers and shall perform the functions vested in the office of Speaker.
+(7) The Speaker, the Deputy Speaker or any other member of the National Assembly designated for that purpose in terms of the rules and orders, shall preside over sittings of the National Assembly.
+(8) While presiding at a sitting of the National Assembly, the Speaker, Deputy Speaker or other member presiding shall not have a deliberative vote, but shall have and exercise a casting vote in the case of an equality of votes.
+(9) The Speaker or Deputy Speaker shall vacate his or her office if he or she ceases to be a member of the National Assembly, and may be removed from office by resolution of the National Assembly, and may resign by lodging his or her resignation in writing with the Secretary to Parliament.
+(10) If the office of Speaker or Deputy Speaker becomes vacant, the National Assembly, under the chairpersonship of the Chief Justice or a judge as provided in subsection (1), shall elect a member to fill the vacancy: Provided that the Speaker shall in such event preside at the election of the Deputy Speaker.
