@@ -1,0 +1,20 @@
+# s. 21
+21. (I) A receipt given for or in respect of any fixed deposit
+for a definite period which provides that the deposit will be
+automatically renewed if notice of withdrawal is not given by
+the depositor, shall be stamped for . such period · and an additional period of twelve months. · · _
+· (2) A receipt given for or in respect of any fixed deposit for
+an indefinite period, which is withdrawable after the expiration
+of a period of notice equal to at least eighty-nine days, shall for
+the purposes of duty be deemed to be a fixed deposit receipt for
+a period of twenty-four months . . .
+Leases of
+immovable
+property.
+GOVERNMENT GAZETIE EXTRAORDINARY, 5TH JULY, 1968
+(3) Any instrument extending the period of a fixed deposit
+for a further definite period or an indefinite period terminable
+after the expiration of a period of notice equal to at least
+eighty-nine days, shall for the purposes of duty be deemed to be
+a fixed deposit receipt for such further definite period or an
+indefinite period, as the case may be, and shall be stamped accordingly. ·
