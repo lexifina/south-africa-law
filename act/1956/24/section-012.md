@@ -1,0 +1,36 @@
+# s. 12
+12. (I) A registered fund may, in the manner directed by its Amendment of
+rules, alter or rescind any rule or make any additional rule, but rules.
+no such alteration, rescission or addition shall be valid-
+(a) if it purports to affect any right of a creditor of the
+fund, other than as a member or shareholder thereof;
+or
+(b) unless it has been approved by the registrar and registered as provided in sub-section (4).
+(2) Within one month from the date of the passing of a
+resolution for the alteration or rescission of any rule or for the
+adoption of any additional rule, a copy of such resolution shall
+be transmitted by the principal officer to the registrar, together
+with a certificate signed by the person managing the business
+of the fund to the effect that such resolution has been adopted
+in accordance with the provisions of the rules of the fund.
+(3) If any such alteration, rescission or addition affects the
+financial position of the fund, the principal officer shall also
+transmit to the registrar a certificate by a valuator as to its
+financial soundness or, if no valuator has been employed, such
+information regarding its financial soundness as the fund may
+possess.
+(4) If the registrar finds that any such alteration, rescission
+or addition is not inconsistent with this Act, and is satisfied
+that it is financially sound, he shall register the alteration,
+rescission or addition and return a copy of the resolution to the
+principal officer with the date of registration endorsed thereon,
+and such alteration, rescission or addition, as the case may be,
+shall take effect as from the date determined by the fund concerned or, if no date has been so determined, as from the said
+date of registration.
+(5) A registered fund may at any time consolidate its rules,
+and in such event the principal officer shall forward to the registrar a copy of such consolidated rules and if the registrar is
+satisfied that the consolidated rules are not substantially different from the existing rules of the fund, he shall register such
+consolidated rules and return a copy thereof to the principal
+officer with the date of registration endorsed thereon, and such
+consolidated rules shall thereupon take effect from the date of
+registration thereof.
