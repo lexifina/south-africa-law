@@ -1,0 +1,14 @@
+# s. 2
+2. The Minister may, as often as in his opinion there is a Establishment
+possibility of war damage arising, establish a fund, to be known of Wdar Damage
+as the War Damage Fund, which shall be a juristic person and Fun ·
+shall be credited with-
+(a) premiums received in respect of contracts for insurance
+entered into, and guarantees issued, in terms of the
+provisions of section 3;
+(b) money appropriated for this purpose by Parliament
+or any other legislative authority in the Republic or
+in the territory of South West Africa;
+(c) interest received from the investment of money at the
+disposal of the fund; and'
+(d) money accruing to the fund from any other source.
