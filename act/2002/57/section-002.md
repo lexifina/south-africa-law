@@ -1,0 +1,5 @@
+# s. 2
+Application of Act
+2. (1 ) This Act does not apply toanoccurrence falling within thedefinition of “disaster” in section 1( n ) if, and from the date on which, a state of emergency is declared to deal with that occurrence in terms of the State of Emergency Act. 1997 (Act No. 64 of 1997): or ibl to the extent that that occurrence canbe dealt with effectively in terms of other national legislation(i) aimed at reducing the risk, addressing and the consequences. of occurrences of that nature; and (ii) identified by the Minister by notice in the Gazette. ( 2 ) The Minister may. in consultationwith Cabinet membersresponsible for the administration of national legislation referredto in subsection (1)lb). issue guidelines on the application of that subsection. (3) Where provinciallegislationregulatingdisastermanagement in a province is inconsistent with this Act. this Act prevails over the provincial legislation subject to Constitution. of the section 146
+
+Administration of Act 3. This Act is administered by a Cabinet member designatedby the President. CHAPTER 2 INTERGOVERNMENTAL STRUCTURES AND POLICY FRAMEWORK Intergovernmental Committee on Disaster Management

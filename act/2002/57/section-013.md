@@ -1,0 +1,3 @@
+# s. 13
+Staff
+13. (1) The staff of the National Centre consists of(a) the Head of the National Centre; and (b) persons in the service of the Department designated by the Director-General 30 of the Department to perform the duties of the National Centre. (2) An employee of an organ of state or other organisation may be seconded to the National Centre by agreement between the Director-General of the Department and that organ of state or organisation. ( 3 ) Persons seconded to the National Centre perform their functions of office subject 35 to the control and direction of the Head of the National Centre.
