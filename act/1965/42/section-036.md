@@ -1,0 +1,5 @@
+# s. 36
+36. An order made or opinion given by the court under this
+Act may be made or given on such terms as to costs, including
+costs against an arbitrator or umpire, as the court considers just.
+MISCFLLANEOUS PROVISIONS.
