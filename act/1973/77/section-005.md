@@ -1,0 +1,4 @@
+# s. 5
+5. Subject to the control of the Minister, this Act shall be
+administered by the director and by inspectors and examiners
+who shall perform their duties under the control of the director.

@@ -1,0 +1,30 @@
+# s. 14
+14. (1) Any inspector or examiner referred to in section 13 (1),
+or any policeman, who examined any goods or who inspected
+or examined or caused to be verified or tested any measuring
+instrument and who found that such goods or measuring
+instrument did not comply with the requirements of this Act,
+may order the person in whose possession or on whose premises
+such goods or measuring instrument were found, or the agent
+·or employee of such person, to withdraw the whole, or any part,
+of such goods forthwith from sale or . to withdraw any such
+measuring instrument forthwith from further use or to take such
+other steps as may be deemed necessary by such inspector,
+examiner or· policeman for the protection of prospective purchasers or of any other persons concerned.
+Confiscation of
+c:crtain articles.
+Presumptions
+regarding use and
+possession of
+c:crtain measuring
+instruments and
+determination of
+quantities of
+goods.
+Contents of c:ertaiD
+affidavits dccmcd
+to be prima facie proof.
+GOVERNMENT GAZE'ITE, 6rn JULY, 1973
+TRADE METROLOGY ACT, 1973.
+(2) Any person who fails to comply with any order given
+under subsection (1) shall be guilty of an offence. · · ·
