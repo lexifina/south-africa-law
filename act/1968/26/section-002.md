@@ -1,0 +1,40 @@
+# s. 2
+2. (1) The Minister may, subject to the provisions of this P~yment of
+Act, in consultation with the Minister of Finance and out of bhnd personds· 1
+.
+moneys · d b p li t " h pensiOns an o appropnate y ar amen .or t at purpose- allowances and
+(a) pay blind persons' pensions and additional or supple- the making of
+mentary allowances to persons registered in terms of ~ontributions
+section 3, and pay an attendant's allowance to or on m.respect of ,
+behalf of a person to whom such a pension is paid and blmd persons.
+who is in such a physical or mental condition that he
+requires the regular attendance of any person; , (b) make contributions to a welfare organization registered
+under the National Welfare Act, 1965 (Act No. 79
+of 1965), towards the provision or maintenance by
+such organization of hostels, homes, workshops or
+other places for the reception, readjustment, rehabilitation, training or employment of persons who are
+totally or partially blind, or the remuneration of
+persons employed by such organization for the purpose of conducting any such hostel, home, workshop or other place;
+(c) make contributions towards the augmentation of the
+earnings of persons registered under section 3, who are
+employed in any such hostel, home, . workshop or
+other place, or are working in any place approved by
+the Minister;
+(d) make contributions towards the payment of board
+and lodging of persons registered under section 3,
+who are working in a district in which no such hostel,
+home or other place for the reception of persons who
+are totally or partially blind exists;
+(e) make contributions towards the expenditure incurred
+in the training at their homes of persons who are
+totally or partially blind, in so far as such expenditure
+represents the remuneration of persons employed by
+any welfare organization aforesaid, to train such
+persons.
+(2) The provisions of the Apprenticeship Act, 1944 (Act No.
+37 of 1944), the Industrial Conciliation Act, 1956 (Act No. 28
+of 1956), and the Wage Act, 1957 (Act No. 5 of 1957), shall not
+apply to any person registered under section 3 while at work or
+employed in any hostel, home, workshop or other place maintained or controlled by any welfare organization referred to in
+subsection (1) or towards the maintenance of whom periodical
+payments are made by any such organization. ·

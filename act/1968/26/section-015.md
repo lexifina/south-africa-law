@@ -1,0 +1,13 @@
+# s. 15
+15. (1) The Minister may delegate to the Secretary or any Delegation of
+other officer in the department of State of which the Secretary powers.
+is the head, and, with the approval of the Minister in question,
+to any officer in any other department of State, any power
+conferred upon him by this Act, not being a power conferred
+by section 17.
+(2) The Secretary may, with the approval of the Minister, · authorize any officer in the department of State of which he is
+the head to exercise on. his behalf any power conferred upon
+him by this Act and may, with such approval and with the
+approval of the Minister of any other department of State,
+authorize any officer in such other department so to exercise
+any such power.
