@@ -1,0 +1,14 @@
+# s. 20
+20. (1) As from the commencement of this Act, no direction Transitional
+shall in terms of the Soil Conservation Act, 1969 (Act No. 76 provisions.
+of 1969), be declared applicable with reference to land situated
+in a mountain catchment area, and as from the said commence-
+ment land situated in a mountain catchment area shall not be
+declared to be a fire protection area in terms of the last-mentioned Act.
+(2) Any direction or provision of any fire protection scheme
+which has prior to the commencement of this Act been applied
+under the Soil Conservation Act, 1969, with reference to land in
+respect of which any mountain catchment area is declared
+under the provisions of this Act, shall remain in force until
+withdrawn by the Minister.
+No. 2858 13
