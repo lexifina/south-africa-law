@@ -1,0 +1,23 @@
+# s. 52
+52. The amendment of section 11 by the substitution for subsections (2) and (3) of the following subsections, respectively:
+‘‘(2) If any person—
+(a) admits to the [Director-General] Authority that he has
+contravened or failed to comply with any provision of
+this Act, which contravention or failure constitutes an
+offence;
+(b) agrees to abide by the decision of the [Director-General] Authority; and
+(c) deposits with the [Director-General] Authority such
+sum as [that officer] may [require] be required of him,
+but not exceeding the maximum fine which may be imposed upon a conviction for the contravention or failure
+in question,
+the [Director-General] Authority may, after such enquiry as
+[he] it deems necessary, determine the matter summarily and
+may, without legal proceedings, order by way of penalty the
+whole or any part of the said deposit to be forfeited [by way
+of a fine].
+(3) There shall be a right of appeal to the Minister from a
+determination or order by the [Director-General] Authority
+under subsection (2) whereby a [fine] penalty exceeding
+R2 000 is imposed, provided such right is exercised within a
+period of three months from the date of such determination
+or order.’’.
