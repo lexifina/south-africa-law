@@ -1,0 +1,4 @@
+# s. 22
+22. The Minister may make regulations prescribing forms to
+be used for the purposes of this Act and generally for the better
+carrying out of the objects and purposes of this Act.
