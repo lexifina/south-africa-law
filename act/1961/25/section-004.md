@@ -1,0 +1,5 @@
+# s. 4
+4. Every designation of a person as a marriage officer shall
+be by written instrument and the date as from which it shall have
+effect and any limitation to which it is subject shall be specified
+in such instrument.
