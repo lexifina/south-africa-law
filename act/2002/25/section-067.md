@@ -1,0 +1,6 @@
+# s. 67
+Reports
+67. As soon as practicable after the end of every financial year, the Board must submit
+a report on its activities during that year to the Minister who must table that report in
+Parliament.
+Part
