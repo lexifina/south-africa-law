@@ -1,0 +1,3 @@
+# s. 7
+7. Section 10 of the principal Act is hereby repealed.·
+Amendment of section 11 of Act 25 of 1964, as amended by section 6 of Act 80 of 1967 ... .... . .· ,, ....
