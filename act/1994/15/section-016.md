@@ -1,0 +1,93 @@
+# s. 16
+Short title
+16. This Act shall be called the Maritime ~nes Act, 1994.
+GOVERNMENT GAZETI'E,ll NOVEMBER 1994 No. 16083 11
+MARITIME ZONESACf, 1994 Act No. 15, 1994
+No. and year of Act
+vAct No. 87 of 1963 .•. :
+\/'Act No. 98 of 1977
+. Act No. 12 of 1986 (Ciskei) ·
+Act 'No. 129 of 1993
+Schedule 1
+LAWS REPEALED OR AMENDED.
+(Section 15(1))
+Title Extent of repeal or amendment
+Territorial Waters Act, 1963 Repeal of the whole ..
+Territorial Waters Amendment Repeal of the whole
+Act, 1977
+Territorial Waters Act,' 1978
+Marlrie Traffic Act, 198i
+Territorial Waters Act, 1986
+Sea Fishery Act, 1988
+General Law Third Amendment Act, 1993
+RePeal of the whole
+Amendment of section 1 by the
+substitution for the definition
+of "internal waters" of the following definition:
+-.". 'intemal waters' means in·
+ternal waters referred to in
+section 3 of the Maritime
+Zones Act, 1994;". , .
+Repeal of the whole
+Amendment of section 1 by . the
+substitution for the definition
+of "fishing zone" of the following definition:
+" 'fishing zone' means the
+territorial waters of the Re~
+public and the exclusive eco-
+.· nomic zone referred to in
+sections 4 and 7 of the Maritime Zones Act, 1994, re-
+. spectively;".
+Repeal of sectio~s 30. arid 3.1
+MARITIME ZONES ACT, 1994 'Act No. 15, 1994
+. Schedule 3 .
+LIMITS OF THE CoNTINENTAL SHELF OF THE REPUBLIC OF SOUTH AFRICA
+(These co-ordinates are based on the WGS84 Spheroid to an accuracy
+of 10" (arc))
+. ..
+Latitude Longitude LBtltude .
+Longitude Latitude Lonli!tude Latitude Longitude
+South East South . East South East South· East
+• , . • , .. • • • • , . • . . • , .. 0 · I . II 0 ., ,
+MAINLAND 34 51 50 11 13 30 3947 20 27 00 50 34 12 30 38.02 10.
+21 4120 08 16 00' 35 0110 1117 10 39 41 50 27 30 50 34 12 10 38 02
+22 16 40 08 08 50 35 10 10 112050 ' 39 36 10 27 55 10 341140 38 02
+222300 08 07 50 35 13 10 11 21 50 39 26 00 28 29 30 34 00 20 38 1120
+22 31 40 08 06 50 35 18 10 11 22 50 3919 50 28 46 30 33 49 40 38 17
+232300 080520. 35 50 00 .
+11 3110 . 39 13 20 29 06 40 33 49 20 38 17
+23 27 50 080530 .. 3614 00 11 40 10 39 08 40 29 19 50. 33 37 00 38 22
+23 44 30 080540. 36 43 50 1153 50 38 55 50 29 53 30 33 36 30 382220.
+23 46 00 08 05 40 36 46 40 1155 20 38 49 20 30 09 50 33 36 00 382230.
+23 4710 080530. 37 39 30 12 30 40 38 47 00 301540. 33 34 50 38 22
+24 23 00 08 05 00 37 54 30 12 43 50 38 39 50 30 32 00 33 33 40 38 23
+24 53 00 08 07 40 38 11 20 13 00 30 38 29 00 305450. 33 32 20 38 23
+252300 08 09 40 38 26 30 13 17 30 38 29 00 30 55 00 33 06 10 38 27 io
+26 21 50 08 22 10 38 32 20 13 24 30 3815 00 31 20 00 33 06 00 38 27
+26 26 30 08 23 40 39 00 10 14 04 20 38 0610 3134 10 33 05 50 38 2710
+26 54 20 08 27 50 39 06 30 14 14 40 37 52 40 3155 20 . 330540 38 27
+27 21 20 08 3120 . 39 18 00 14 35 50 37 52 40 3l 5530 33 05 30 38 27
+27 28 50 08 32 50 39 37 50 15 20 10. 37 49 30 32 00 30 33 05 20 38 27
+28 13 50 08 45 00 . 395030 15 57 10 37 37 50 32 19 20 33 05 10 38 27.10
+28 19 40 08 46 40 395750. 1615 30 37 34 10 32 24 40 33 05 00 38 27
+28 2610 08 48 30 39 58 50 1617 50 37 15 30 32 50 00 32 50 30 38 25
+28 35 40 08 51 20 40 03 50 16 30 20 37 11 40 32 55 00 32 47 50 38 25
+28 42 50 08 53 30 40 25 20 17 43 10 36 58 40 33 12 30 32 46 00 38 24
+29 11 50 09 0210 40 34 00 18 34 20 35 24 10 3712 20 32 45 50 38 24
+29 17 40 09 04 20 40 37 20 19 00 00 .. 35 18 40 37 19 50 32 42 10 38 24 00
+30 07 00 09 27 50 40 40 30 19 59 30 35 09 30 37 30 00 32 38 30 38 23 00
+30 11 30 09 30 10 40 40 10 2018 30 35 09 20 37 30 10 32 32 50 38 24
+30 l3 00 093050. 40 40 00 2023 50 35 0910 37 30 20 32 08 00 38 28 00
+30 42 00 09 4710 40 38 30 20 46 20 35 08 :So 37 30 40 32 07 50 38 28 00
+31 05 00 100200 40 32 00 2136 20 35 08 30 37 31 00 32 07 40 38 28 00
+31 o6 20 10 02 50 . 40 16 30 22 40 20 35 08 10 37 31 20 320730, 38 28 00
+3116 50 . 10 10 30 40 13 10 225040. 34 52 20 37 44 10 32 07 20 38 28 00
+3150 20 10 3910 40 08 00 230520. 34 47 40 37 46 50 32 07 10 38 28 00
+3153 40 10 42 20 40 05 00 23 24 00 34 40 50 37 50 30 32 07 00 38 27
+31 55 00 . 10 43 40 40 04 50 . 232450 34 27 20 37 55 40 32 06 50 38 27
+3157 30 10 44 30 40 00 50 23 44 40 34 22 50 37 56 50 32 06 40 38 27
+32 30 30 10 56 40 39 59 50 23 49 00 34 22 00 37 57 20 32 06 30 38 27
+32 53 20 10 55 10 39 59 50 23 4910 34 20 30 37 58 10 32 06 20 38 27
+3319 40 10 55 40 40 0130 24 05 50 34 16 00 38 00 20 32 0610 38 27
+33 50 30 10 58 20 40 02 20 252340 34 15 30 38 00 40 32 06 00 38 27
+33 53 10 10 58 50 39 52 00 26 40 20 3414 00 38 01 30 32 05 50 38 27
