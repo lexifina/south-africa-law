@@ -1,0 +1,4 @@
+# s. 40
+Short title and commencement 5
+40. This Act is called the National Road Traffic, Amendment Act, 1999, and comes
+into operation on a date fixed by the President by Proclamation in the Gazette.
