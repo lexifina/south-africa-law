@@ -1,0 +1,11 @@
+# s. 20
+20. (1) An arbitration tribunal may, ontheapplicationofany
+party to the reference and shall,. if the court, on the application
+of any such party. so directs, or if the parties to the reference
+so agree. at any stage before making a final award state any
+question of law arising in the course of the reference in the
+form of a special case for the opinion of the court or for the
+opinion of counsel.
+(2) An opinion referred to in sub-section (I) shall be final and
+not subject to appeal and shall be binding on the arbitration
+tribunal and on the parties to the reference.

@@ -1,0 +1,7 @@
+# s. 39
+39. This Act shall apply to any arbitration in terms of an
+arbitration agreement to which the State is a party, other than
+an arbitration in terms of an arbitration agreement between the
+State and the Government of a foreign country or any under·
+taking _which is wholly owned and controlled by such a
+Government.
