@@ -1,0 +1,8 @@
+# s. 4
+4. All the evidence and addresses heard by a commission
+shall be heard in public: Provided that the chairman of the
+commission may, in his discretion, exclude from the place
+where such evidence is to be given or such address is to be
+delivered any class of persons or all persons whose presence at
+the hearing of such evidence or address is, in his opinion,
+not necessary or desirable.
