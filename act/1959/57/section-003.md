@@ -1,0 +1,10 @@
+# s. 3
+3. Any person who in any manner, otherwise than at a
+public sale, acquires or receives into his possession from any
+other person stolen stock or stolen produce without having
+reasonable cause, proof of which shall be on such fi.rstmentioned
+person, for believing, at the time of such acquisition or receipt,
+that such stock or produce is the property of the person from
+whom he acquires or receives it or that such person has been
+duly authorized by the owner thereof to deal with it or dispose
+of it shall be guilty of an offence. ·
