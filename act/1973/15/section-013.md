@@ -1,0 +1,10 @@
+# s. 13
+13. (1) Any person who, according to the label of any
+Group I or any Group II hazardous substance, which is sold in
+a sealed package, imported, manufactured or packed the
+substance in question, shall be presumed to have imported, manufactured or packed, as the case may be, . such substanc~
+unless he proves that he did not import, manufacture or pack,
+as the case may be, such substance.
+(2) ·The provisions of subsection (l) shall not relieve any
+person from liability incurred by him in terms of this Act in
+respect of the sale of any substance referred to in that subsection.
