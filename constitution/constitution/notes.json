@@ -1,0 +1,61 @@
+{
+  "status": [
+    {
+      "provision": "Schedule 6, item 4(2)",
+      "state": "spent",
+      "by": "own terms: \"must be regarded as having been elected under the new Constitution for a term that expires on 30 April 1999\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 4(3)",
+      "state": "spent",
+      "by": "own terms: \"The National Assembly consists of 400 members for the duration of its term that expires on 30 April 1999\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 6(1)",
+      "state": "spent",
+      "by": "own terms: \"No election of the National Assembly may be held before 30 April 1999\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 6(2)",
+      "state": "spent",
+      "by": "own terms: \"Section 50(1) of the new Constitution is suspended until 30 April 1999.\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 9(2) and Annexure B",
+      "state": "spent",
+      "by": "own terms: \"Until 30 April 1999, sections 84, 89, 90, 91, 93 and 96 of the new Constitution must be regarded to read as set out in Annexure B\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 10(2)",
+      "state": "spent",
+      "by": "own terms: \"A provincial legislature as constituted in terms of subitem (1) must be regarded as having been elected under the new Constitution for a term that expires on 30 April 1999\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    },
+    {
+      "provision": "Schedule 6, item 10(3)",
+      "state": "spent",
+      "by": "own terms: \"For the duration of its term that expires on 30 April 1999\"",
+      "date": "1999-04-30",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+      "basis": "own terms; fixed date 1999-04-30 has passed"
+    }
+  ],
+  "notes": []
+}

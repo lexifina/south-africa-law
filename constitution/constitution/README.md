@@ -257,3 +257,5 @@ Constitution · 21 versions, from 1997-02-04 (latest in force: 2026-06-26) · <h
 | s. 241 | [section-241.md](section-241.md) | 0 |  |
 | s. 242 | [section-242.md](section-242.md) | 0 |  |
 | s. 243 | [section-243.md](section-243.md) | 0 |  |
+
+- `notes.json`: Schedule 6 transitional provisions spent on 30 April 1999 by their own terms (items 4(2)-(3), 6, 9(2), 10(2)-(3)).
