@@ -1,0 +1,58 @@
+# s. 2
+State Attorney Act, I 925 (Act No. 25 of 1925). (ii)
+2. (I) (a) If, on an application made by the State Attorney Powers of
+or any person acting under his written authority, the couf! t~ impose
+c'?uhrt is satisfied that anbyl person hdas per~istendtly and
+1
+~~t~~;;g~i~: of
+w1t out any reasona e groun mstJtute !ega vexatious legal
+proceedings in any court or in any inferior court, proceedings.
+whether against the same person or against different
+persons, the court may, after hearing the person or
+giving him an opportunity of being heard, order
+that no legal proceedings shall be instituted by him
+against any person in any court or any inferior
+court without the leave of that court, or any judge
+thereof, or that inferior court, as the case may be,
+and such leave shall not be granted unless the court
+or judge or the inferior court, as the case may be,
+is satisfied that the proceedings are not an abuse
+of the process of the court and that there is prima facie
+ground for the proceedings.
+(b) If, on an application made by any person against
+whom legal proceedings have been instituted by any
+other person or who has reason to believe that the
+institution of legal proceedings against him is contemplated by any other person, the court is satisfied
+that the said person has persistently and without any
+reasonable ground instituted legal proceedings in
+any court or in any inferior court, whether against
+the same person or against different persons, the
+court may, after hearing that other person or giving
+him an opportunity of being heard, order that no
+legal proceedings shall be instituted by him against
+any person in any court or any inferior court without
+the leave of that court, or any judge thereof, or
+that inferior court, as the case may be, and such
+leave shall not be granted unless the court or judge
+or the inferior court, as the case may be, is satisfied
+that the proceedings are not an abuse of the process
+of the court and that there is prima facie ground for
+the proceedings.
+(c) An order under paragraph (a) or (b) may be issued for
+an indefinite period or for such period as the court
+may determine, and the court may at any time, on
+good cause shown, rescind or vary any order so issued.
+(2) Any proceedings under sub-section (I) shall be deemed
+to be civil proceedings within the meaning of paragraph (c) of
+section three of the Appellate Division Further Jurisdiction
+Act, 19ll (Act No. 1 of 19ll).
+(3) The registrar of the court in which· an order under subsection (1) is made, shall cause a copy thereof to be published
+as soon as possible in the Gazette and in the Official Gazette of
+the territory of South-West Africa.
+(4) Any person against whom an order has been made under
+sub-section (I) who institutes any legal proceedings against any
+person in any court or any inferior court without the leave of
+that court or a judge thereof or that inferior court, shall be
+guilty of contempt of court and be liable upon conviction to a
+fine not exceeding one hundred pounds or to imprisonment for
+a period not exceeding six months.
