@@ -1,0 +1,6 @@
+# s. 37
+37. The court, in dealing with any question of·the rectification
+of the register (including all applications under the provisions of
+section 17),. shall have power to review any decision of the
+Registrar relating to the entry in question or the correction sought
+to be made.
