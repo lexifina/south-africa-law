@@ -1,0 +1,12 @@
+# s. 25
+25. (1) The Standing Committee must review any decision taken by a Refugee Status Determination Officer in terms of section 24(3)(b). (2) Before reaching a decision, the Standing Committee may-
+
+18
+
+No. 19544
+
+GOVERNMENT REFUGEES ACT, 1998
+
+GAZETTE, 2 DECEMBER 1998
+
+(a) invite the UNHCR representative to make oral or written representations; (b) request the attendance of any person who is in a position to provide it with information relevant to the matter being dealt with; (c) on its own accord make such further enquiry and investigation into the matter being dealt with as it may deem appropriate; and (d) request the applicant to appear before it and to provide such other information as it may deem necessary. (3) The Standing Committee(u) may confirm or set aside a decision made in terms of section 24(3)(b); and (6) must decide on a question of law referred to it in terms of section 24(3)(d). (4) The Standing Committee must inform the Refugee Status Determination Officer concerned of its decision in the prescribed manner and within the prescribed time. (5) After the Standing Committee has decided a question of law referred to it in terms of section 24(3)(d), the Standing Committee must refer the application back to the Refugee Status Determination Officer with such directives as are necessary and the Refugee Status Determination Officer must decide the application in terms of the directives. Appeals to Appeal Board 26. (I) Any asylum seeker may lodge an appeal with the Appeal Board in the manner and within the period provided for in the rules if the Refugee Status Determination Officer has rejected the application in terms of section 24(3)(c). (2) The Appeal Board may after hearing an appeal confirm, set aside or substitute any decision taken by a Refugee Status Determination Officer in terms of section 24(3). (3) Before reaching a decision, the Appeal Board may(u) invite the UNHCR representative to make oral or written representations; (b) refer the matter back to the Standing Committee for further inquiry and investigation; (c) request the attendance of any person who, in its opinion, is in a position to provide the Appeal Board with relevant information; (d) of its own accord make further inquiry or investigation; (e) request the applicant to appear before it and to provide any such other information as it may deem necessary. (4) The Appeal Board must allow legal representation upon the request of the applicant. CHAPTER RIGHTS AND OBLIGATIONS Protection and general rights of refugees 5 OF REFUGEES

@@ -1,0 +1,2 @@
+# s. 40
+40. Any person who, immediately before the commencement of this Act, was in the process of applying for asylum or was a recognised refugee must be regarded as having applied for asylum or as having been recognised as a refugee in terms of this Act, and the provisions of this Act apply in all respects to such applicant and his or her application and such refugee, as the case may be. Short title and commencement 41. This is the Refugees Act, 1998, which comes into operation on a date determined by the President by proclamation in the Gazette.
