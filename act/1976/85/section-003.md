@@ -1,0 +1,38 @@
+# s. 3
+3. (1) The Minister may by notice in the Gazette, on such yvar damage
+terms and conditions as may be determined by him and specified msurance ~d
+in such notice, establish any scheme or schemes whereunder such compensation.
+persons as may be specified in such notice-
+(a) may obtain, by virtue of a contract for insurance with
+the fund, insurance against the risk of war damage;
+(b) may be compensated by the fund for war damage;
+(c) may obtain a Government guarantee for the payment
+by the fund of compensation for any war damage which
+they may sustain; and
+(d) may obtain a Government guarantee for the payment
+by the fund of the amount or any part of the amount
+representing the difference between the normal premium payable in respect of insurance against the risk
+ofloss of, damage to or expenditure in connection with
+property, and any higher premium which may be
+payable in respect of such insurance in the case where
+such loss, damage or expenditure arises from the use
+of any weapon employing atomic or nuclear fission or
+fusion, or from any other hostile action directed
+against the security of the Republic, capture, seizure,
+arrest, restraint, detention, requisition, pre-emption,
+violence, or political action of a hostile nature, or from
+an attempt at any of such actions.
+(2) The Minister may, for the purposes of subsection (1),
+differentiate between-
+(a)
+(b)
+(c)
+(d)
+different kinds of property in respect of which a scheme
+has been established;
+different persons to which such a scheme relates;
+different regil)ns or areas ;
+different kinds of war damage to which such a scheme
+relates; and
+(e) different schemes according to the period for which
+the property in question is insured.
