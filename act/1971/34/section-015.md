@@ -1,0 +1,5 @@
+# s. 15
+15. The State President may by proclamation in the Gazette
+declare any of or all the provisions of this Act and of any
+amendment thereof to be applicable in the territory of SouthWest Africa (including the Eastern Caprivi Zipfel) or any
+portion thereof.

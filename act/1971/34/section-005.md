@@ -1,0 +1,7 @@
+# s. 5
+5. (1) The commtsswn may co-opt during its pleasure so
+many persons as the Minister may determine, in an advisory
+capacity as members of the commission.
+{2) The members co-opted under subsection {1) may take
+part in the proceedings at any meeting of the commission but
+shall not be entitled to vote at such meeting.
