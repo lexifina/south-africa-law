@@ -1,0 +1,5 @@
+# s. 36
+36. Any person who makes for any of the purposes of this Act~
+any false representation or false statement knowing it to be
+false, shall be guilty of an offence and liable on conviction to the.
+penalties prescribed by law for perjury.
