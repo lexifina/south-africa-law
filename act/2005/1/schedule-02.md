@@ -1,0 +1,26 @@
+SCHEDULE 2
+Column A Column B
+Forward Estimates
+2006/07 2007/08
+R'000 R'000 R'000
+Eastern Cape 22 202 309 23 839 059 25 238 734
+Free State 8 660 286 9 261 995 9 765 081
+Gauteng 20 810 204 22 864 963 24 774 603
+KwaZulu-Natal 28 398 760 31 388 210 34 204 801
+Limpopo 18 375 726 20 017 878 21 506 369
+Mpumalanga 9 976 192 10 970 046 11 894 723
+Northern Cape 3 124 184 3 326 755 3 491 843
+North West 11 086 061 11 989 563 12 786 822
+Western Cape 12 072 469 13 098 806 14 014 803
+TOTAL 134 706 191 146 757 275 157 677 779
+EQUITABLE DIVISION OF REVENUE ANTICIPATED TO BE RAISED
+NATIONALLY AMONG THE THREE SPHERES OF GOVERNMENT
+DETERMINATION OF EACH PROVINCE'S EQUITABLE SHARE OF THE
+PROVINCIAL SPHERE'S SHARE OF REVENUE RAISED NATIONALLY
+(as a direct charge against the National Revenue Fund)
+Province 2005/06
+Allocation
+Spheres of Government 2005/06
+Allocation
+1) National share includes conditional grants to provincial and local spheres, debt service costs and
+ the contingency reserve.
