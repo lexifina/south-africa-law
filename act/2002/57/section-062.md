@@ -1,0 +1,2 @@
+# s. 62
+62. Where an organ of state provides assistanceto another organof state for purpose5 of this Act, the officials and equipmentof the organ of state providing assistance must. for purposes of conditions of employment, utilisation of equipment and insurance. be of jurisdiction of the organ of state deemed to be deployed within the normal area providing I0 Phasing in of certain provisions of Act
