@@ -1,0 +1,13 @@
+# s. 14
+14. The Minister may make regulations-
+(a) regulating marine traffic in the territorial and internal 35 . waters, including the prescribing of sea lanes and
+traffic separation schemes for ships in general or for . any class of ship or for ships carrying nuclear or other
+dangerous or noxious substances;
+(b) providing for the protection of navigational aids and
+facilities and offshore installations;
+(c) exempting any ship or class of ship from any provision
+of this Act;
+(d) as to any matters which in terms of this Act are . required or permitted to be prescribed by regulation,
+and, in general, as to all matters which he considers it necessary or
+expedient to prescribe in order that the purposes of this Act may
+be achieved.
