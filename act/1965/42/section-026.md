@@ -1,0 +1,4 @@
+# s. 26
+26. Unless the arbitration agreement provides otherwise, an
+arbitration tribunal may make an interim award at any time
+within the period allowed for making an award.

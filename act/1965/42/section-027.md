@@ -1,0 +1,5 @@
+# s. 27
+27. Unless the arbitration agreement provides otherwise, an
+arbitration tribunal may order specific performance of any
+contract in any circumstances in which the court would have
+power to do so.
