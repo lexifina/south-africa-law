@@ -1,0 +1,3 @@
+# s. 3
+3. The provisions of this Act shall not apply in relation to a
+juristic act performed before the .commencep1ent thereof .. :, . . ·' .. ! . t ,_ . • • .. ' . .....
