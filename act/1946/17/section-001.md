@@ -1,0 +1,13 @@
+# s. 1
+Definition. 1. In this Act, “ Union” includes the Mandated Territory
+ee South-West Africa and the port and settlement of Walvis
+ay.
+Ratufication of Z. (1) The International Convention for the unification of
+Convention.
+
+certain rules relating to international carriage by air, signed
+at Warsaw on the twelfth day of October, 1929 (hereinafter
+referred to as the Convention), is hereby ratified and confirmed.
+
+(2) A translation of the Convention is set out in the Schedule
+to this Act.
