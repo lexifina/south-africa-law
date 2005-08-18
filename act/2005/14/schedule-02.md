@@ -1,0 +1,3 @@
+SCHEDULE 2
+LAWS REPEALED BY SECTION 98
+Co-operatives Act, 1981 (Act No. 91 of 1981).
