@@ -1,0 +1,13 @@
+# s. 103
+103. Section 9 of the Value-Added Tax Act, 1991, is hereby amended by the addition
+of the following subsection:
+‘‘(11) Where any supply of goods is deemed to be made as contemplated in
+section 8(24), that supply shall be deemed to take place on the last day of the
+applicable period contemplated in section 8(24).’’.
+
+Amendment of section 10 of Act 89 of 1991, as amended by section 26 of Act 136 of
+1991, paragraph 5 of Government Notice 2695 of 8 November 1991, section 16 of
+Act 13 of 1992, section 26 of Act 97 of 1993, section 12 of Act 20 of 1994, section 21
+of Act 37 of 1996, section 22 of Act 46 of 1996, section 27 of act 27 of 1997, section
+84 of Act 53 of 1999, section 68 of Act 19 of 2001, section 152 of Act 60 of 2001,
+section 168 of Act 45 of 2003 and section 97 of Act 32 of 2004
