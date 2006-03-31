@@ -1,0 +1,4 @@
+# s. 1
+CHAPTER 1
+INTERPRETATION AND OBJECTS OF ACT
+1. Interpretation
