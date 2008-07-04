@@ -1,0 +1,4 @@
+# s. 1
+Sections
+INTERPRETATION AND PURPOSE OF ACT
+1. Definitions
