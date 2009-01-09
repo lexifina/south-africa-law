@@ -1,0 +1,5 @@
+# s. 9
+Transitional arrangement
+9. Any notice or regulation issued by the Minister prior to the coming into operation
+of this Act remains in force until amended, repealed or replaced by a notice or regulation
+made by the Minister in terms of the principal Act.
