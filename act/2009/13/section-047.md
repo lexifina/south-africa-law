@@ -1,0 +1,10 @@
+# s. 47
+PRIVILEGE D
+Definition of "on-board recording"
+47. (1) In this Part, "on-board recording" means the whol e or any part of—
+(a) a recording of voice communications originating from, or received on or in,
+the flight deck of an aircraft; or
+(b) a video recording of the activities of the personnel of an aircraft, that is made ,
+using recording equipment that is intended not to be controlled by the
+personnel, on the flight deck of the aircraft,
+and includes a transcript or substantial summary of such a recording.
