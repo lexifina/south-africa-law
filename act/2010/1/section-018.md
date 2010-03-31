@@ -1,0 +1,30 @@
+# s. 18
+Re-allocation of funds
+18. (1) (a) The National Treasury may, when it stops a Schedule 4, 5 or 6 allocation
+in terms of section 17, after consultation with the transferring national officer and the
+relevant provincial treasury, determine that a portion of the allocation that will not be
+spent be re-allocated, as the same type of grant allocation as it was allocated originally,
+to one or more provinces or municipalities, on condition that the allocation will be spent
+in the financial year or the next financial year.
+(b) The re-allocation of a portion of an allocation or the full allocation on condition
+that the allocation will be spent in the next financial year, in terms of paragraph (a), must
+be deemed to be a roll-over approved by the National Treasury in terms of section
+20(2)(a), and the roll-over process set out in Treasury Regulation 6.4.2 would not need
+to be followed.
+(2) (a) Despite subsection (1), the National Treasury may, when an intervention in
+terms of the Constitution or section 137, 139 or 150 of the Municipal Finance
+Management Act is taking place, on such conditions as it may determine, authorise—
+(i) in relation to section 100 of the Constitution, the transferring national officer
+to spend an allocation stopped in terms of section 17 on behalf of the relevant
+province;
+(ii) in relation to section 139 of the Constitution and sections 137 and 139 of the
+Municipal Finance Management Act, the intervening province to spend an
+allocation stopped in terms of section 17 on behalf of the relevant
+municipality; or
+
+(iii) in relation to section 150 of the Municipal Finance Management Act, the
+relevant transferring national officer to spend an allocation stopped in terms of
+section 17 on behalf of the relevant municipality.
+(b) An allocation that is spent by the transferring national officer or intervening
+province referred to in paragraph (a) must, for the purposes of this Act, be regarded as
+a Schedule 7 allocation from the date on which the authorisation is given.
