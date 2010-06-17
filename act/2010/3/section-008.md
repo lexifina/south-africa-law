@@ -1,0 +1,7 @@
+# s. 8
+Regulations
+8. The Minister may, by notice in the Gazette, make regulations regarding-
+(a) anything which may be prescribed in terms of this Act; and
+(b) any ancillary or incidental administrative or procedural matter that it is
+necessary to prescribe for the proper implementation or adminisu'ation of this
+Act.
