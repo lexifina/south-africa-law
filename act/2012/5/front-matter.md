@@ -1,0 +1,107 @@
+Act No.5 or2012 Division of Revenue Act, 2012
+(English text signed by the President)
+(Assented to 15 May 2012)
+ACT
+To provide for the equitable division of revenue raised nationally among the
+national, provincial and local spheres of government for the 2012/13 financial year
+and the responsibilities of all three spheres pursuant to such division; and to
+provide for matters connected therewith.
+PREAMBLE
+WHEREAS section 214( 1) of the Constitution of the Republic of South Africa,
+1996, requires an Act of Parliament to provide for-
+(a) the equitable division of revenue raised nationally among the national,
+provincial and local spheres of government;
+(b) the determination of each province's equitable share of the provincial share of
+that revenue; and
+(c) any other allocations to provinces, local government or municipalities from
+the national government's share of that revenue, and any conditions on which
+those allocations may be made,
+BE IT THEREFORE ENACTED by the Parliament of the Republic of South Africa,
+as follows:-
+ARRANGEMENT OF PROVISIONS OF ACT
+Sections
+CHAPTER I
+INTERPRETATION AND OBJECTS OF ACT
+1. Interpretation
+2. Objects of Act
+CHAPTER2
+EQUITABLE SHARE ALLOCATIONS
+3. Equitable division of revenue raised nationally among spheres of government
+4. Equitable division of provincial share among provinces
+5. Equitable division of local government share among municipalities
+6. Shortfalls, excess revenue and additional allocations
+,
+CHAPTER3
+CONDITIONAL ALLOCATIONS TO PROVINCES AND MUNICIPALITIES
+Part 1
+Conditional allocations
+7. Conditional allocations to provinces
+8. Conditional allocations to municipalities
+Part 2
+Duties of accounting officers in respect of Schedule 4 to 8 allocations
+9. Duties of transferring national officer in respect of Schedule 4 allocations
+10. Duties of transferring national officer in respect of Schedule 5 to 7 allocations
+II. Duties of receiving officer in respect of Schedule 4 allocations
+12. Duties of receiving officer in respect of Schedule 5, 6 and 8 allocations
+13. Duties of receiving officer in respect of infrastructure conditional allocations to
+provinces
+14. Duties in respect of annual financial statements and annual reports for 2012/13
+Part3
+Matters relating to Schedule 4 to 8 allocations
+15. Publication of allocations and frameworks
+16. Spending in terms of purpose and subject to conditions
+17. Withholding of allocation
+18. Stopping of allocation
+19. Re-allocation of funds
+20. Conversion of allocations
+21. Unspent conditional allocations
+Part4
+Matters relating to Schedule 1 to 8 allocations
+22. Payment schedule
+23. Amendment of payment schedule
+CHAPTER4
+MATTERS RELATING TO ALL ALLOCATIONS
+24. Transfers made in error or fraudulently
+25. Allocations not listed in Schedules
+26. Preparations for next financial year and 2014/15 financial year
+27. Expenditure prior to commencement of Division of Revenue Act, 20 13
+CHAPTERS
+DUTIES OF MUNICIPALITIES, PROVINCIAL TREASURIES AND
+NATIONAL TREASURY
+28. Duties of municipalities
+29. Duties of provincial treasuries
+30. Duties ofNational Treasury
+CHAPTER6
+GENERAL
+31. Allocations by public entities to provinces or municipalities
+32. Liability for costs incurred in violation of principles of cooperative governance
+and intergovernmental relations
+33. Irregular expenditure
+34. Financial misconduct
+35. Delegations and assignments
+36. Exemptions
+3 7. Regulations 1 0
+38. Repeal of laws
+39. Short title and commencement
+SCHEDULE 1
+Equitable division of revenue raised nationally among the three spheres of government
+SCHEDULE2
+Determination of each province's equitable share of the provincial sphere's share of
+revenue raised nationally (as a direct charge against the National Revenue Fund)
+SCHEDULE3
+Determination of each municipality's equitable share of the local government sphere's
+
+share of revenue raised nationally
+SCHEDULE4
+Allocations to provinces and municipalities to supplement the funding of programmes
+or functions funded from provincial or municipal budgets
+SCHEDULE
+Specific purpose allocations to provinces
+SCHEDULE 6
+Specific purpose allocations to municipalities
+SCHEDULE7
+Allocations-in-kind to provinces and municipalities for designated special programmes
+SCHEDULE 8
+Provision to specifically cater for immediate release of funds to provinces and
+municipalities for disaster response
+CHAPTER 1
