@@ -1,0 +1,6 @@
+# 243. Kort titel en inwerkingtreding
+(1) Hierdie Wet heet die Grondwet van die Republiek van Suid-Afrika, 1996, en tree so gou as moontlik in werking op ŉ datum wat die President by proklamasie bepaal, wat nie ŉ datum later as 1 Julie 1997 mag wees nie.
+(2) Die President kan verskillende datums wat voor die datum vermeld in subartikel (1) is, ten opsigte van verskillende bepalings van die Grondwet bepaal.
+(3) Tensy uit die samehang anders blyk, word ŉ verwysing in ŉ bepaling van die Grondwet na ŉ tydstip waarop die Grondwet in werking getree het, uitgelê as ŉ verwysing na die tydstip waarop daardie bepaling in werking getree het.
+(4) Indien daar ingevolge subartikel (2) ŉ verskillende datum ten opsigte van enige besondere bepaling van die Grondwet bepaal word, word enige ooreenstemmende bepaling van die Grondwet van die Republiek van Suid-Afrika, 1993 (Wet 200 van 1993), wat in die proklamasie vermeld word, met ingang van dieselfde datum herroep.
+(5) Artikels 213, 214, 215, 216, 218, 226, 227, 228, 229 en 230 tree op 1 Januarie 1998 in werking, maar dit belet nie die verordening ingevolge hierdie Grondwet voor daardie datum van wetgewing wat in enige van hierdie bepalings beoog word nie. Tot daardie datum bly enige ooreenstemmende en verbandhoudende bepalings van die Grondwet van die Republiek van Suid-Afrika, 1993, van krag.

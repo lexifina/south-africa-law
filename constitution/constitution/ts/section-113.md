@@ -1,0 +1,2 @@
+# 113. Timfanelo ta varhumiwa va nkarhi hinkwawo eka Tihuvo to endla milawu ta palamende ta Swifundzankulu
+Varhumiwa va nkarhi hinkwawo va xifundzankulu eka Huvo ya Rixaka ya Swifundzankulu va nga ha va kona, naswona va nga vulavula eka, Tipalamende ta Swifundzankulu swa vona na tikomiti ta wona, kambe a va fanelanga ku vhota. Mfumo wa milawu wu nga ha lava leswaku murhumiwa wa nkarhi hinkwawo a va kona eka mfumo wa milawu kumbe tikomiti ta wona.

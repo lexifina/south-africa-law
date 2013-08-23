@@ -1,0 +1,12 @@
+# 174. Go thwalwa ga bahlankedi ba toka
+(1) Mosadi goba monna yo mongwe le yo mongwe yo a nago le tshwanelo a loketše le go swanela, a ka thwalwa go ba mohlankedi wa toka. Motho ofe goba ofe yo a tla thwalwago Kgorongtsheko ya Molaotheo o swanetše go ba gape moagi wa Afrika Borwa.
+(2) Go bohlokwa gore boahlodi bo laetše ka bophara tlhamego ya morafe le bong ya Afrika Borwa ge go thwalwa bahlankedi ba toka.
+(3) Mopresidente bjalo ka hlogo ya khuduthamaga ya naga, morago ga go rerišana le Khomišene ya Ditirelo tša Toka le baetapele ba diphathi tšeo di emetšwego ka go Seboka sa Maloko a Palamente, o thwala Moahlodimogolo le Motlatšamoahlodimogolo le morago ga go rerišana le Khomišene ya Ditirelo tša Toka, o thwala Mopresidente le Motlatša Mopresidente wa Kgorokgolo ya Tsheko ya Boipiletšo.
+(4) Baahlodi ba bangwe ba Kgorotsheko ya Molaotheo ba thwalwa ke Mopresidente bjalo ka hlogo ya khuduthumaga ya naga, morago ga go rerišana le Moahlodimogolo wa Kgorotsheko ya Molaotheo le baetapele ba diphathi tšeo di emetšwego Kopanong ya Maloko a Palamente ka moka, ka go latela tshepedišo ye e latelago:
+(a) Khomišene ya Tirelo ya Toka e swanetše go rulaganya lenaneo la bonkgetheng gotee le maina a mangwe a mararo go feta palo ya bao ba swanetšego go thwalwa, gomme e fe Mopresidente lenaneo leo.
+(b) Mopresidente a ka thwala baahlodi go tšwa lenaneong leo, gomme o swanetše go tsebiša Khomišene ya Tirelo ya Toka, ka mabaka, gore go reng ge maina a mangwe a sa amogelege gomme go sa na le dikgoba tšeo di sa swanetšego go tlatšwa.
+(c) Khomišene ya Tirelo ya Toka e swanetše go oketša lenaneo ka maina a bonkgetheng ba bangwe gomme Mopresidente o swanetše go tlatša dikgala tše di šetšego go tšwa lenaneong leo la koketšo.
+(5) Ka dinako tšohle, bonnyane maloko a mane a kgorotsheko ya Molaotheo e swanetše go ba batho bao e bego e le baahlodi ka nako yeo ba kgethwago go Kgorotsheko ya Molaotheo.
+(6) Mopresidente o swanetše go kgetha baahlodi ba dikgorotsheko ka moka ka keletšo ya Khomišene ya Tirelo ya Toka.
+(7) Bahlankedi ba bangwe ba semolao ba swanetše go kgethwa go ya ka Molao wa Palamente woo o swanetšego go netefatša gore kgetho, tlhatlošo, tšhutišo goba go raka ga, goba go tšeelwa magato a kgalemo kahlolong, le bahlankedi ba ba tša toka go dirwa ka ntle le mogau goba lehloyo.
+(8) Pele ga ge bahlankedi ba ka thoma go dira mešomo ya bona, ba swanetše go ikana goba go itlama go ya ka Šetulo 2, gore ba tla thekga le go šireletša Molaotheo.

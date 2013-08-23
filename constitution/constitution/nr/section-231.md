@@ -1,0 +1,6 @@
+# 231. Iimvumelwano ZeenTjhabatjhaba
+(1) Ukubamba iinkulumiswano nokutlikitla iimvumelwano zeentjhabatjhaba kusemahlombe weKhabinedi.
+(2) iimvumelwano zeentjhabatjhaba zibopha iRiphabliki kwaphela emva kobana zamukelwe ngesiqunto sesiBethamthetho seNarha nomKhandlu weNarha ongamele iimFunda ngaphandle kwanyana kusivumelwano esitjhiwo esigatjaneni (3).
+(3) Iimvumelwano zeentjhabatjhaba zomhlobo wesithekiniki, ukuphatha namkha ilawulo, namkha isivumelwano esingatlhogi ukuqinisekiswa emva kobana senziwe namkha ukwamukelwa muva, esingenelwe yiKhabinedi, sibopha iRiphabliki ngaphandle kobana sivunywe siBethamthetho seNarha nomKhandlu weNarha ongamele iimFunda, kodwana kumele sethulwe ebandleni nemKhandlwini ngaphakathi kwesikhathi esizwakalako.
+(4) Esinye nesinye isivumelano samazwe sizakuba mThetho ngaphakathi kweRiphabliki nangabe simenyezelwe ukuba mThetho ngendlela yomThetho weNarha; kodwana isijamiso esizisebenzela ngokwaso ngileso esamukelwe yiPalamende, simThetho ngaphakathi kweRiphabliki ngaphandle kwanyana singakhambisani nomThethosisekelo namkha nomThetho wePalamende.
+(5) IRiphabliki ibotjhelelwa ziimvumelwano zeentjhabatjhaba lezo ebezibopha iRiphabliki lokha umThethosisekelo lo uthoma ukusebenza.

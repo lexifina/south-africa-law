@@ -1,0 +1,550 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "s. 46",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo khwiniswa nga khethekanyo ya . 1 ya Mulayo wa Khwiniso ya vhufumi ya Ndayotewa wa 2005 na nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya vhufumiṱhanu ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 47",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya . 2 ya Mulayo wa Khwiniso ya Vhufumi ya Ndayotewa wa 2003 na nga khethekanyo ya . 2 ya Mulayo wa Khwiniso ya vhufumiṱhanu ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 49",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso wa Vhuṱanu ya Ndayotewa wa 1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 51",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa vhu 34 wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 52",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso wa Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 54",
+      "note": "[Khethekanyo ya. 54 yo imelwa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[Khethekanyo ya. 58 yo khwiniswa nga khethekanyo ya. 4 ya Mulayo wa Khwin- iso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Phara ya (b) yo bviswa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya vhufumiina ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya . 1 ya Mulayo wa Khwiniso ya Vhuṱahe ya Ndayotewa wa 2002 na nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Phara ya (b) yo bviswa nga khethekanyo ya . 2 ya Mulayo wa Khwiniso ya vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhuṱahe ya Ndayotewa wa 2002 na nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 64",
+      "note": "[Khethekanyo ṱhukhu ya. (4) yo imelwa nga khethekanyo ya. 5 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 1 (a) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 1 (b) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 76",
+      "note": "[Phara ya (b) yo imelwa nga khethekanyo ya . 1 ya Mulayo wa Khwiniso ya Vhufuminthihi ya Ndayotewa wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 77",
+      "note": "[Khethekanyo ya. 77 yo imelwa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 84",
+      "note": "[Zwine zwa tea u dzhielwa nṱha nga u angaredza: ṱhompho dza vhahulisei dzo dzheniswaho kha Gazete ya Muvhuso 24155 ya ḽa 6 Nyendavhusiku, 2002 na Gazete ya Muvhuso ya 25213 ya ḽa Fulwana 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 6 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 6 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 90",
+      "note": "[Khethekanyo ṱhukhu ya. (4) yo engedzwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya u Thoma ya Ndayotewa wa 1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 93",
+      "note": "[Khethekanyo ya. 93 yo imelwa nga khethekanyo ya. 7 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Ṱhoho yo khwiniswa nga khethekanyo ya. 2(a) ya Mulayo wa Khwiniso ya Ndayotewa ya Vhufuminthihi wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 2 (b) ya Mulayo wa Khwiniso wa Vhufuminthihi wa Ndayotewa wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Khethekanyo ṱhukhu ya (2) yo imelwa nga khethekanyo ya. 2 (c) ya Mulayo wa Khwiniso ya Vhufuminthihi ya Ndayotewa wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Khethekanyo ya. 100 yo khwiniswa nga khethekanyo ya. 2 (a) ya Mulayo wa Khwiniso ya Ndayotewa wa Vhufuminthihi wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Khethekanyo ṱhukhu ya (1) yo imelwa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Ndayotewa wa 2003 na u imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhufumimbili ya Ndayotewa wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya.1 ya Mulayo wa Khwiniso ya Vhufumimbili ya Ndayotewa wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[khethekanyo ya.103 yo imelwa nga khethekanyo ya.1 ya Mulayo wa Khwiniso ya Vhufumimbili ya Ndayotewa wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 105",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo khwiniswa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhufumi ya Ndayotewa wa 2003 na nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 106",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya Vhufumi ya Ndayotewa wa 2003 na nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhuṋa ya Ndayotewa wa 1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 110",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 8 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 111",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 9 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 120",
+      "note": "[Khethekanyo ya. 120 yo imelwa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 10 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 10 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 139",
+      "note": "[Khethekanyo ya. 139 yo imelwa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya Vhufuminthihi ya Ndayotewa wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 155",
+      "note": "[Khethekanyo ṱhuku ya. (6A) yo dzheniswa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhuraru ya Ndayotewa wa 1998 na u thuthwa nga khethekanyo ya .2 ya Mulayo wa Khwiniso ya Vhufumimbili ya Ndayotewa wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 1 (a) ya Mulayo wa Khwiniso ya Vhumalo ya Ndayotewa wa 2002 na nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya vhufumiṱhanu ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 1 (b) ya Mulayo wa Khwiniso ya Vhumalo ya Ndayotewa wa 2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Phara. (b) yo thuthwa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhufu- mimbili ya Ndayotewa wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Khethekanyo ṱhukhu ya. (4) yo imelwa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhuraru ya Ndayotewa wa 1998. ]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 158",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo engedzwa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya vhufumiṱhanu ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 159",
+      "note": "[Khethekanyo ya. 159 yo imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 160",
+      "note": "[Ḓuvha ḽa u thoma u shuma ha phara ya (b) : 30 Fulwi 1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 163",
+      "note": "[Khethekanyo ya.163 (b) yo imelwa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 165",
+      "note": "[Khethekanyo ṱhukhu ya (6) yo engedzwa nga khethekanyo ya vhu 1 ya Mulayo wa Khwiniso ya Vhufumisumbe wa 2012 wa Ndayotewa.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 166",
+      "note": "[Khethekanyo ṱhukhu ya (c) na (e) dzo imelwa nga khethekanyo ya vhu 2 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 11 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Khethekanyo ṱhukhu ya (3) i khou imelwa nga khethekanyo ya 3 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Khethekanyo ṱhukhu ya vhu (5) i khou imelwa nga khethekanyo ya 3 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Khethekanyo ṱhuku ya. (1) yo imelwa nga khethekanyo ya. 12 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Khethekanyo ṱhukhu ya (2) yo imelwa nga khethekanyo ya 12 ya Mulayo wa Khwiniso ya Vhurathi ya ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Khethekanyo ṱhukhu ya (3) i khou imelwa nga khethekanyo ya 4 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 169",
+      "note": "[Khethekanyo ya 169 yo imelwa nga khethekanyo ya 5 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 170",
+      "note": "[Khethekanyo ya 170 yo imelwa nga khethekanyo ya vhu 6 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 172",
+      "note": "[Phara (a) yo imelwa nga khethekanyo ya vhu 7. Mulayo wa Khwiniso ya Vhufu- misumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 173",
+      "note": "[Khethekanyo ya vhu 173 yo imelwa nga khethekanyo ya vhu 8 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya 13 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Khethekanyo ṱhukhu ya. (4) yo imelwa nga khethekanyo ya. 13 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[Khethekanyo ya 175 yo imelwa nga khethekanyo ya vhu 9 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 176",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 15 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Phara ya. (b) yo imelwa nga khethekanyo ya. 16 (a) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Phara ya. (k) yo imelwa nga khethekanyo ya. 2(a) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998 nga khethekanyo ya. 16 (b) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001 na u imelwa nga khethekanyo ya 9 ya Mulayo wa Khwiniso ya Vhufumisumbe ya Ndayotewa wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Khethekanyo ṱhukhu ya. (7) yo ḓadziswa nga khethekanyo ya. 2 (b) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998 na u imelwa nga khethekanyo ya. 16 (c) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Khethekanyo ṱhuku. (8) yo ḓadziswa nga khethekanyo ya. 2(b) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 184",
+      "note": "[Khethekanyo ya. 184 yo khwiniswa nga khethekanyo ya. 4 ya Mulayo wa vhu 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 196",
+      "note": "[Phara ya.(g) yo ḓadziswa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 213",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 213: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 214",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya . 214: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 215",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 215: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Khethekanyo ṱhukhu ya. (2) yo imelwa nga khethekanyo ya. 5 (a) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo khwiniswa nga khethekanyo ya. 5 (b) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 217",
+      "note": "[Khethekanyo ṱhukhu ya. (3) yo imelwa nga khethekanyo ya. 6 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 218",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya . 218: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Khethekanyo ṱhukhu ya. (1) yo imelwa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhuṱanu ya Ndayotewa wa 1999] na u imelwa nga khethekanyo ya. 7(a) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Khethekanyo ṱhukhu ya. (1A) yo dzheniswa nga khethekanyo ya. 7 (b) ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Khethekanyo ṱhukhu ya. (4) yo ḓadziswa nga khethekanyo ya. 8 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 226: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 227",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 227: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Phara ya (b) yo imelwa nga khethekanyo ya. 9 ya Mulayo wa Khwiniso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 228: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 229",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 229: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[Khethekanyo ya. 230 yo imelwa nga khethekanyo ya. 10 ya Mulayo wa Khwin- iso ya Vhusumbe ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[Ḓuvha ḽa u thoma u shumisa khethekanyo ya. 230: 1 Phando 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "s. 230A",
+      "note": "[Khethekanyo ya. 230A yo dzheniswa nga khethekanyo ya. 17 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Sheduḽu ya 1A yo dzheniswa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya vhufumimbili ya Ndayotewa wa 2005 ye ya imelwa nga khethekanyo ya. 1 ya Mulayo wa Khwiniso ya Vhufumiraru ya Ndayotewa wa 2007 na nga Mulayo wa Khwiniso ya Vhufumirathi ya Ndayotewa wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Mukano wa Vunḓu ḽa Kapa Vhubvaḓuvha wo imelwa nga Mulayo wa khwiniso wa Vhufumiraru ya Ndayotewa wa 2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Mukano wa Vunḓu ḽa Gauteng wo khwiniswa nga Mulayo wa khwiniso ya Vhufumirathi ya Ndayotewa wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Zwo sumbedziswaho nga mapa wa vhu 4 zwo imelwa nga khethekanyo ya. 1(a) ya Mulayo wa khwiniso ya Vhufumirathi ya Ndayotewa wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Mukano wa Vunḓu ḽa KwaZulu-Natal wo imelwa nga Mulayo wa khwiniso ya vhufumiraru ya Ndayotewa wa 2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Mukano wa Vunḓu ḽa Devhula Vhukovhela wo khwiniswa nga Mulayo wa khwiniso ya Vhufumirathi ya Ndayotewa wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Zwo sumbedziswaho nga mapa wa vhu 5 zwo imelwaho nga khethekanyo ya. 1(b) ya Mulayo wa khwiniso ya Vhufumirathi ya Ndayotewa wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 2",
+      "note": "[Sheduḽu ya vhu 2 yo khwiniswa nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya u Thoma ya Ndayotewa wa 1997 nahone yo imelwa nga khethekanyo ya. 18 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Sheduḽu ya 3 yo khwiniswaho nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhuṋa ya Ndayotewa wa 2001, nga khethekanyo ya. 19 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001, na nga khethekanyo ya. 3 ya Mulayo wa khwiniso ya Vhuṱahe ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Tshiteṅwa tsha 9 tsho imelwa nga khethekanyo ya. 19 ya Mulayo wa vhu 34 wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Tshiteṅwa 3 tsho ḓadziswaho nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhuṋa ya Ndayotewa wa 1999 na u imelwa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya Vhuṱahe ya Ndayotewa wa 2002 na nga khethekanyo ya. 5(a) ya Mulayo wa Khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Tshiteṅwa tsha 4 tsho ḓadzisaho nga khethekanyo ya. 5(b) ya Mulayo wa Khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Sheduḽu ya 6 yo khwiniswa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya u Thoma ya Ndayotewa wa 1997, nga khethekanyo ya. 5 ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998 na nga khethekanyo ya. 20 ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (b) tsho thuthwa nga khethekanyo ya. 20 (a) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (b) tsho thuthwa nga khethekanyo ya. 20 (a) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (7) tsho ḓadziswa nga khethekanyo ya. 20 (b) ya Mulayo wa Khwiniso ya Vhurathi ya Ndayotewa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Phara ya. (b) yo khwiniswa nga khethekanyo ya. 4 ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (2) tsho ḓadziswa nga khethekanyo ya. 3 ya Mulayo wa Khwiniso ya u Thoma ya Ndayotewa wa 1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (a) tsho imelwa nga khethekanyo ya. 5 (a) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tshiṱuku tsha (b) tsho imelwa nga khethekanyo ya. 5(a) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tshiteṅwa tsha (2) tsho khwiniswa nga khethekanyo ya. 5 (b) ya Mulayo wa Khwiniso ya Vhuvhili ya Ndayotewa wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6A",
+      "note": "[Sheduḽu ya 6A yo dzheniswaho nga khethekanyo ya. 6 ya Mulayo wa Khwiniso ya Vhufumi ya Ndayotewa wa 2003 na u thuthwa nga khethekanyo ya. 6 ya Mulayo wa khwiniso ya Vhufumiiṋa ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    },
+    {
+      "provision": "schedule 6B",
+      "note": "[Sheduḽu ya 6B, ye ya vha I Sheduḽu ya 6A I thomani, yo dzheniswaho nga khethekanyo ya. 2 ya Mulayo wa Khwiniso ya Vhumalo ya Ndayotewa wa 2002 wa khwiniswa nga khethekanyo ya. 5 ya Mulayo wa khwiniso ya Vhufumi ya Ndayotewa wa 2003 na u nomboriwa nga huswa nga khethekanyo ya. 6 ya Mulayo wa Khwiniso ya Vhufumi ya Ndayotewa wa 2003 we wa thuthwa nga khethekanyo ya. 5 ya Mulayo wa khwiniso ya Vhufumiṱhanu ya Ndayotewa wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-ven.pdf"
+    }
+  ]
+}

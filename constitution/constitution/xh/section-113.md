@@ -1,0 +1,2 @@
+# 113. Amalungelo abathunywa abasisigxina kwizindlu zowiso-mthetho zamaphondo
+Abathunywa abasisigxina bephondo kwiBhunga lamaPhondo leZwelonke bavumelekile ukuba babekho, kwaye bavumelekile ukuba bathethe, kwizindlu zowiso-mthetho zamaphondo abo nakwiikomiti zazo, kodwa abavumelekanga ukuba bavote. Indlu yowiso-mthetho isenokufuna ukuba umthunywa osisigxina abekho kwindlu yowiso- mthetho okanye kwiikomiti zayo.

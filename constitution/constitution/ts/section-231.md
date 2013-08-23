@@ -1,0 +1,6 @@
+# 231. Mitwanano ya Matiko ya Misava
+(1) Ku kanerisana na ku sayina mintwanano na matiko ya misava i vutihlamuleri bya huvonkulu ya rixaka.
+(2) Ntwanano na matiko ya misava wu boha Riphabliki ntsena endzhaku ka loko wu pfumeleriwile hi xiboho eka havumbirhi Palamende ya Rixaka na Huvo ya Rixaka ya Swifundzankulu, handle ka loko ku ri ntwanano leri vuriwaka eka xiyengentsongo xa (3).
+(3) Ntwanano na matiko ya misava wa muxaka wa vuthekiniki, mafambiselo kumbe ku fambisiwa ka milawu, kumbe ntwanano lowu wu nga laviki ku nga va ku ri ku wu amukela kumbe ku wu pfumelela, wu ngheneriwaka hi huvonkulu ya rixaka, wu boha Riphabliki handle ka mpfumelelo wa Palamende ya Rixaka na Huvo ya Rixaka ya Swifundzankulu, kambe wu fanele ku andlariwa eka nhlengeletano ya Milawu na le ka Huvo ka ha ri na nkarhi lowu ringaneke.
+(4) Ntwanano wihi na wihi na matiko ya misava wu va nawu laha Riphabliki loko wu nyiketiwile ku va nawu hi milawu ya tiko; kambe kungu ro tifambisa hi roxe ra ntwanano leri wu pfumeleriweke hi Palamende i nawu laha Riphabliki handle ka loko wu nga fambelana na Vumbiwa leri kumbe Nawu wa Palamende.
+(5) Riphabliki ri bohiwa hi mintwanano na matiko ya misava leyi a yi boha Riphabliki loko Vumbiwa leri ri sungula ku tirha.

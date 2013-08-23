@@ -1,0 +1,4 @@
+# 51. Mitshamo na mikarhi yo wisa
+(1) Endzhaku ka nhlawulo, ntshamo wo sungula wa Palamende wu fanele ku va kona hi nkarhi na hi siku leri vekiweke hi Presidente wa Khoto ya Vumbiwa, kambe ku nga si hela masiku ya 14 endzhaku ka loko ku tivisiwile mbuyelo wa nhlawulo. Palamende yi nga ha veka nkarhi na ku leha ka nkarhi wa mintshamo ya yona leyin’wana na ka minkarhi ya yona yo wisa.
+(2) Presidente a nga ha vitana PalamendeNhlengeletano ya Tiko, eka ntshamo wo hlawuleka hi nkarhi wihi na wihi ku endlela ku tirha mitirho yo hlawuleka.
+(3) Mitshamo ya PalamendeNhlenegletano ya Tiko ya pfumeleriwa etindhawini tin’wana handle ka laha ku hlengeletanaka Palamende ntsena hi swivangelo swa swilaveko swa vanhu va tiko, vuhlayiseki na ku tirheka, naswona loko swi endleriwile makungu eka milawu ya mafambiselo ya Nhlengeletano ya Tiko.

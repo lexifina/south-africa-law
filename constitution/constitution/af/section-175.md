@@ -1,0 +1,3 @@
+# 175. Aanstelling van waarnemende regters
+(1) Die President kan ŉ vrou of ŉ man aanstel om as ŉ waarnemende Adjunkhoofregter of regter in die Konstitusionele Hof te dien indien daar ŉ vakature is of indien die persoon wat sodanige amp beklee, afwesig is. Die aanstelling moet geskied op aanbeveling van die Kabinetslid wat vir die regspleging verantwoordelik is, handelende met die instemming van die Hoofregter, en ŉ aanstelling as waarnemende Adjunkhoofregter moet uit die geledere van die regters wat ingevolge artikel 174(4) tot die Konstitusionele Hoof aangestel is, gedoen word.
+(2) Die Kabinetslid wat vir die regspleging verantwoordelik is, moet waarnemende regters in ander howe aanstel na oorleg met die senior regter van die hof waarin die waarnemende regter sal dien.

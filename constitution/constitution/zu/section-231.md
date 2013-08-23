@@ -1,0 +1,6 @@
+# 231. Izivumelwano zamazwe ngamazwe
+(1) Ukuxoxisana nokusayinwa kwazo zonke izivumelwano zamazwe ngamazwe kungumsebenzi woMkhandlu Ophethe Kazwelonke.
+(2) Isivumelwano samazwe ngamazwe sibophezela iRiphabhuliki kuphela ngemuva kokuthi samukelwe ngesinqumo esithathwe ndawo zombili yiPhalamende kanye noMkhandlu Wezifundazwe Kazwelonke, ngaphandle kwalapho kuyisivumelwano esiphawulwe esigatshaneni sesi-(3).
+(3) Isivumelwano samazwe ngamazwe sohlobo oluphathelene nezobuciko obuthile, nezokuhambisa kahle imisebenzi noma ezokuphatha, noma isivumelwano esingadingi ukwemukelwa noma ukwesekwa, esenziwe nguMkhandlu Ophethe, sibophezela iRiphabhuliki ngaphandle kokwamukelwa yisiGungu Sikazwelonke noma uMkhandlu Wezifundazwe Kazwelonke, kodwa kufanele sethulwe phambi kwePhalamende kanye noMkhandlu kungakedluli ngesikhathi esifanele.
+(4) Noma yisiphi isivumelwano samazwe ngamazwe siba ngumthetho kuRiphabhuliki uma senziwe umthetho ngokushaywa komthetho kazwelonke; kodwa isimiso sesivumelwano esizisebenzayo ngokwaso esamukelwe yiPhalamende singumthetho eRiphabhuliki ngaphandle kwalapho siphambene noMthethosisekelo noma uMthetho Wephalamende.
+(5) IRiphabhuliki iboshezelwa yizivumelwano zamazwe ngamazwe ezazibophelela iRiphabhuliki ngesikhathi uMthethosisekelo uqala ukusebenza.

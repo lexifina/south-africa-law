@@ -1,0 +1,8 @@
+# 53. Diphetho
+(1) Ka ntle le ge Molaotheo o laela ka tsela e nngwe -
+(a) bontši bja maloko a Seboka sa Maloko a Palamente bo swanetše go ba gona pele ga ge bouto e ka tšewa mabapi le Molaokakanywa goba go fetolwa ga Molaokakanywa;
+(b) bonyane bja maloko a teetharong bo swanetše go ba gona pele ga ge go ka boutelwa taba efe goba efe Sebokeng; gomme
+(c) ditaba ka moka tšeo di lego pele ga Seboka sa Maloko a Palamente di phethwa ka bontši bja dibouto tšeo di dirilwego.
+(2) Leloko la Seboka sa Maloko a Palamente leo le swerego marapo kopanong ya Seboka sa Maloko a Palamente ga le na bouto ya ngangišano, efela -
+(a) le swanetše go dira bouto ya makgaolakgang ge go na le palo ya dibouto tša go lekana mahlakoreng ka moka a taba; gomme
+(b) a ka dira bouto ya ngangišano ge taba e swanetše go phethwa ka thekgo ya dibouto tša bonyane bja peditharong ya maloko a Seboka sa Maloko a Palamente.

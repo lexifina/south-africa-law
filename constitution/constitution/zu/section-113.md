@@ -1,0 +1,2 @@
+# 113. Amalungelo ezithunywa ezigcwele kwizishayamthetho zezifundazwe
+Izithunywa zesifundazwe ezisebenza ngokugcwele eMkhwandlwini kaZwelonke weziFundazwe zingahambela isishayamthetho futhi zikhulume kwizishayamthetho zezifundazwe zazo kanye nasemakomitini azo, kodwa azivunyelwe ukuvota. Isishayamthetho singadinga ukuba isithunywa esisebenza ngokugcwele ukuba siye kusishayamthetho noma emakomidini aso.

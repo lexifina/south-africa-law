@@ -1,0 +1,3 @@
+# 209. Ukumiswa nokulawulwa kwemisebenzi yobunhloli
+(1) Noma yimiphi imisebenzi yobunhloli, ngaphandle kwengxenye yobunhloli engaphansi kombutho wezokuvikela, ingamiswa kuphela nguMongameli, njengenhloko ephethe kuzwelonke, futhi kuphela njengokusho komthetho kazwelonke.
+(2) UMongameli njengenhloko ephethe kuzwelonke kufanele aqokele esikhundleni umuntu wesifazane noma wesilisa njengenhloko yezomsebenzi ngamunye wobunhloli, omiswe ngokwesigatshana soku-(1), futhi kufanele athathe isibopho ngokwezombusazwe mayelana nokulawulwa nokuyalelwa kwanoma yimiphi yale misebenzi noma aqoke ilungu leKhabinethi okuyilona elizothatha leso sibopho.

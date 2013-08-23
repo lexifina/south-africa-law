@@ -1,0 +1,6 @@
+# 9. Ku ringana
+(1) Un’wana na un’wana u na ku ringana emahlweni ka nawu naswona u na mfanelo yo sirheleriwa hi ku ringana no vuyeriwa hi nawu.
+(2) Ku ringana swi katsa ku tiphina lo ku heleleke ko ringana hi timfanelo hinkwato na ntshuxeko. Ku tlakusa ku fikelela ku ringana, milawu na mimpimo yin’wana leyi endleriweke ku sirhelela kumbe ku antswisa vanhu, kumbe mitlawa ya vanhu, lava tshikileriweke hi xihlawuhlawu xo ka xi nga lulamangi swi nga endliwa.
+(3) Mfumo wu nge endli xihlawuhlawu xo ka xi nga ri kahle xo kongoma kumbe xi nga kongomi ehenhla ka munhu wihi na wihi hi xivangelo xin’we kumbe swo tala, ku katsa rixaka, rimbewu, ku biha emirini, xiyimo xa vukati, rixaka kumbe ntlawa wa vutumbuluki, muhlovo, nhlavutelo wa swa rimbewu, vukhale, vutsoniwa, vukhongeri, ripfalo, ku tshembha, mfuwo, ririmi na mbeleko.
+(4) A ku na munhu la nga ta endla xihlawuhlawu hi ku kongoma kumbe a nga kongomi ehenhla ka munhu wihi kumbe wihi hi xivangelo xin’we kumbe swo tala hi ku landza xiyengentsongo xa (3). Milawu ya rixaka yi fanele ku tirhisiwa sivela xihlawuhlawu lexi nga amukelekiki.
+(5) Xihlawuhlawu hi xivangelo xin’we kumbe swo tala leswi longoloxiweke eka xiyengentsongo xa (3) a xi lulamanga handle ka loko swi kumekile leswaku xihlawuhlawu a xi lulamile.

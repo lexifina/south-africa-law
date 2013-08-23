@@ -1,0 +1,2 @@
+# 113. Ditokelo tša baemedi ba go ya go ile ba makgotlapeamelao a diprofense
+Ditokelo tša baemedi ba go ya go ile ba makgotlapeamelao a diprofense ba go ya go Khansele ya Setšhaba ya Diprofense ba ka tla, ebile ba ka bolela ka, makgotlapeamelao a diprofense a tšona le dikomiti tša yona, efela ba ka se boute. Lekgotlapeamelao le ka nyaka moemedi wa go ya go ile go tla ka lekgotlapeamelaong goba dikomiting tša lona.

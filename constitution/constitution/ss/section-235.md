@@ -1,0 +1,2 @@
+# 235. Kutibusa ngekwakho
+Lilungelo labo bonkhe bantfu baseNingizimu Afrika lekutibusa ngekwabo njengoba lichaziwe kuloMtsetfosisekelo, alishiyi ngaphandle, ngekhatsi kweluhlakamsebenti walelilungelo, kuhlonishwa kwemcabango ngelilungelo lekutibusa ngekwawo ummango lobunjwe ngemasiko lafanako nelulwimi lolufanako ngekwentalelwane, indzawo letsite khona lapha eRiphabhulikhi noma futsi ngayiphi lenye indlela, lencunywe ngumtsetfo wavelonkhe.

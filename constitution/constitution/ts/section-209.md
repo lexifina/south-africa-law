@@ -1,0 +1,3 @@
+# 209. Ku simekiwa na ku lawuriwa ka mitirho ya vuhlori
+(1) Vutirheli byihi na byihi bya Vuhlorhi, handle ka swiyenge swa vuhlori swa vuthu ra vusirheleri na swa Mitirho ya Maphorisa, byi fanele ku simekiwa hi Presidente tanihi nhloko ya huvonkulu ya rixaka, naswona ntsena hi ku landza milawu ya tiko.
+(2) Presidente tanihi nhloko ya huvonkulu ya rixaka u fanele ku thola wansati kumbe wanuna ku va nhloko ya vutirheli byin’wana na byin’wana bya Vuhlori lebyi simekiweke hi ku landza xiyengentsongo xa (1), naswona u fanele kumbe a teka Vutihlamuleri bya xipolitiki bya malawuriwele na ku leteriwa ka byihi na byihi vutirheli byelebyo, kumbe a hlawula xirho xa Khabinete ku teka vutihlamuleri byelebyo.

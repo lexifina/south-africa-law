@@ -1,0 +1,7 @@
+# 227. Swihlovo swa rixaka swa timali ta Swifundzankulu na mimfumo ya tindhawu
+(1) Mfumo wa muganga na xifundzankulu xin’wana na xin’wana –
+(a) xi na mfanelo eka nkavelo lowu ringaneleke wa timali ta tiko leti hlengeletiweke tiko hinkwaro ku endlela leswaku kota ku endla Mitirho ya masungulo no tirha mitirho leyi swi averiweke yona; kumbe
+(b) xi nga ha amukela minkavelo yin’wana yo huma eka mfumo wa mali ya tiko ya rixaka, ku nga va ku ri na swipimelo kumbe ku ri hava.
+(2) Timali ta Tiko to tlhandlekela leti hlengeletiweke hi Swifundzankulu kumbe timasipala a ti fanelanga ku susiwa eka nkavelo wa vona wa mali ya tiko leyi hlengeletiweke tiko hinkwaro, kumbe ku suka eka minkavelo yin’wana va nyikiweke yona ku huma eka mali ya tiko ya mfumo wa rixaka. Hi ndlela yeleyo, ku hava xiboho ehenhla ka mfumo wa rixaka xo ririsa Swifundzankulu kumbe timasipala lava va nga hlengeleteki mali ya tiko ku ringanana na ku fambisana na matimba ya tona yo kota ku kondletela no kuma timali ta nkwama na mali ya swibalo.
+(3) Nkavelo leri ringaneleke wa xifundzankulu eka mali ya tiko leyi hlengeletiweke wu fanele ku hundziseriwa eka xifundzankulu xelexo hi ku hatlisa naswona wu nga hungutiwangi, handle ka loko ku hundzisela koloko ku yimisiwile hi ku landza xiyenge xa 216.
+(4) Xifundzankulu xi fanele ku tiendlela xona n’wina swihlovo swihi na swihi leswi xi swi lavaka, hi ku landza kungu ra vumbiwa ra xona ra xifundzankulu, swihlovo swo tlhandlekela ehenhla ka swilaveko swa xona leswi languteriwele eka Vumbiwa leri.

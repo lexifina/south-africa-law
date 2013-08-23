@@ -1,0 +1,6 @@
+# 9. Ukulingana
+(1) Boke abantu bayalingana phambi komThetho, begodu banelungelo lokuvikeleka kanye nokusizwa mThetho ngokulinganako.
+(2) Ukulingana kufaka hlangana ukuthabela amalungelo nepumelelo ngokuzeleko nangokulingana. Ukuthuthukisa ukufikeleleka kokulingana, imithetho begodu namanye amagadango ahlelelwe ukuvikela namkha ukuthuthukisa abantu, namkha iinqhema zabantu ebegade zidlelezelwe ngebanga lebandlululo elingasifeya.
+(3) Angekhe kwenzeka bona umBuso ubandlulule ngokungasifeya, bunqopha namkha ingasibunqopha nanyana ngubani ngombandela owodwa nakha ngaphezulu, ukufaka hlangana ukubandlulula ngokwebala, ngokobulili, ngokobana umuntu usidisi, utjhadile namkha akakatjhadi, ngokobuhlobo ngokobana umuntu udabuka kusiphi isitjhaba, ngokombala, ngokuzibandakanya nobulili obuthileko, ngeminyaka yobudala, ngokukhubazeka, ngokwekolo, unembeza, ikolelo, ngokwamasiko, ngokwelimi nango kubelethwa.
+(4) Akekho umuntu okungenzeka bona abandlululwe nginayana ngubani ngokungasifeya, bunqopha namkha awa, ngombandela owodwa nanyana ngaphezulu, ngokuya kwesigatjana (3). UmThetho wenarha wokuvimbela namkha wokujamisa ibandlulo elingasifeya kumele uphasiswe.
+(5) Ibandlululo ngebanga lombandela owodwa namkha ngaphezulu erheliswe kusigatjana (3) ayisifeya ngaphandle kobana kutholakale bona ibandlululweli kwamambala lifeya.

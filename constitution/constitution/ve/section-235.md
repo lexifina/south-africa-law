@@ -1,0 +1,2 @@
+# 235. Pfanelo dza vhathu dza u kona u ḓiitela muvhuso une vha funa
+Pfanelo ya vhathu vha Afrika Tshipembe vhoṱhe ya u kona u ḓiitela muvhuso une vha funa, sa zwe zwa sumbedziswa zwone kha Ndayotewa, a zwi thivheli kha uyu mutheo wa iyi pfanelo, u ṱanganedza muhumbulo wa pfanelo ya u ḓiitela muvhuso nga tshitshavha tshifhio na tshifhio tshine tsha vha na mvelele na luambo luthihi kha tshipiḓa tsha shango tsha Riphabuḽiki kana nga iṅwe nḓila, yo tiwaho nga mulayo wa lushaka.

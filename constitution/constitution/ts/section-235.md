@@ -1,0 +1,2 @@
+# 235. Ku tiyimisela
+Mfanelo ya vanhu va Afrika Dzonga hinkwavo ka vona eka ku tiyimela mfuwo ka rixaka hi swa, tanihi laha swi hlamuseriweke eka Vumbiwa leri, a swi siyi ehandle, hi ku tirhela endzeni ka pulani ya matirhelo ya mfanelo leyi, ku amukeriwa ka mianakanyo ya mfanelo yo tiyimela hi swa mfuwo wa rixaka eka muganga wihi na wihi lowu avelanaka ndzhaka yin’we ya mfuwo na ririmi, endzeni ka ndhawu leyi nga xiphemu xa mfumo laha Riphabliki kumbe hi ndlela yihi na yihi yin’wana, leyi vekiweke hi milawu ya tiko.

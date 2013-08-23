@@ -1,0 +1,515 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "s. 46",
+      "note": "[Sigatjana (1) siChitjiyelwe sigaba 1 seMtsetfo 2 wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 46",
+      "note": "[Ngekwesigatjana (1) seMtsetfo wesichibiyelo seLishumi seMtsetfosisekelo wanga-2003 nangekwesi- gabaseMtsetfo weSichibiyelo seLishumi neSihlanu seMtsetfosisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 47",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 2 seMtsetfo weLishumi wekuChitjiyelwa kweMtsetfosisekelo wanga-2003, nangesigaba 2 seMtsetfo weSichibiyelo weLishumi nesihlanu weMtsetfosisekelo wanga-2008.]Nangekwesigaba 1 seMtsetfo weLishumi neSihlanu wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 49",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 1 seMtsetfo weSihlanu wekuChitjiyelwa kweMtsetfosisekelo wanga-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 51",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 1 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 52",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 2 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 54",
+      "note": "[Sigaba 54 sivalwe ngesigaba 3 seMtsetfo 34 wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[Sigatjana (1) siChitjiyelwe sigaba 4 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[Sigaba 58 sichibiyelwe ngekwesigaba 4 seMtsetfo wekuchitjilelwa kweMtsetfosisekelo wanga-2001]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 1 seMtsetfo weMfica wekuChitjiyelwa kweMtsetfosisekelo wanga-2002.] nangesigaba1 seMtsetfo weLishumi naKune wekuChitjilelwa kweMtsetfosisekelo wanga-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 2 seMtsetfo weMfica wekuChitjiyelwa kweMtsetfosisekelo wanga-2002 nangekwesigaba 4 seMtsetfo weLishumi naKune wekuChitjiyelwa kweMtsetfosisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 64",
+      "note": "[Sigatjana (4) sivalwe ngesigaba 5 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 1(a) seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 1(b) seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 76",
+      "note": "[Indzima(b) ivalwe ngesigaba 1 seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfosisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 77",
+      "note": "[Sigaba 77 sivalwe ngesigaba 2 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 84",
+      "note": "[Emavi ekuhlonipha akhishwe kuMtsetfo loshicilelwe kuGazethi yaHulumende 24155 yangeNgongoni 6 2002 nakuGazethi yaHulumende 25213 yangaKholwane 2003]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 6 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 6 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 90",
+      "note": "[Sigatjana (4) sengetwe ngesigaba 1 seMtsetfo weKucala wekuChitjiyelwa kweMtsetfosisekelo wanga-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 93",
+      "note": "[Sigaba 93 sivalwe ngesigaba 7 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Sihloko siChitjiyelwe ngekwesigaba 2(a) weMtsetfo weLishumi wekuChitjiyelwa kweMtsetfosisekelo wanga-2003]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Sigatjana (1) siChitjiyelwe sigaba 2(b) seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 2(c) seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Sigaba 100 siChitjiyelwe sigaba 2(a) seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Indzima (g) ivalwe ngesigaba 3 seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfosisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 105",
+      "note": "[Sigatjana (1) siChitjiyelwe ngesigaba 3 seMtsetfo weLishumi wekuChitjiyelwa kweMtsetfosisekelo wanga-2003.] nangekwesigatjana (3) lesingetwe ngekwesigaba 4 seMtsetfo weLishumi neSihlanu wekuChitjilelwa kweMtsetfosisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 106",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 4 seMtsetfo weLishumi wekuChitjiyelwa kweMtsetfosisekelo wanga-2003. nangekwesigaba 4 seMtsetfo wesiChibiyelo seLishumi naKune seMtsetfosisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 1 seMtsetfo weSine wekuChitjiyelwa kweMtsetfosisekelo wanga-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 110",
+      "note": "[Sigatjana 1 sivalwe ngesigaba 9 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 111",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 9 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 120",
+      "note": "[Sigaba 120 sivalwe ngesigaba 3 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 10 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 10 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 139",
+      "note": "[Sigaba 139 sivalwe ngesigaba 4 seMtsetfo weLishumi naKunye wekuChitjiyelwa kweMtsetfosisekelo wanga-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 155",
+      "note": "[Sigatjana (6A) singeniswe ngesigaba 1 seMtsetfo 87 wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 1(a) seMtsetfo weSiphohlongo wekuChitjiyelwa kweMtsetfosisekelo wanga-2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 1(b) seMtsetfo weSiphohlongo wekuChitjiyelwa kweMtsetfosisekelo wanga-2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Sigatjana (4) sivalwe ngesigaba 2 seMtsetfo weSitsatfu wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Umugca (b) ucitfwe ngesigaba 3 seMtsetfo weLishumi naKubili wekuChitjiyelwa kweMtsetfosisekelo wanga-2005]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 158",
+      "note": "[Sigatjana (3) sengetwe ngesigaba 4 seMtsetfo weLishumi neSihlanu wekuChitjiyelwa kweMtset- fosisekelo wanga-2008 nangeMtsetfo weLishumi neSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 159",
+      "note": "[Sigaba 159 sivalwe ngesigaba 1 seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 163",
+      "note": "[Indzima (b) ivalwe ngesigaba 4 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 165",
+      "note": "[Sigatjana (6) sengetwe nguMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 166",
+      "note": "[Sigaba 166 sivalwe ngesigaba 2 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 11 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 3 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtset- fosisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Sigatjana (5) sivalwe ngesigaba 3 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtset- fosisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 12 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 12 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 4 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtset- fosisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 169",
+      "note": "[Sigaba 169 sivalwe ngesigaba 5 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 170",
+      "note": "[Sigaba 170 sivalwe ngesigaba 6 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 173",
+      "note": "[Sigaba 173 sivalwe ngesigaba 8 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 13 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Sigatjana (4) sivalwe ngesigaba 13 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 14 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001 futsi sivalwe ngesigaba 9 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 176",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 15 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Indzima(b) ivalwe ngesigaba 16 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Indzima (k) ivalwe ngesigaba 2 seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998 sigaba 16(b) seMtsetfo weSitfupha wanga-2001 futsi sivalwe ngesigaba 9 seMtsetfo weLishumi nesikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Sigatjana (7) sifakwe ngesigaba 2(b) seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998 saphindze savalwa ngesigaba 16(c) seMtsetfo weSitfupha wekuChitjiyelwa kweMtset- fosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Sigatjana (8) sifakwe ngesigaba 2(b) seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 181",
+      "note": "[Indzima(b) iChitjiyelwe ngesigaba 4 seMtsetfo 65 wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 184",
+      "note": "[Sigaba 184 siChitjiyelwe ngesigaba 4 seMtsetfo 65 wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 185",
+      "note": "[Sigatjana (3) siChitjiyelwe ngesigaba 4 seMtsetfo 65 wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 193",
+      "note": "[Indzima (a) iChitjiyelwe ngesigaba 4 seMtsetfo 65 wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 196",
+      "note": "[Indzima (g) ifakwe ngesigaba 3 seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Sigatjana (2) sivalwe ngesigaba 5(a) seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 5(b) seMtsetfo 6weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 217",
+      "note": "[Sigatjana (3) sivalwe ngesigaba 6 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Sigatjana (1) sivalwe ngesigaba 7(a) seMtsetfo weSihlanu wekuChitjiyelwa kweMtsetfosisekelo wanga-1999.] [uvalwe ngesigatjana 7(a) weMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2001]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Sigatjana (1A) sifakwe ngesigaba 7(b) seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Sigatjana (4) sifakwe ngesigaba 8 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 227",
+      "note": "[Lilanga lekucala kusebenta kwesigaba 227: 1 Bhimbidvwane 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Indzima(b) ivalwe ngesigaba 9 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Lilanga lekucala kusebenta kwesigaba 228: 1 Bhimbidvwane 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 229",
+      "note": "[Lilanga lekucala kusebenta kwesigaba 229: 1 Bhimbidvwane 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[Sigaba 230 sivalwe ngesigaba 10 seMtsetfo weSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "s. 230A",
+      "note": "[Sigaba 230A sifakwe ngesigaba 17 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ishejuli 1A ifakwe ngeMtsetfo welishumi nesikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2005 nalovalwe ngesigaba 1 seMtsetfo weLishumi nakuTsatfu wekuChitjilelwa kweMtsetfo- sisekelo wanga-2007 nangeMtsetfo weLishumi neSikhombisa wekuChitjiyelwa kweMtsetfosisekelo wanga-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kuhlukaniswa kwesifundza saseMpumalanga Koloni lokuvalwe nguMtsetfo weLishumi nakuTsatfu wekuChitjiyelwa kweMtsetfosisekelo wanga-2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kuhlukaniswa kwesifundza saseGauteng lokuvalwe nguMtsetfo welishumi nesitfupha wekuChitji- yelwa kweMtsetfosisekelo wanga-2009 ngesatiso 1490 wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ngekubuka libalave nombolo 4 lovalwe ngekwesigaba 1(a) seMtsetfo welishumi nesitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2009]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kuhlukaniswa kwesifundza saKwa-Zulu Natal lokuvalwe nguMtsetfo welishumi nesitfupha wekuCh- itjiyelwa kweMtsetfosisekelo wanga-2007]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kuhlukaniswa kwesifundza sase-North West lokuvalwe nguMtsetfo welishumi nesitfupha wekuCh- itjiyelwa kweMtsetfosisekelo wanga-2009 ngesatiso 1490 sanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ngekubuka libalave nombolo 5 lovalwe ngekwesigaba 1(b) seMtsetfo welishumi nesitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2009 ]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 2",
+      "note": "[IShejuli 2 iChitjiyelwe ngesigaba 2 seMtsetfo 35 wanga-1997 yaphindze yavalwa ngesigaba 18 seMtsetfo 34 wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[IShejuli 3 iChitjiyelwe ngesigaba 2 seMtsetfo weSine wanga-1999 nesigaba 19 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsethosisekelo wanga-2001 kanye nesigaba 3 seMtsetfo weMfica wekuChitjiyelwa kweMtsetfosisekelo wanga 2002 nangekwesigaba 1 seMtsetfo weLishumi naKune wekuChitjiyelwa kweMtsetfosisekelo.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Liphuzu 9 livalwe ngesigaba 19 seMtsetfo 34 wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Liphuzu 3 lifakwe ngesigaba 2 seMtsetfo 3 wanga-1999 saphindze savalwa ngesigaba 3 seMtsetfo wemfica wanga-2002. Nangekwesigaba 5(a) seMtsetfo weLishumi naKune wekuChitjiyelwa kweMtsetfosisekelo wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Liphuzu 4 lifakwe ngesigaba 5(b) seMtsetfo weLishumi naKune wekuChitjiyelwa wanga-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[IShejuli 6 iChitjiyelwe ngesigaba 3 seMtsetfo weKucala wekuChitjiyelwa kweMtsetfosisekelo wanga-1997, sigaba 5 semtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998 kanye nesigaba 20 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 16(2)(b) livalwe ngesigaba 20 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 16(3)(b) livalwe ngesigaba 20 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfo- sisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 16(7) lifakwe ngesigaba 20 seMtsetfo weSitfupha wekuChitjiyelwa kweMtsetfosisekelo wanga-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Indzima(b) ivalwe ngesigaba 4 seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 22(2) lifakwe ngesigaba 3 seMtsetfo weKucala wekuChitjiyelwa kweMtsetfosisekelo wanga-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 26 (1)(a) livalwe ngesigaba 5(a) seMtsetfoweSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzwana 26(1)(b) livalwe ngesigaba 5(a) seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Liphuzu 26(2) liChitjiyelwe sigaba 5(b) seMtsetfo weSibili wekuChitjiyelwa kweMtsetfosisekelo wanga-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6A",
+      "note": "[IShejuli 6A ifakwe ngesigaba 6 seMtsetfo 2 wanga-2003. Yesulwa ngekwesigaba 6 seMtsetfo weLishumi naKune wekuChitjiyelwa kweMtsetfosisekelo wanga2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    },
+    {
+      "provision": "schedule 6B",
+      "note": "[IShejuli 6B, ngaphambilini lebeyishejuli 6A, ifakwe ngekwesigaba 2 weMtsetfo weSiphohlongo wekuChitjiyelwa kweMtsetfosisekelo yabuye yaChitjiyelwa ngesigaba 5 seMtsetfo weLishumi weku- Chitjiyelwa kweMtsetfosisekelo wanga-2003 futsi yacitfwa ngekwesigaba 5 seMtsetfo weLishumi neSihlanu wekuChitjiyelwa kweMtsetfosisekelo wanga-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf"
+    }
+  ]
+}

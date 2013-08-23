@@ -1,0 +1,2 @@
+# 235. Umaziphathe
+Ilungelo labantu beSewula Afrika loke lokuziphatha komphakathi othileko ngokwesiko nelimi lawo, njengobana kutjengiswa tjhatjhalazi mThethosisekelo lo, akuvimbeli, ngaphakathi kwesijamiso selungelo leli, ukubonelelwa kwelungelo lokuzibumba ngokwesiko nelimi kwanoma ngimuphi umphakathi ohlanganyela isiko nelimi elifanako, ngaphakathi kwenye nenye ingcenye yeRiphabhliki, namkha ngananyana ngiyiphi indlela ebekwe mThetho weNarha.

@@ -1,0 +1,2 @@
+# 235. Selfbeskikking
+Die Suid-Afrikaanse bevolking as geheel se reg op selfbeskikking, soos in hierdie Grondwet vergestalt, belet nie, binne die raamwerk van dié reg, die erkenning nie van die konsep van die reg van enige gemeenskap wat ŉ gemeenskaplike kultuur- en taalerfenis deel, op selfbeskikking binne ŉ territoriale entiteit in die Republiek of op enige ander wyse, soos deur nasionale wetgewing bepaal.

@@ -1,0 +1,3 @@
+# 154. Bomasepala mmusong wa kopanelo
+(1) Mmuso wa naha le wa provense, ka ditsela tsa lekgotla la ketsamolao le ka ditsela tse ding di lokela ho tshehetsa le ho matlafatsa bokgoni ba bomasepala ho sebetsa merero ya bona, ho sebedisa matla a bona le ho phethisa mesebetsi ya bona.
+(2) ketso ya molao wa naha kapa wa provense a amang boemo, mekgatlo, matla kapa mesebetsi ya mmuso ya selehae o lokela ho phatlalletswa ho baahi hore ba o hlahlobe ba be ba hlahise maikutlo mabapi le ona pele o hlahisetswa Seboka sa Naha kapa lekgotla la provense la ketsamolao, ka mokgwa o tla dumella hore ho be le mmuso wa selehae, masepala ya hlophisitsweng le batho ba bang ba nang le kgahleho hore ba be le boemedi ho ya ka ketso ya molao.

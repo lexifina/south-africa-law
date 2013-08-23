@@ -1,0 +1,525 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "s. 46",
+      "note": "[Isigatjana. (1) sitjhugululwe ngesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2003 begodu nesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi naHlanu lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 47",
+      "note": "[Isigatjana (3) sijanyiselelwe ngesigaba 2 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2003 begodu nesigaba 2 somThethosisekelo oliTjhuguluko leTjhumi naHlanu lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 49",
+      "note": "[Isigatjana 2 sijanyiselelwe ngesigaba 1 somThethosisekelo oliTjhuguluko lesiHlanu lomThetho womnyaka we-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 51",
+      "note": "[Isigatjana (1) sijanyiselelwe ngesigaba 1 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 52",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 2 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 54",
+      "note": "[Isigaba. 54 sijanyiselelwe ngesigaba 3 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[Isigatjana 58 sitjhugululwe ngesigaba 4 somThethosisekelo oliThuguluko lesiThandathu lomThetho 6 womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Ipharagrafu (b) isulwe ngesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 1 somThethosisekelo oliTjhuguluko leThoba lomThetho womnyaka we -2002 begodu nesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Ipharagrafu (b) isulwe ngesigaba 2 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Isigatjana 3 sijanyiselelwe ngesigaba 2 somThethosisekelo oliTjhuguluko leThoba lomThetho womnyaka we -2002 begodu sajanyiselelwa ngesigaba 2 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 64",
+      "note": "[Isigatjana (4) sijanyiselelwe ngesigaba 5 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 1(a) somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Isigatjana (3) sijanyiselelwe ngesigaba 1 (b) somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 76",
+      "note": "[Isigatjana (3) sijanyiselelwe ngesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 77",
+      "note": "[Isigatjana 77 sijanyiselelwe ngesigaba 2 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 84",
+      "note": "[Isaziso esivamileko: Iinkambiso ezikhethekileko zokuthokoza ezivezwa kuGazede kaRhulumende eyinomboro 24155 yamhlana zisi-6 kuNobayeni 2002 nakuGazede kaRhulumende eyinomboro 25213 yamhlana zima-25 kuVelabahlinze 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 6 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Isigatjana (3) sijanyiselelwe ngesigaba 6 somThethosisekelo oliTjhuguluko lesiThandathu somThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 90",
+      "note": "[Isigatjana (4) singezelelwe ngesigaba 1 somThethosisekelo oliTjhuguluko lokuThoma lomThetho womyaka we-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 93",
+      "note": "[Isigaba 93 sijanyiselewe ngesigaba 7 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isihloko sitjhugululwe ngesigaba 2 (a) somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isigatjana (1) sitjhugululwe ngesigaba 2 (b) somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 2 (c) somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isigatjana, 100 sitjhugululwe ngokwesigaba 2 (a) somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isigatjana (1) sijanyiselelwe ngesigaba 3 somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003 besajanyiselelwa ngesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi nambili lomThetho womnyaka we-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isigatjana. (2) sijanyiselelwe ngesigaba1 somThethosisekelo oliTjhuguluko leTjhumi nambili lomThetho womnyaka we-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isigaba 103 sijanyiselelwe ngesigaba 1 somThethosisekelo oliTjhuguluko leTjhumi nambili lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 105",
+      "note": "[Isigatjana (1) sijanyiselelwe ngesigaba 3 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2003 begodu sijanyiselelwe ngesigaba (3) somThethosisekelo oliTjhuguluko lesiNe lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 106",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 4 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2003 kanye nesigaba 4 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Isigatjana 2 sijanyiselelwe ngesigatjana 1 somThethosisekelo oliTjhguluko lesiNe lomThetho womnyaka we-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 110",
+      "note": "[Isigatjana (1) esijanyiselelwe ngesigaba 8 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 111",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 9 somThethsisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 120",
+      "note": "[Isigaba 120 sijanyiselelwe ngesigaba 3 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 10 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 10 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 139",
+      "note": "[Isigaba 139 sijanyiselelwe sigaba 4 somThethosisekelo oliTjhuguluko leTjhumi nanye lomThetho womnyaka we-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 155",
+      "note": "[Isigatjana. (6A) sifakwe ngokwesigaba 1 somThethosisekelo oliTjhuguluko lesiThathu lomThetho womnyaka we-1998 begodu sasulwa ngesigaba 2 somThethosisekelo oliTjhuguluko leTjhumi nambili lomThetho womnyaka we-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isigatjana 1 sijanyiselelwe sigaba 1 (a) somThethosisekelo oliTjhuguluko lobuNane lomThetho womnyaka we-2002 begodu nesigaba 3 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isigatjana (3) sijanyiselewe sigaba 1 (b) somThethosisekelo oliTjhuguluko lobuNane lomThetho womnyaka we-2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Ipharagrafu (b) ijanyiselelwe sigaba 3 somThethosisekelo oliTjhuguluko leTjhumi namBili lomThetho we-2005.] [Isigatjana (4) sijanyiselewe sigaba 2 somThethosisekelo oliTjhuguluko lesiThathu lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 158",
+      "note": "[Isigatjana 3 singezelelwe ngesigaba 4 soMthethosisekelo oliTjhuguluko leTjhumi nahlanu lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 159",
+      "note": "[Isigaba 159 sijanyiselelwe sigaba 1 somThethosisekelo oliTjhuguluko lesiBili lomThetho lomnyaka we-we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 163",
+      "note": "[Isigaba 163 (b) sijanyiselelwe sigaba 4 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 165",
+      "note": "[Isigatjana (6) singezelelwe sigaba 1 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 166",
+      "note": "[Isigatjana (c) bano-(e) bajanyiselelwe sigaba 2 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isigatjana (1) sijanyiselelwe sigaba 11 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 3 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isigatjana (5) sijanyiselelwe sigaba 3 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isigatjana (1) sijanyiselelwe sigaba 12 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isigatjana (2) sijanyiselelwe sigaba 12 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 4 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 169",
+      "note": "[Isigaba 169 sijanyiselelwe sigaba 4 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 170",
+      "note": "[Isigaba 170 sijanyiselelwe sigaba 5 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 172",
+      "note": "[Ipharagrafu (a) ijanyiselelwe ngesigaba 7 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 173",
+      "note": "[Isigaba 173 sijanyiselelwe sigaba 8 somThethosisekelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Isigatjana (3) sijanyiselelwe sigaba 13 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Isigatjana. (4) sijanyiselelwe sigaba 13 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we -2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[Isigaba 175 sijanyiselelwe sigaba 9 somThethosisekelelo oliTjhuguluko leTjhumi neKhomba lomThetho womnyaka we-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 176",
+      "note": "[Isigatjana (1) sijanyiselwe sigaba 15 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we- 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Ipharagrafu (b) ijanyiselelwe sigaba 16 (a) somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Ipharagrafu (k) ijanyiselelwe sigaba 2 (a) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998 begodu nesigaba 16 (b) somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isigatjana (7) singezelelwe sigaba 2 (b) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998 besajanyiselelwa sigaba 16 (c) somThethesisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isigatjana (8) singezelelwe sigaba 2(b) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 196",
+      "note": "[Ipharagrafu (g) ifakelelwe ngesigaba 3 somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 213",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 213: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 214",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 214: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 215",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 215: 1kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Isigatjana (2) sijanyiselelwe ngesigaba 5 (a) somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Isigatjana 3 sitjhugululwe sigaba 5 (b) somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 217",
+      "note": "[Isigatjana (3) sijanyiselwe sigaba 6 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 218",
+      "note": "[Ilanga lokuthoma kwesigaba 218: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Isigatjana (1) sijanyiselelwe ngesigaba 2 somThethosisekelo oliTjhuguluko lesiHlanu somThetho womnyaka we-1999 ojanyiselelwe ngesigaba 7 (a) somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Isigatjana (1A) sifakwe ngokwesigaba 7 (b) somThethosiseko oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Isigatjana (4) sifakwe ngokwesigaba 8 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 226: 1 kuTjhirhweni1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 227",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 227: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Ipharagrafu (b) ijanyiselelwe sigaba 9 somThethosisekelo oliTjhuguluko leKhomba lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 228: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 229",
+      "note": "[Ilanga lokuthoma ukusebenza kwesigaba 229: 1 kuTjhirhweni 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[Isigaba 230 sijanyiselelwe sigaba 10 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "s. 230A",
+      "note": "[Isigaba 230A sifakwe ngokwesigaba 17 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[IHlelo 1A lifakwe sigaba 4 soMThethosisekelo oliTjhuguluko leTjhumi nambili lomThetho womnyaka we-2005 nangesigaba 1 soMThethosisekelo oliTjhuguluko leTjhumi nantathu lomThetho womnyaka we-2007 nangoMThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukuqintwa kwemikhawulo yesiFunda sePumalanga-Kapa kujanyiselelwe Mthethosisekelo oliTjhugu- luko leTjhumi nantathu lomThetho womnyaka we-2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukusikwa kwemikhawulo yesiFunda se-Gauteng kutjhugululwe mThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ireferensi yemebhe Nomboro 4 kuNothisi 1490 we-2008 ijanyiselelwe sigaba 1(a) somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukusikwa kwemikhawulo yesifunda saKwaZulu-Natal kutjhugululwe mThethosisekelo oliTjhuguluko leTjhumi naNtathu lomThetho womnyaka we-2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukusikwa kwemikhawulo yesiFunda seTlhagwini –Tjhingalanga kutjhugululwe mThethosisekelo oliTjhuguluko leTjhumi nesiThandathu lomThetho womnyaka we-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ireferensi yemebhe Nomboro 5 ijanyiselelwe sigaba 1(b) somThethosisekelo oliTjhuguluko leTjhumi nesiThandathu lomThetho womnyaka we-2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 2",
+      "note": "[IHlelo 2 litjhugululwe ngokwesigaba 2 somThethosisekelo oliTjhuguluko lokuThoma lomThetho womnyaka we-1997 beyajanyiselelwa sigaba 18 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[IHlelo 3 litjhugululwe ngokwesigaba 2 somThethosisekelo oliTjhuguluko lesiNe lomThetho womnyaka we-1999, begodu ngokwesigatjana 19 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001 nangesigaba 3 soMthethosisekelo oliTjhuguluko leThoba lomThetho womnyaka we-2002 kanye nesigaba 5 somThethosisekelo oliTjhuguluko leTjhumi nane womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[I-ayithemu 3 ingezelelwe ngesigaba 2 somThethosisekelo oliTjhuguluko lesiNe lomThetho womnyaka we-2009 begodu wajanyiselelwa ngesigaba 3 somThethosisekelo oliTjhuguluko leThoba lomThetho womnyaka we-2002 kanye nesigaba 5(a) somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[I-ayithemu 4 ingezelelwe sigaba 5(b) soMthethosisekelo oliTjhuguluko leTjhumi nane lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[IHlelo 6 itjhugululwe sigaba 3 somThethosisekelo oliTjhuguluko lekuThoma lomThetho womnyaka we-1997,nangesigaba 5 somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998 kanye nangesigaba 20 somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[I-ayithemana (b) isulwe ngokwesigaba 20 (a) somThethosisekelo oliTjhugululo lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[[I-ayithemana (b) isulwe ngokwesigaba 20 (a) somThethosisekelo oliTjhuguluko lesiThandathu lomThetho womnyaka we-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[I-ayithemana (7) ifakwe ngokwesigaba 20 (b) somThethosisekelo oliTjhuguluko lesiThandathu lomThetho we- 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Indima (b) itjhugululwe sigaba 4 somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[I-ayithemana (2) ifakwe ngokwesigaba 3 somThethosisekelo oliTjhuguluko lokuThoma lomThetho womnyaka we-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[I-ayithemana (a) ijanyiselelwe ngokwesigaba 5 (a) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[I-ayithemana (b) ijanyiselelwe sigaba 5(a) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[[I-ayithemu (2) itjhugululwe sigaba 5 (b) somThethosisekelo oliTjhuguluko lesiBili lomThetho womnyaka we-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6A",
+      "note": "[IHlelo 6A elifakwe isigaba 6 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we- 2003 yasulwa ngokwesigaba 6 somThethosisekelo oliTjhuguluko leTjhumi nane lomThetho we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    },
+    {
+      "provision": "schedule 6B",
+      "note": "[IHlelo 6B ebelaziwa njengeHlelo 6A phambilini elafakwa sigaba 2 somThethosisekelo oliTjhuguluko lobuNane lomThetho womnyaka we-2002 latjhugululwa ngokwesigaba 5 somThethosisekelo oliTjhu- guluko leTjhumi lomnyaka we -2003. Latjhugululwa yinomboro ngokwesigaba 6 somThethosisekelo oliTjhuguluko leTjhumi lomThetho womnyaka we-2003 laze lasulwa ngokwesigaba 5 somThetho- sisekelo oliTjhuguluko leTjhumi naHlanu lomThetho womnyaka we-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf"
+    }
+  ]
+}

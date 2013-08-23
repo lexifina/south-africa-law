@@ -1,0 +1,5 @@
+# 108. Ubude bexesha lezindlu zowiso-mthetho zamaphondo
+(1) Indlu yowiso-mthetho yephondo inyulelwa ixesha eliyiminyaka emihlanu.
+(2) Ukuba indlu yowiso-mthetho yephondo ithi ichithwe ngokwesiqendu 109, okanye xa kuphela ixesha layo, iNkulumbuso mayithi, ngokwenza isihlokomiso, imemelele ukuba kubekho unyulo ize ixele imihla yalo, lunyulo olo omalubekho zingaphelanga iintsuku ezingama-90 ukususela kumhla eyachithwa ngawo indlu yowiso-mthetho okanye ukususela kumhla wokuphela kwexesha layo.
+(3) Ukuba isiphumo sendlu yowiso-mthetho yephondo asibhengezwa lo gama kuselixesha elimiselwe ngokwesiqendu 190, okanye ukuba unyulo luthi luphuthiswe yinkundla, uMongameli makathi, ngokwenza isihlokomiso, amemelele olunye unyulo aze axele imihla yalo, lunyulo olo omalubekho zingaphelanga iintsuku ezingama-90 ukususela ekupheleni kwelo xesha okanye ukususela kumhla olwathi unyulo lwaphuthiswa ngawo.
+(4) Indlu yowiso-mthetho yephondo iqhubeka inako ukusebenza ukususela kwixesha echithwa ngalo okanye ukususela kwixesha lokuphelelwa kwayo, kude kube yimini eyandulela usuku lokuqala lokuvotela indlu yowiso-mthetho elandelayo.

@@ -1,0 +1,2 @@
+# 150. Nhlamuselo ya mikwetlembetano
+Loko ku karhi ku kambisisiwa nkwetlembetano lowu wu tikombaka wu ri kona exikarhi ka milawu ya tiko na milawu ya xifundzankulu, kumbe exikarhi ka milawu ya tiko na vumbiwa, ra xifundzankulu, khoto yin’wana na yin’wana yi fanele ku tilangela nhlamuselo yihi na yihi leyi twalaka ya milawu yeleyo kumbe ya vumbiwa leyi papalataka nkwetlembetano, ku tlula nhlamuselo yihi na yihi yo siva leyi vangaka nkwetlembetano.

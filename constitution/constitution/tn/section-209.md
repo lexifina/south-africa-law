@@ -1,0 +1,3 @@
+# 209. Go tlhomiwa le taolo ya ditirelo tsa botlhodi
+(1) Tirelo nngwe le nngwe ya botlhodi, ntle le karolo nngwe ya botlhodi ya matsholotshireletso kgotsa tirelo ya sepodisi, e ka tlhomiwa fela ke Moporesidente jaaka tlhogo ya Khuduthamaga ya bosetšhaba, le fela go ya ka molao wa bosetšhaba.
+(2) Moporesidente jaaka tlhogo ya khuduthamaga ya bosetšhaba o tshwanetse go tlhopha mosadi kgotsa monna jaaka tlhogo ya tirelo nngwe le nngwe ya tirelo ya botlhodi go ya ka karolotlaletso (1) e bile o tshwanetse go rwala maikarabelo a taolo ya sepolotiki a tsamaiso le taolo ya nngwe le nngwe ya ditirelo tseo, kgotsa a tlhopa tokololo ya Kabinete go rwala maikarabelo ao.

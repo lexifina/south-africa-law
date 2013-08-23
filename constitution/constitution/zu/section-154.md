@@ -1,0 +1,3 @@
+# 154. Ukubusa ngokubambisana komasipala
+(1) Uhulumeni kazwelonke kanye nohulumeni bezifundazwe, ngokusebenzisa umthetho nezinye izinyathelo, kufanele beseke futhi baqinise amandla omasipala okuphatha izindaba zabo, ukusebenzisa amandla abo nokwenza imisebenzi.
+(2) Umthetho kazwelonke ohlongozwayo noma wesifundazwe onomthelela esimweni, ezikhungweni, emandleni nasemsebenzini yohulumeni basekhaya kufanele ushicilelwe ukuze umphakathi uphawule ngaphambi kokuthi wethulwe ePhalamende noma kusishayamthetho sesifundazwe, ngendlela evumela uhulumeni wasekhaya ohlelekile, omasipala nabanye abantu abanentshisekelo, ithuba lokwethula iziphakamiso mayelana nomthetho ohlongozwayo.

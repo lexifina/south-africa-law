@@ -1,0 +1,2 @@
+# 170. Tikhoto tin’wana
+Tikhoto letin’wana hinkwato handle ka leti vuriweke eka xiyenge xa 167, 168 na 169 ti nga ha boha mhaka yihi na yihi leyi vekiweke hi Nawu wa Palamende, kambe tikhoto ta xiyimo xa le hansi ka xa Khoto ya le Henhla ya Afrika-Dzonga a ti fanelanga ku endla vulavisisi eka, kumbe ku teka xiboho ehenhla ka ku landzeleriwa ka vumbiwa hi milawu yihi na yihi kumbe matikhomele ya Presidente.

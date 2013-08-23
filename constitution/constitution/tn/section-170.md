@@ -1,0 +1,2 @@
+# 170. Dikgotlatshekelo tse Dinngwe
+Dikgotlatshekelo tsotlhe ntle le tse di tlhalositsweng mo dikarolotlaleletso 167, 168 le 169 di ka na tsa rarabolola morero mongwe le mongwe yo o tlhomamisitsweng ka Molao wa Palamente, mme kgotlatshekelo ya maemo a fa tlase go a Kgotlatshekelokgolo ya Aforika Borwa ga di a tshwanela go atlhatlha merero kgotsa taelo ya bomolaotheo jwa molao mongwe le mongwe kgotsa maitshwaro mangwe le mangwe a Moporesidente.

@@ -1,0 +1,4 @@
+# 211. Ukumukelwa
+(1) Iziko, ubujamo nendima edlalwa buRholi beNdabuko ngokuya komThetho wesintu, kuyamukelwa, ngaphasi komThethosisekelo.
+(2) Ilawulo lobuRholi beNdabuko lelo elihlonipha irherho lekambiso yomThetho wesiNtu lingasebenza ngokulawulwa nginanyana ngimuphi umThetho osebenzako namasiko, okufaka hlangana amatjhuguluko namkha ukwesulwa komThetho lowo namkha amasiko lawo.
+(3) Amakhotho kumele asebenzise umThetho wesiNtu lapho umThetho loyo usebenza khona, ngokulawulwa umThethosisekelo nomThetho wananyana ngimuphi omunye umThetho osebenza ngomThetho wesiNtu.

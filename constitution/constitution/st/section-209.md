@@ -1,0 +1,3 @@
+# 209. Ho thehwa le taolo ya ditshebeletso tsa mahlale
+(1) Ditshebeletso dife kapa dife tsa mahlale ntle ho makala a mahlale a ditshebeletso tsa tshireletso le tsa seponesa, di ka thehwa feela ke Mopresidente jwalo ka hlooho ya phethahatso ya naha, le teng tlasa molao wa naha.
+(2) Mopresidente jwalo ka hlooho ya lekgotla la phethahatso o lokela ho ho kgetha mosadi kapa monna e le hlooho ya tshebeletso tsa mahlale e thehilweng ke karolwana (1) mme o lokela ho amohela mosebetsi wa bopolotiki ka ho laola le tataiso ya ditshebeletso dife kapa dife kapa a romele setho sa kabinete ho ikarabella moo.

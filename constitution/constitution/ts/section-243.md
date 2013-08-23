@@ -1,0 +1,6 @@
+# 243. Nhlokomhaka yo koma na ku sungula ku tirha
+(1) Nawu lowu vuriwa Vumbiwa ra Riphabliki ra Afrika Dzonga, 1996, naswona wu sungula ku tirha hi ku hatlisa siku leri vekiwaka hi Presidente, hi xitiviso ku nga si hundza siku ra 1 Mawuwana 1997.
+(2) Presidente a nga ha veka masiku man’wana lama ma rhangelaka leri ri vuriwaka eka xiyengentsongo xa (1) ma nga ha vekiwa hi tlhelo ra makungu yo hambana ya Vumbiwa leri.
+(3) Handle ka loko matirhiselo ya kona ya vula swin’wana laha ku vuriwaka eka Vumbiwa nkarhi lowu Vumbiwa byi sunguleke ku tirha hawona, swi fanele ku tekiwa nkarhi lowu kungu rolero ri sunguleke ku tirha ha wona.
+(4) Loko siku ro hambana ri bohiwa eka xilaveko xihi na xihi xa Vumbiwa hi ku landza xiyengentsongo xa (2), kungu rihi na rihi leri yelanaka ra Vumbiwa ra Riphabliki ra Afrika Dzonga, 1993 (Nawu wa 200 wa 1993), leri vuriweke eka xitiviso, ra herisiwa ku sukela hi siku rolero.
+(5) Swiyenge swa 213, 214, 215, 216, 218, 226, 227, 228, 229, na 230 swi sungula ku tirha hi 1 Sunguti 1998. Kambe leswi a swi siveli ku tirhisa hi ku landza Vumbiwa leri ra mfumo wa milawu eka timhaka leti tihi na tihi ku nga si fika siku rero. Ku fikela siku rero timhaka kumbe tihi ta Vumbiwa ra Riphabliki ra Afrika Dzonga 1993, ti tshamaka ta ha tirha.

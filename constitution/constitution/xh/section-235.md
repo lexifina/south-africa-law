@@ -1,0 +1,2 @@
+# 235. Ukuzenzel’ izigqibo
+Ilungelo labantu baseMzantsi-Afrika xa bebonke lokuzenzel’ izigqibo, njengoko libonakaliswe kulo Mgaqo-siseko, alikuthinteli, kodwa ngokulawulwa yimida yeli lungelo, ukwamkelwa kwengcamango yelungelo lokuzenzel’ izigqibo kwalo naliphi na iqela loluntu elinelifa elifanayo lenkcubeko nolwimi, kumhlaba othile kwiRiphablikhi okanye ngenye indlela, egqitywe ngumthetho wepalamente wezwelonke.

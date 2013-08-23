@@ -1,0 +1,2 @@
+# 170. Dikgorotsheko tše dingwe
+Dikgorotshekelo ka moka ntle le tše hlalošitšwego go dikarolo 168 le 169 di ka tšea sephetho ka taba ye nngwe le ye nngwe yeo e laolwago ke Molao wa Palamente, eupša kgorotsheko ya maemo a ka fase ga a Kgorokgolo ya Afrika Borwa ga se ya swanela go dira dinyakišišo goba go tšea sephetho ka ga go ba molaotheong ga molao wo mongwe le wo mongwe goba maitshwaro a Mopresidente.

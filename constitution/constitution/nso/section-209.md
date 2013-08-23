@@ -1,0 +1,3 @@
+# 209. Tlhomo le taolo ya ditirelo tša bohlodi
+(1) Tirelo efe goba efe ya bohlodi, ka ntle le karolo ya bohlodi ya madira a tšhireletšo goba tirelo ya maphodisa, e ka hlongwa fela ke Mopresidente bjalo ka hlogo ya khuduthamaga ya setšhaba, le gona fela go ya ka molao wa naga.
+(2) Mopresidente bjalo ka hlogo ya khuduthamaga ya setšhaba o swanetše go be a mosadi goba monna bjalo ka hlogo ya tirelo ya bohlodi yeo e hlomilwego go ya ka karolwana ya (1), ebile o swanetše go rwala maikarabelo a sepolitiki taolong le tšhupetšong ya ditirelo tše, goba go kgopela leloko la Kabinete go rwala maikarabelo ao.

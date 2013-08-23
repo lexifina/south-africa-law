@@ -1,0 +1,3 @@
+# 154. BoMasipala kuhulumende welubambiswano
+(1) Bohulumende wavelonkhe nebetifundza, ngekushaya imitsetfo naletinye tinyatselo, kumele basite futsi balekelele bomasipala kucinisa likhono labo lekuphatsa imisebenti yabo, kusebentisa emandla abo nekwenta imisebenti yabo.
+(2) Umtsetfosivivinyo wavelonkhe noma wesifundza lotsintsa lizinga, tikhungo, emandla noma imisebenti yahulumende wasekhaya kumele ushicilelwe kuze ummango uphefumule ngawo ungakangeniswa ePhalamende noma kusishayamtsetfo sesifundza ngendlela levumela hulumende wasekhaya lohlelekile, bomasipala nalabanye bantfu labatsintsekako litfuba lekwenta tiphakamiso ngalomtsetfosivivinyo.

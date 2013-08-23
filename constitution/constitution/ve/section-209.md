@@ -1,0 +1,3 @@
+# 209. U thomiwa na u langiwa ha tshumelo dza zwa vhusevhi
+(1) Tshumelo ifhio na ifhio ya zwa vhusevhi, nga nnḓa ha ya tshipiḓa tshifhio na tshifhio tsha mmbi ya vhupileli kana tsha tshumelo ya tshipholisa I nga thomiwa fhedzi nga Phresidennde sa ṱhoho ya khorotshitumbe ya lushaka, nahone u ya nga mulayo wa lushaka.
+(2) Phresidennde sa ṱhoho ya khorotshitumbe ya lushaka u tea u thola mufumakadzi kana munna sa ṱhoho ya tshumelo ya zwa vhusevhi iṅwe na iṅwe yo thomiwaho malugana na khethekanyo ṱhukhu ya (1) nahone u tea u vha na vhuḓifhinduleli ha poḽitiki ha u langa na u sumbedza nḓila kha iṅwe na iṅwe ya idzo tshumelo, kana u nga muraḓo wa Khabinethe uri a vhe na uho vhuḓifhinduleli.

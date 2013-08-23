@@ -1,0 +1,3 @@
+# 154. Timasipala eka mfumo wa ntirhisano
+(1) Mfumo wa rixaka na wa Swifundzankulu, hi milawu na tindlela tin’wana, yi fanele ku seketela no tiyisa vuswikoti bya timasipala ku fambisa timhaka ta vona vini, ku tirhisa matimba ya vona na ku tirha mitirho ya vona.
+(2) Mpfapfarhuto wa rixaka kumbe wa xifundzankulu lowu khumbhaka xiyimo, mavandla, matimba na mitirho ya mfumo wa muganga wu fanele ku hangalasiwa leswaku vanhu va kota ku boxa mavonele ya vona wu nga si tivisiwa ePalamende kumbe Huvo yo endla milawu ya Xifundzankulu, hi mukhuva lowu wu pfumelelaka mfumo lowu kondleteriweke, timasipala na vanhu van’wana lava khumbekaka nkarhi wo endla vuyimeri hi mayelana na mpfapfarhuto wa nawu wolowo.

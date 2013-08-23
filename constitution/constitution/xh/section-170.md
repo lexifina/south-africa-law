@@ -1,0 +1,2 @@
+# 170. Ezinye iinkundla
+Zonke iinkundla ngaphandle kwezo kuthethwe ngazo kwisiqendu 167, 168 nesama-169 zinokwenz’ isigqibo ngawo nawuphi na umcimbi ogqitywe nguMthetho wePalamente, kodwa inkundla ekwinqanaba elingaphantsi kweleNkundla Ephakamileyo YoMzantsi- Afrika ayivumelekanga ukuba izame ukufumana ukuba uyavisisana kusini na noMgaqo- siseko umthetho wepalamente okanye isenzo sikaMongameli okanye yenze isigqibo ngako oko.

@@ -1,0 +1,3 @@
+# 154. Munisipaliteite in regering van samewerking
+(1) Die nasionale regering en provinsiale regerings moet deur wetgewende en ander maatreëls munisipaliteite se vermoë om hul eie sake te bestuur, hul bevoegdhede uit te oefen en hul funksies te verrig, steun en versterk.
+(2) Nasionale of provinsiale konsepwetgewing wat die status, instellings, bevoegdhede of funksies van plaaslike regering raak, moet voordat dit by die Parlement of ŉ provinsiale wetgewer ingedien word, vir openbare kommentaar gepubliseer word op ŉ wyse wat georganiseerde plaaslike regering, munisipaliteite en ander belanghebbende persone ŉ geleentheid bied om vertoë met betrekking tot die konsepwetgewing te rig.

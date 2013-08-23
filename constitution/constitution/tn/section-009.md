@@ -1,0 +1,6 @@
+# 9. Tekatekano
+(1) Botlhe ba a lekana fa pele ga molao, e bile ba na le tshwanelo ya tshireletso le tshiamelo e e lekanang ya molao.
+(2) Tekatekano e akaretsa tiriso le natefaletso ka botlalo le dikgololosego. Go etleetsa phitlhelelo ya tekatekano, molao le dikgato dingwe, tse di diretsweng go sireletsa kgotsa go tsweletsa batho, kgotsa dikarolo dingwe tsa batho ba ba neng ba patikilwe ke kgethololo e e neng e sa lolama, di ka tsewa.
+(3) Puso ga ya tshwanela go kgetholola ka moo go sa tshwanelang ka tlhamalalo kgotsa bofitlha kgatlhanong le mongwe le mongwe, ka lebaka le lenosi kgotsa go feta go akarediwa ka bosemorafe, bong, boimana, seemo sa lenyalo, lotso kgotsa lefelo la loago, mmala, tshekamelobong, dingwaga,bogole, bodumedi, maikutlo, tumelo, setso, puo, le matsalo.
+(4) Ga go motho ope yo o tshwanetseng go kgethololwa ka moo go sa tshwanelang, ka tlhamalalo kgotsa bofitlha ka lebaka le lenosi kgotsa go feta go tsamaelana le karolowana (3). molao wa bosetšhaba o tshwanetse go atlenegisiwa go thibela kgotsa go iletsa kgethololo e e sa tshwanelang.
+(5) Kgethololo go tsamaelana ka lebaka le lenosi kgotsa mabaka mangwe a a umakilweng mo karolwana (3) e ileditswe, ntle le fa kgethololo e lolame.

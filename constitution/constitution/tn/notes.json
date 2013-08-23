@@ -1,0 +1,560 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "s. 46",
+      "note": "[Karolotlaletso. (1) e e tlhabolotsweng ka karolo 1 ya Tlhabololo ya Bolesome ya Molaotheo wa Molao wa 2003 le ka k. 1 ya Tlhabololo ya Bosometlhano ya Molaotheo wa Molao 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 47",
+      "note": "[Karolwana. (3) boemong jwa karolo 2 ya Tlhabololo ya Bolesome ya Molaotheo wa Molao wa 2003 le ka k. 2 ya Tlhabololo ya Bosometlhano ya Molaotheo wa Molao 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 49",
+      "note": "[Kl(2) e emetswe k. 1 ya Tlhabololo ya Botlhano ya Molaotheo wa Molao wa 1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 51",
+      "note": "[Kl.(1) boemong jwa k. 1 ya Tlhabololo ya Botlhano ya Molaotheo wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 52",
+      "note": "[Kl.(2) boemong jwa k. 2 ya Molaotheo Tlhabololo ya Borataro Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 54",
+      "note": "[Kl.(54) boemong jwa k. 4 ya Tlhabololo ya Borataro ya Mplaptheo wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[K.58 boemong jwa k. 4 ya Molaotheo wa Tlhabololo ya Borataro ya Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Tema (b) e tlogetswe ke Molaotheo Tlhabololo ya Bosomenne wa Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Kl.(2) [Kl.(2) boemong jwa k. 1 ya Molaotheo Tlhabololo ya Borobongwe ya Molao wa 2002 le ka k. 1 ya Molaotheo Tlhabololo ya Bosomenne wa Molao wa 2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Tema (b) e tlogetswe ka k. 2 ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Kl.(3) e emetswe ke k. 2 ya Molaotheo Tlhabololo ya Borobongwe ya Molao wa 2002 le go emelwa ke kl 2 ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 64",
+      "note": "[Kl.(4) e emetswe ke k. 5 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001 e]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Kl.(2) e emetswe ke k. 1(a) ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Kl.(3) e emetswe ke k. 1(b) Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 76",
+      "note": "[Tema(b) e emetswe ke k. 1 Molaotheo Tlhabololo wa Bosomenngwe wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 77",
+      "note": "[K. 77 e emetswe ke k. 2 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 84",
+      "note": "[Ntlhakakaretso: Ditebogo tsa tlotlo tse di tsentsweng mo Kuranteng ya Puso 24155 ya 6 Sedimont- hole, 2002 le mo Kuranteng ya Puso 25213 ya 25 Phukwi, 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Kl(2) e emetswe ke k. 6 Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Kl(3) e emetswe ke k. 6 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 90",
+      "note": "[Kl.(4) e tlaleleditswe ke k. 1 ya Molao ya Molaotheo Tlhabololo wa Borataro wa Molao wa 1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 93",
+      "note": "[K. 93 e emetswe ke k. 7 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Kl.(1) e tlhabolotswe ke k. 2(b) ya Molaotheo Tlhabololo wa Bosomenngwe wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Kl.(2) e emetswe ke k. 2(c) ya Molaotheo Tlhabololo wa Bosomenngwe wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[K. 100 e tlhabolotswe ke k. 2(a) ya Molaotheo Tlhabololo wa Bosomenngwe wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[K. 1 e emetswe ke k. 3 ya Molaotheo Tlhabololo wa Bosomenngwe wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[K.l (2) e emetswe ke k. 1 ya Molaotheo Tlhabololo wa Bosomepedi wa Molao wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[K. 103 e emetswe ke k. 1 ya Molaotheo Tlhabololo ya Bosomepedi ya Molao wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 105",
+      "note": "[K.(1) e tlhabolotswe ke k. 3 ya Molaotheo Tlhabololo ya Bolesome ya Molao wa 2003 le ka k. 3 ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 106",
+      "note": "[Kl.(3) e emetswe ke k. 4 ya Molaotheo Tlhabololo wa Bolesome wa Molao wa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Kl.(2) e emetswe ke k. 1 ya Molaotheo Tlhabololo wa Bone wa Molao wa 1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 110",
+      "note": "[Kl.(1) e emetswe ke k. 8 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 111",
+      "note": "[Kl.(2) e emetswe ke k. 9 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 120",
+      "note": "[K. 120 e emetswe ke k. 3 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Kl.(2) e emetswe ke k. 10 ya Molaotheo Tlhabololo wa Borataro wa Molaowa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Kl.(3) e emetswe ke k. 10 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 139",
+      "note": "[K. 139 e emetswe ke k. 4 Molaotheo Tlhabololo wa Bosomenngwe wa Molaowa 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 155",
+      "note": "[Karolotlaleletso. (6A) ya Molaotheo wa Tlhabololo ya Boraro ya Molao wa 1998, le go tlosiwa ka k 2 ya Molaotheo ya Tlhabololo ya bolesome pedi ya Molao wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Kl(1) e emetswe ka k. 1(a) ya Molaotheo Tlhabololo ya Borobedi ya Molao wa 2002 le ka k. 3 ya Molaotheo Tlhabololo ya Bosometlhano ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Kl.(3) e emetswe ke k. 1(b) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Tema (b) e phimolwa ka k.3 ya Molaotheo Tlhabololo wa Bosomepedi wa Molao wa 2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Kl.(4) e emetswe ke k. 2 ya Molaotheo Tlhabololo wa Boraro wa Molaowa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 158",
+      "note": "[Kl (3) e okeditswe ka k.4 ya Molaotheo Tlhabololo ya Bobedi wa Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 159",
+      "note": "[Kl. 159 e emetswe ke k. 1 ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 163",
+      "note": "[K. 163(b) e emetswe ke k. 4 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 165",
+      "note": "[Karolotlaleletso (6) tlaleleditswe ka k. 1 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 166",
+      "note": "[Dikarolotlaleletso (c) le (e) e emetswe ke k. 2 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Kl.(1) e emetswe ke k. 11 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Karolotlaleletso (3) e emetswe ke k. 3 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Karolotlaleletso (5) e emetswe ke k. 3 ya Molaotheo Tlhabololo Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Kl.(1) e emetswe ke k. 12 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Kl.(2) e emetswe ke k. 12 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Karolotlaleletso (3) e emetswe ke k. 4 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 169",
+      "note": "[KI 169 e emetswe ke k. 5 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 170",
+      "note": "[KI 170 e emetswe ke k. 6 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 172",
+      "note": "[Tema (a) e emetswe ke k. 7 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 173",
+      "note": "[KI 173 e emetswe ke k. 8 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Kl.(3) e emetswe ke k. 13 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Kl.(4) e emetswe ke k. 13 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[Karolotlaleletso.(1) e emetswe ke k. 14 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001 le ke k. 9 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[KI 175 e emetswe ke k.96 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 176",
+      "note": "[Karolotlaleletso.(1) e emetswe ke k. 15 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[ Tema (b) e emetswe k. 16(a) ya Molaotheo Tlhabololo wa Borataro wa Molao ya 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Ditema (k) e emetswe ke k. 2(a) ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998 le k. 16(b) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001 le k 10 ya Molaotheo Tlhabololo wa Bolesomesupa wa Molao wa 2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Kl.(7) e tlaleleditswe ke k. 2 ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998 le go emelwa ke k. 16(c) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Kl.(8) e tlaleleditswe ke k. 2(b) ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 181",
+      "note": "[Tema(b) e tlhabolotswe ke k. 4 ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 184",
+      "note": "[K. 184 e tlhabolotswe ke k. 4 ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 185",
+      "note": "[Kl.(3) e tlhabolotswe ke k. 4 ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 193",
+      "note": "[Tema(a) e tlhabolotswe ke k. 4 ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 196",
+      "note": "[Tema (g) e tlaleleditswe ke k. 3 ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 213",
+      "note": "[Letlha la tsenyotirisong ya k. 213: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 214",
+      "note": "[Letlha la tsenyotirisong ya k. 214: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 215",
+      "note": "[Letlha la tsenyotirisong ya k. 215: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Kl.(2) e emetswe ke k. 5(a) ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Kl.(3) e tlhabolotswe ke k. 5(b) ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 217",
+      "note": "[Kl.(3) e emetswe ke k. 6 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 218",
+      "note": "[Letlha la tsenyotirisong ya k. 218: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[K.1 e emetswe ke k.2 ya Molaotheo Tlhabololo wa Botlhano wa Molao wa 1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Kl.(1) e emetswe ke k. 7(a) ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Kl. (1A) e tsentswe ka k. 7 (b) ya Molaotheo Tlhabololo wa Bosupa wa Molao wa wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Kl.(4) e tlaleleditswe ke k. 8 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Letlha la tsenyotirisong ya k. 226: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 227",
+      "note": "[Letlha la tsenyotirisong ya k. 227: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Tema (b) e emetswe ke k. 9 ya Molao 61 wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Letlha la tsenyotirisong ya k. 228: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 229",
+      "note": "[Letlha la tsenyotirisong ya k. 229: 1 Ferikgong 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[K. 230 e emetswe ke k. 10 ya Molaotheo Tlhabololo wa Bosupa wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "s. 230A",
+      "note": "[K. 230A e tsentswe ke k. 17 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Mametlelelo 1A e tsentswe ke k. 4 ya Molaotheo Tlhabololo ya Bolesomepedi ya Molao wa 2005 mme e emetswe ke k. 1 Molaotheo Tlhabololo ya Bolesometharo ya Molao wa 2007 le Molaotheo Tlhabololo ya Bosomethataro ya Molao wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kgaoganyo ya Porofense ya Kapa Botlhaba e emetswe ke Molaotheo Tlhabololo ya Bolesometharo ya Molao wa 2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kgaoganyo ya Porofense ya Gauteng e fetotswe ke Molaotheo Tlhabololo ya Bosomethataro ya Molao wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Go kaiwa ga Mmepe No. 4 go emetswe ke k. 1(a) ya Molaotheo Tlhabololo ya Bosomethataro ya Molao wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kgaoganyo ya Porofense ya KwaZulu-Natal e emetswe ke Molaotheo Tlhabololo ya Bolesometharo ya Molao wa 2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Kgaoganyo ya Porofense ya Bokone Bophirima go fetotswe ke Molaotheo Tlhabololo ya Bosometh- ataro ya Molao wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Go kaiwa ga Mmepe No. 5 go emetswe ke k. 1(b) ya Molaotheo Tlhabololo ya Bosomethataro ya Molao wa 2009.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 2",
+      "note": "[Mametlelelo 2 tlhabolotswe k. 2 ya Molao 35 wa 1997 e bile e emetswe ke k. 18 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Mametlelelo 3 e tlhabolotswe ke k. 2 ya Molaotheo Tlhabololo wa Bone wa Molao wa 1999 le k. 19 ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001, k. 3 ya Molaotheo Tlhabololo wa Borobongwe Molao 21 ya 2002 le k. 1 ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Karolo 9 e emetswe ke k. 19 ya Molao 34 wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Karolo 3 e tlaleleditswe ke k. 2 ya Molaotheo Tlhabololo ya Bone ya Molao wa 1999 le go emelwa ke k. 3 ya Molaotheo Tlhabololo ya Borobongwe ya Molao wa 2002 le k. 5(a) ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Ntlha 4 e tlaleleditswe ke k. 5(b) ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Mametlelelo 6 e tlhabolotswe ke k. 20 ya Molaotheo Tlhabololo wa Ntlha wa Molao wa 1997, ke k. 5 ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998 le ke k.20 ya Molaotheo Tlhabololo wa Boratari wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso 16(2)(b) e phimotswe ke k. 20(a) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso 16(3)(b) e phimotswe ke k. 20(a) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso 16(7) e tlaleleditswe ke k. 20(b) ya Molaotheo Tlhabololo wa Borataro wa Molao wa 2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tema(b) e tlhabolotswe ke k. 4 ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso (2) e tlaleleditswe ke k. 3 ya Molaotheo Tlhabololo wa Ntlha wa Molao wa 1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso 26(1)(a) e emetswe ke k. 5(a) ya Molaotheo Tlhabololo wa Bobedi wa Molao wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso (b) e emetswe ke k. 5(a) ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Tematlaleletso (2) e tlhabolotswe ke k. 5(b) ya Molao 65 wa 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6A",
+      "note": "[Mametlelelo 6A e tsentswe ke k. 6 ya Molaotheo Tlhabololo ya Bolesome ya Molao wa 2003 mme ya phimolwa ke k. 6 ya Molaotheo Tlhabololo ya Bosomenne ya Molao wa 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    },
+    {
+      "provision": "schedule 6B",
+      "note": "[Mametlelelo 6B, eo pele e neng e le Mametlelelo 6A, e e tsentsweng ke k. 2 ya Molaotheo Tlhabololo ya Borobedi ya Molao wa 2002 e bile e kwadilwe gape k. 6 Molaotheo Tlhabololo ya Bolesome ya Molao wa 2003 mme e phimotswe ke k. 5 ya Molaotheo Tlhabololo ya Bosometlhano ya Molao 2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf"
+    }
+  ]
+}

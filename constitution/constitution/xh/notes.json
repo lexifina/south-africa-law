@@ -1,0 +1,530 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "s. 46",
+      "note": "[Isiqendwana (1) senziwa utshintsho sisiqendu 1 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003 nasisiqendu 1 soMthetho Weshumi Elinesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 47",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 2 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003 nasisiqendu 2 soMthetho Weshumi Elinesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 49",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 1 soMthetho Wesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 51",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 1 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 52",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 2 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 54",
+      "note": "[Isiqendu 54 sathatyathelw’ indawo sisiqendu 3 soMthetho Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 58",
+      "note": "[Isiqendu 58 senziwa utshintsho sisiqendu 4 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Isiqendu (b) sitsityiwe ngokokutsho kwesiqendu 1 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 61",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 1 soMthetho Wethoba Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002 nasisiqendu 1 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Isiqendu (b) sitsityiwe ngokokutsho kwesiqendu 2 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 62",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 2 soMthetho Wethoba Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002 saza kwakhoa sathatyathelw’ indawo soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 64",
+      "note": "[Isiqendwana (4) sathatyathelw’ indawo sisqendu 5 soMthetho Wesithandathu Wokwenz’ Utshinstho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 1(a) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 73",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 1(b) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 76",
+      "note": "[Isiqendu (b) sathatyathelw’ indawo sisiqendu 1 soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 77",
+      "note": "[Isiqendu 77 sathatyathelw’ indawo sisiqendu 2 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 84",
+      "note": "[Qaphela: Amazwi okuwonga akuShicilelo-Mithetho LukaRhulumente 24155 lomhla wesi-6 kuDis- emba 2002 nakuShicilelo-Mithetho LukaRhulumente 25213 yomhla wama-25 kuJulayi 2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 6 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 86",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 6 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 90",
+      "note": "[Isiqendwana (4) songezwa sisiqendu 1 soMthetho Wokuqala Wokwenz’ Utshintsho KuMgaqo-siseko ka-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 93",
+      "note": "[Isiqendu 93 sathatyathelw’ indawo sisiqendu 7 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Lo mxholwana wenziwa utshintsho sisiqendu 2(a) soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isiqendwana (1) senziwa utshintsho sisiqendu 2(b) soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 2(c) soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 100",
+      "note": "[Isiqendu 100 senziwa utshintsho sisiqendu 2 soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 3 soMthetho Weshumi Elinanye Wokwenz’ Ut- shintsho KuMgaqo-siseko ka-2003, saza sona sathatyathelw’ indawo sisiqendu 1 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqos-siseko ka-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 1 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 103",
+      "note": "[Isiqendu 103 sathatyathelw’ indawo sisiqendu 1 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 105",
+      "note": "[Isiqendwana (1) senziwa utshintsho sisiqendu 3 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003 nasisiqendu 3 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 106",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 4 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003 nasisiqendu 4 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Isihlokomiso esimemelela unyulo nesixela imihla yalo sinokukhutshwa ngaphambi kokuphela kwexesha lendlu yowiso-mthetho yephondo okanye emva kokuphela kwalo.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 108",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 1 soMthetho Wesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-1999.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 110",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 8 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 111",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 9 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 120",
+      "note": "[Isiqendu 120 sathatyathelw’ indawo sisiqendu 3 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 10 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 128",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 10 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 139",
+      "note": "[Isiqendu 139 sathatyathelw’ indawo sisiqendu 4 soMthetho Weshumi Elinanye Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 155",
+      "note": "[Isiqendwana (6A) safakelwa sisiqendu 1 soMthetho Wesithathu Wokwenz’ Utshintsho KuMgaqo- siseko ka-1998 saza sacinywa sisiqendu 2 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 1(a) soMthetho Wesibhozo Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002 nasisiqendu 3 soMthetho Weshumi Elinesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 1(b) soMthetho Wesibhozo Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isiqendu (b) sacinywa sisiqendu 3 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqo- siseko ka-2005.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 157",
+      "note": "[Isiqendwana (4) sathatyathelw’ indawo sisiqendu 2 soMthetho Wesithathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 158",
+      "note": "[Isiqendwana (3) songezwa sisiqendu 4 soMthetho Weshumi Elinesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 159",
+      "note": "[Isiqendu 159 sathatyathelw’ indawo sisiqendu 1 soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 163",
+      "note": "[Isiqendu 163(b) sathatyathelw’ indawo sisiqendu 4 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 165",
+      "note": "[Isiqendwana (6) sifakelwe sisiqendu 1 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 166",
+      "note": "[Isiqendu (c) no-(e) zifakelwe nguMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo- siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 11 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isiqendwana (3) sithatyathelwe indawo sisiqendu 3 soMthetho Weshumi Elinesixhenxe Sokwenz’ Utshintsho KuMgaqo ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 167",
+      "note": "[Isiqendwana (5) sithatyathelwe indawo sisiqendu 3 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 12 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 12 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 168",
+      "note": "[Isiqendwana (3) sithatyathelwe indawo sisiqendu 4 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 169",
+      "note": "[Isiqendu 169 sithatyathelwe indawo sisiqendu 6 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 170",
+      "note": "[Isiqendu 170 sithatyathelwe indawo sisiqendu 6 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 172",
+      "note": "[Isiqendu (a) sithatyathelwe indawo sisiqendu 7 soMthetho Weshumi Elinesishenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 173",
+      "note": "[Isiqendu 173 sithatyathelwe indawo sisiqendu 8 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 13 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 174",
+      "note": "[Isiqendwana (4) sathatyathelw’ indawo sisiqendu 13 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 175",
+      "note": "[Isiqendu 175 sithatyathelwe indawo sisiqendu 9 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 176",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 15 soMthetho Wesithandathu Wokwenz’ Utshint- sho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isiqendu (b) sathatyathelw’ indawo sisiqendu 16(a) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isiqendu (k) sathatyathelwe indawo sisiqendu 2(a) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998 nasisiqendu 16(b) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001 nasisiqendu 10 soMthetho Weshumi Elinesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2012.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isiqendwana (7) songezwa sisiqendu 2(b) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998 saza sathatyathelw’ indawo sisiqendu 16(c) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 178",
+      "note": "[Isiqendwana (8) songezwa sisiqendu 2(b) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 196",
+      "note": "[Isiqendu (g) songezwa sisiqendu 3 soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 213",
+      "note": "[Umhla wokuqalisa kwesiqendu 213: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 214",
+      "note": "[Umhla wokuqalisa kwesiqendu 214: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 215",
+      "note": "[Umhla wokuqalisa kwesiqendu 215: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Isiqendwana (2) sathatyathelw’ indawo sisiqendu 5(a) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 216",
+      "note": "[Isiqendwana (3) senziwa utshintsho sisiqendu 5(b) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 217",
+      "note": "[Isiqendwana (3) sathatyathelw’ indawo sisiqendu 6 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 218",
+      "note": "[Umhla wokuqalisa kwesiqendu 218: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Isiqendwana (1) sathatyathelw’ indawo sisiqendu 2 soMthetho Wesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-1999, saza sathatyathelw’ indawo sisiqendu 7(a) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 221",
+      "note": "[Isiqendwana (1A) safakelwa sisiqendu 7(b) soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo- siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Isiqendwana (4) songezwa sisiqendu 8 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo- siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 226",
+      "note": "[Umhla wokuqalisa kwesiqendu 226: 1 Januawri 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 227",
+      "note": "[Umhla wokuqalisa kwesiqendu 227: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Isiqendu (b) sathatyathelw’ indawo sisiqendu 9 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 228",
+      "note": "[Umhla wokuqalisa kwesiqendu 228: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 229",
+      "note": "[Umhla wokuqalisa kwesiqendu 229: 1 Januwari 1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 230",
+      "note": "[Isiqendu 230 sathayathelw’ indawo sisiqendu 10 soMthetho Wesixhenxe Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "s. 230A",
+      "note": "[Isiqendu 230A safakelwa sisiqendu 17 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo- siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[ISihlomelo 1A safakelwa sisiqendu 4 soMthetho Weshumi Elinesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-2005, saza senziwa utshintsho sisiqendu 1 soMthetho Weshumi Elinesithathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2007, nanguMthetho Weshumi Elinesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2009]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukucandwa kwemida yePhondo laseMpuma-Koloni kwathatyathelw’ indawo nguMthetho Weshumi Elinesithathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2007]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukucandwa kwemida yePhondo laseRhawutini kwenziwa utshintsho nguMthetho Weshumi Elinesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2009]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukucandwa kwemida yePhondo laKwaZulu-Natal kwathatyathelw’ indawo nguMthetho Weshumi Elinesithathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2007.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Ukucandwa kwemida kwePhondo laseMntla-Ntshona kwenziwa utshintsho nguMthetho Weshumi Elinesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2009]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 1A",
+      "note": "[Imbekiselo kwiMaphu 5 yathatyathelw’ indawo sisiqendu 1(b) soMthetho Weshumi Elinesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2009]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 2",
+      "note": "[ISihlomelo 2 senziwa utshintsho sisiqendu 2 soMthetho Wokuqala Wokwenz’ Utshintsho KuMgaqo- siseko ka-1997 (kushicilelo lwesiNgesi kuphela) saza sathatyathelw’ indawo sisiqendu 18 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[ISihlomelo 3 senziwa utshintsho sisiqendu 2 soMthetho Wesine Wokwenz’ Utshintsho KuMgaqo- siseko ka-1999, nasisiqendu 19 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka- 2001, nasisiqendu 3 soMthetho Wethoba Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002, nasisiqendu 5 soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Isiqendu 3 songezwa sisiqendu 2 soMthetho Wesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-1999, saza sathatyathelw’ indawo sisiqendu 3 soMthetho Wethoba Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002, nasisiqendu 5(a) soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 3",
+      "note": "[Isiqendu 4 songezwa sisiqendu 5(b) soMthetho Weshumi Elinesine Wokwenz’ Utshintsho KuMgaqo- siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[ISihlomelo 6 senziwa utshintsho sisiqendu 6 soMthetho Wokuqala Wokwenz’ Utshintsho KuMgaqo- siseko ka-1997, nasisiqendu 5 soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998, nasisiqendu 20 soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana (b) sacinywa sisiqendu 20(a) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana (b) sacinywa sisiqendu 20(a) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana (7) songezwa sisiqendu 20(b) soMthetho Wesithandathu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2001.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendu (b) senziwa utshintsho sisiqendu 4 soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo- siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana 2 songezwa sisiqendu 3 soMthetho Wokuqala Wokwenz’ Utshintsho KuMgaqo-siseko ka-1997.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana (a) sathatyathelw’ indawo sisiqendu 5(a) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendu (b) sathatyathelw’ indawo sisiqendu 5(a) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6",
+      "note": "[Isiqendwana (2) senziwa utshintsho sisiqendu 5(b) soMthetho Wesibini Wokwenz’ Utshintsho KuMgaqo-siseko ka-1998.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6A",
+      "note": "[ISihlomelo 6A safakelwa sisiqendu 6 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    },
+    {
+      "provision": "schedule 6B",
+      "note": "[ISihlomelo 6B, esasifudula sisiSihlomelo 6A ngaphambili, safakelwa sisiqendu 2 soMthetho Wesib- hozo Wokwenz’ Utshintsho KuMgaqo-siseko ka-2002, saza senziwa utshintsho sisiqendu 5 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka-2003, saza sanikwa inombolo entsha sisiqendu 6 soMthetho Weshumi Wokwenz’ Utshintsho KuMgaqo-siseko ka2003, saza satshitshiswa sisiqendu 5 soMthetho Weshumi Elinesihlanu Wokwenz’ Utshintsho KuMgaqo-siseko ka-2008.]",
+      "source": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf"
+    }
+  ]
+}

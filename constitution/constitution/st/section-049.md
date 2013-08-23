@@ -1,0 +1,5 @@
+# 49. Bolelele ba Seboka sa Naha
+(1) Seboka sa Naha se kgethelwa ho ba teng dilemo tse hlano.
+(2) Ha Seboka sa Naha se qhalwa ho ya ka karolo 50 kapa ha se fela, Mopresidente ka kgweletso, o lokela hore a phatlalatse le ho beha letsatsi la dikgetho le tlamehang ho tshwarwa matsatsing a 90 a mohla Seboka se qhadilweng ka yona kapa nako ya sona e fetile. Kgweletso e bitsang le ho beha letsatsi bakeng la kgetho e ka nehelwa pele kapa ka morao ho pheletso ya nako ya Seboka sa Naha.
+(3) Ha sephetho sa dikgetho tsa Seboka sa Naha se sa phatlalatswe ka nako e badilweng ho latela karolo 190 kapa ha dikgetho di ka tsa qhelelwa thoko ke lekgotla, Mopresidente ka kgweletso, o lokela ho phatlalatsa le ho beha letsatsi la dikgetho tse tlamehang ho tshwarawa matsatsing a 90 ka mora nako eo kapa mohlang oo dikgetho di ileng tsa behelwa ka thoko.
+(4) Seboka sa Naha se dula se sebetsa ho tloha ka nako eo se qhalaneng ka yona kapa nako ya sona e feta, ho fihlela letsatsi pele ho letsatsi la pele la dikgetho la Seboka se latelang.

@@ -1,0 +1,3 @@
+# 154. AboMasipala KuRhulumende Webambiswano
+(1) URhulumende weNarha newesiFunda, ngomThetho namkha ngokwamanye amagadango, kumele asize abe aqinise amandla waboMasipala ukobana bakwazi ukuphatha iindaba zabo, basebenzise amandlabo bebakwazi nokwenza umsebenzabo.
+(2) Ukutlama umThetho weNarha newesiFunda othinta ubujamo, iinkhungo, amandla namkha imisebenzi kaRhulumende weKhaya kumele waziswe emphakathini bona uveze amazizo wawo ngaphambi kobona ungeniswe esiBethamthethweni seNarha namkha esiBethamthethweni sesiFunda, ngendlela leyo evumela uRhulumende weKhaya ohlelekileko, aboMasipala nabanye abantu abaneenrhuluphelo ithuba lokuveza imibonwabo manqophana nomThetho otlhanyiweko.

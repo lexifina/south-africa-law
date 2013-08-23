@@ -1,0 +1,3 @@
+# 154. Bommasepala mmušong wa tirišano
+(1) Mmušo wa naga le dipušo tša diprofense, ka molao le ditsela tše dingwe, e swanetše go thekga le go kgwahliša maatla a bommasepala go laola merero ya bona, go diriša maatla le go phetha mešomo ya bona.
+(2) Molaokakanywa wa naga goba wa profense wo o amago maemo, dihlongwa, maatla goba mediro ya pušoselegae o swanetše go phatlalatšwa go sekasekwa ke setšhaba pele o ka tsebišwa Palamenteng goba go lekgotlapeamelao la profense, ka tsela yeo e kgontšhago bommasepala ba pušoselegae bao ba ipopilego, le batho ba bangwe bao ba nago le kgahlego go ba le monyetla wa go ntšha maikutlo ka ga Molaokakanywa woo.

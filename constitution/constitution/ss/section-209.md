@@ -1,0 +1,3 @@
+# 209. Kusungulwa nekuphatfwa kwemibutfo yebunhloli
+(1) Noma muphi umbutfo webunhloli, ngaphandle kwemibutfo yebunhloli lebunebuciko lobusetulu yembutfo wetemphi noma wetekuvikela ngebuphoyisa ingasungulwa kuphela nguMengameli njengenhloko yeSigungu lesengamele, futsi kuphela nangekulandzela umtsetfo wavelonkhe.
+(2) Mengameli njengenhloko yeSigungu lesengamele kumele abeke umuntfu lomsikati noma lomdvuna njengenhloko yalowo nalowo mbutfo webunhloli lobunebuciko lobusetulu bembutfo wetemphi noma wetekuvikela ngebuphoyisa lowakhiwe ngekwesigatjana (1), futsi kumele noma atsatse umtfwalo ngekwepolitiki wekucondzisa nekuphatsa kwanoma ngumuphi walembutfo, noma akhetse lilunga leKhabhinethi kutsi litsatse lowo mtfwalo.

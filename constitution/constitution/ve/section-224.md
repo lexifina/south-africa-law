@@ -1,0 +1,3 @@
+# 224. Ndivho Khulwane
+(1) Ndivho khulwane ya Bannga Khulwane ya Afrika Tshipembe ndi ya u tsireledza ndeme ya tshelede ya Riphabuḽiki u itela nyaluwo ya tshifhinga tshoṱhe nahone yo Iinganelaho ya ikonomi kha Riphabuḽiki.
+(2) Bannga Khulwane ya Afrika Tshipembe, musi I tshi khou bveledza ndivho dzayo khulwane, I tea u ita mishumo yayo nga yoṱhe I sa ofhi tshithu, I sa shumeli vhathu vhane ya tama vhone fhedzi kana u khethulula vhaṅwe vhathu, fhedzi, hu tea u vha na u kwamana tshifhinga tshoṱhe vhukati ha bannga na muraḓo wa Khabinethe a re na vhuḓifhinduleli kha mafhungo a tshelede ya lushaka.

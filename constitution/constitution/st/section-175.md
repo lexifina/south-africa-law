@@ -1,0 +1,3 @@
+# 175. Ho kgethwa ha Baahlodi ba nakwana
+(1) Mopresidente a ka thonya mosadi kapa monna hore a tshwarele mohlaodi wa Lekgotla la Molaotheo ha eba ho hlahile sekgeo ofising e nngwe le e nngwe kapa ha motho wa ofisi eo a le siyo. Mohlaodi eo a thonngwe ka keletso ya setho sa Kabinete se ikarabellang ho tsamaiso ya toka ka tumellano le Moahlodi e moholo, le ho kgethwa e le Motlatsi wa Moahlodi e moholo wa nakwana e tshwanetse e etswe boemong ba baahlodi ba kgethetsweng Lekgotleng la Molaotheo ho latela karolo 174(4).
+(2) Setho sa Kabinete se ikarabellang ho tsa tsamaiso ya toka se lokela thonya baahlodi ba bang ba tshwereng mokobobo hore ba kene makgotleng a mang ka mora hoba a rerisane le moahlodi e moholo wa lekgotla leo moahlodi wa nakwana a tlang ho sebetsa ho lona.

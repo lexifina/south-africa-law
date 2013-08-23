@@ -1,0 +1,2 @@
+# 170. AmaKhotho Amanye
+Woke amaKhotho ngaphandle kwalawo okukhulunywa ngawo eengabeni 167, 168, begodu nese-169 angaqunta nanyana ngiyiphi indaba ebekwe mThetho wePalamende, kodwana amaKhotho asezingeni elingaphasi kweleKhotho ePhakemeko yeSewula Afrika angeze ahlolisise namkha agunyaze ngokokukhambisana nomThethosisekelo kwananyana ngimuphi umThetho namkha nanyana ngiyiphi indlela yokuziphatha kukaMongameli.

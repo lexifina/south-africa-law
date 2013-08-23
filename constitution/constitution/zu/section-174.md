@@ -1,0 +1,13 @@
+# 174. Ukuqokelwa ezikhundleni kwabehluleli basezinkantolo
+(1) Noma yimuphi umuntu wesifazane noma wesilisa ofanele futhi ongumuntu okulungele ukuthi abe kulesi sikhundla angaqokwa njengomehluleli wasenkantolo. Noma yimuphi umuntu ozoqokelwa esikhundleni seNkantolo Yomthethosisekelo kufanele abeyisakhamuzi saseNingizimu Afrika.
+(2) Isidingo sokuthi abehluleli basezinkantolo babonise kabanzi, ukwakheka kweNingizimu Afrika ngokobuhlanga nangokobulili kufanele sicatshangwe uma
+abehluleli basezinkantolo beqokelwa ezikhundleni.
+(3) UMongameli, njengenhloko yabaphathi bakazwelonke, ngemuva kokubonisana neKhomishani Yemisebenzi Yobulungiswa nabaholi bamaqembu amelwe kusiGungu Sikazwelonke, uqoka uMongameli Wenkantolo Yomthethosisekelo nePhini Likamongameli Wamajaji Enkantolo Yomthethosisekelo futhi ngemuva kokubonisana neKhomishana Yemisebenzi Yobulungiswa, uqoka uMongameli kanye nePhini likaMongameli beNkantolo Enkulu Yokwedluliselwa Kwamacala.
+(4) Amanye amajaji eNkantolo Yomthethosisekelo aqokwa nguMongameli njengenhloko ephethe kuzwelonke, ngemuva kokubonisana noMongameli Wamajaji Enkantolo Yomthethosisekelo, kanye nabaholi bamaqembu amelwe kusiGungu Sikazwelonke elandela inqubo elandelayo:
+(a) IKhomishani Yemisebenzi Yobulungiswa, kufanele yenze uhlu lwamagama abantu abaphakanyisiwe lube namagama amathathu ngaphezu kwaleso sibalo sabantu abafanele baqokelwe ezikhundleni, bese elunikeza uMongameli loluhla.
+(b) UMongameli angaqokela ezikhundleni abantu abasohlwini, futhi kufanele azise iKhomishani Yemisebenzi Yobulungiswa ngezizathu, uma kukhona abaphakanyisiwe abangemukelekile, futhi kusenesidingo sokuqokelwa kwabanye ezikhundleni.
+(c) IKhomishani Yemisebenzi Yobulungiswa, kufanele linezelele uhla ngamanye amagama aphakanyisiwe, futhi uMongameli kufanele aqoke laba abasele ohlwini olunezezelwe.
+(5) Ngazo zonke izikhathi, kufanele okungenani amalungu amane eNkantolo Yomthethosisekelo kube ngabantu ababengamaJaji ngesikhathi beqokelwa ukuba ngamaJaji Enkantolo Yomthethosisekelo.
+(6) UMongameli kufanele aqoke amaJaji azo zonke ezinye izinkantolo, ngokuyalelwa yiKhomishani Yemisebenzi Yobulungiswa.
+(7) Abanye abehluleli basezinkantolo kufanele baqokwe ngokoMthetho Wephalamende okufanele uqikelele ukuthi ukuqokwa kwabo, ukukhushulelwa ezikhundleni ezithe xaxa, ukushintshelwa kwenye indawo noma ukuxoshwa emsebenzini, noma ukuqondiswa kwezigwegwe, lokhu kwenziwa ngaphandle ngokuvuna abathile noma ukukhetha abathile.
+(8) Ngaphambi kokuthi abehluleli basezinkantolo baqale ukwenza imisebenzi yabo kufanele bafunge noma benze isiqinisekiso ngokulandela lokho okushiwo kuSheduli yesi-2, ukuthi bazowuphakamisa bawuvikele uMthethosisekelo.

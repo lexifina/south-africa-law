@@ -1,0 +1,6 @@
+# 9. Ukulingana
+(1) Bonke abantu bayalingana phambi komthetho kwaye banelungelo lokukhuselwa ngokulinganayo ngumthetho nokuzuza ngokulinganayo kuwo.
+(2) Ukulingana kuquka ukuxhanyulwa okupheleleyo nokulinganayo kwawo onke amalungelo neenkululeko. Ngenjongo yokukhuthaza ukuba kulinganwe, kusenokuthatyathwa amanyathelo okuwis’ umthetho namanye amanyathelo acetyelwe ukukhusela okanye ukuphucula abantu, okanye iindidi zabantu, ezihlelelekileyo ngenxa yokucalulwa okungafanelekanga.
+(3) Urhulumente akavumelekanga ukuba athi, ngokungqalileyo okanye ngokungangqalanga, acalule nabani na ngenye yezi ndlela zilandelayo: ngokobuhlanga, ngokobuni, ngokukhulelwa, ngobume bomntu ngokwasemtshatweni, ngobuzwe okanye ngemvelaphi yakhe ngokwasentlalweni, ngebala, ngotyekelo lwakhe ngokwesondo, ngobudala beminyaka, ngokugogeka, ngonqulo, ngesazela, ngenkolelo, ngenkcubeko, ngolwimi nangokuzalwa.
+(4) Akukho mntu uvumelekileyo ukuba acalule ngokungafanelekanga, ngokungqalileyo okanye ngokungangqalanga, ecalula omnye ngenye yezi ndlela zixelwe kwisiqendwana (3). Makuwiswe umthetho yipalamente yezwelonke ukuthintela ucalulo olungafanelekanga.
+(5) Ukucalula ngenye yezi ndlela zidweliswe kwisiqendwana (3) okanye ngeendlela eziliqela kwezo kukucalula okungafanelekanga ngaphandle kokuba kuveliswa izibakala ezibonisa ukuba olo calulo lufanelekile.

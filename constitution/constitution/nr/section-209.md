@@ -1,0 +1,3 @@
+# 209. Ukusungulwa Nelawulo Lemisebenzi YezobuHloli
+(1) Nanyana ngimuphi umsebenzi wezobuHloli, ngaphandle kwananyana ngiyiphi enye ingcenye yebutho lezokuvikela, namkha umsebenzi wezobupholisa, ungasungulwa kwaphela nguMongameli njengeHloko yesiGungu seNarha, begodu nangokuya komThetho weNarha.
+(2) UMongameli, njengeHloko yesiGungu seNarha kumele aqatjhe uMma namkha uBaba njengeHloko yomunye nomunye umsebenzi wezobuHloli osungulwe ngokuya kwesigatjana (1), begodu kumele abe nobuzibophelelo bezombanganarha ukwenzela ukulawula nokuphatha nanyana ngimuphi wemisebenzi leyo, namkha akhombe ilunga leKhabinedi ukuthatha ubuzibophenlelo.

@@ -1,0 +1,3 @@
+# 175. Ukumiselwa kweejaji ezibambeleyo
+(1) UMongameli usenokumisela umntu olibhinqa okanye oyindoda ukuba abe akhonze njengebambela leSekela-Jaji eyiNtloko okanye njengejaji yoMgaqo-siseko ukuba kukho isithuba kwezo zikhundla, okanye ukuba umntu okweso sikhundla akekho. Ukumiselwa oko makwenziwe ngoncomelo lwelungu leKhabhinethi eliphathiswe ukusingathwa kobulungisa livumelana neJaji eyiNtloko, kwaye umntu omiselwa njengebambela leSekela-Jaji eyiNtloko makanyulwe kwiijaji esezimiselwe kakade ukuba zibe kwiNkundla yoMgaqo-siseko ngokwesiqendu 174(4).
+(2) Ilungu leKhabhinethi eliphathiswe ukusingathwa kobulungisa malimisele iijaji ezibambeleyo kwezinye iinkundla emva kokubonisana nejaji elikhwahla yenkundla eza kusebenza kuyo ijaji ebambeleyo.

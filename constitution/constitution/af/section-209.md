@@ -1,0 +1,3 @@
+# 209. Instelling van en beheer oor intelligensiedienste
+(1) Enige intelligensiediens, behalwe ŉ intelligensieafdeling van die weermag of die polisiediens, kan slegs deur die President, as hoof van die nasionale uitvoerende gesag, en slegs ingevolge nasionale wetgewing ingestel word.
+(2) Die President as hoof van die nasionale uitvoerende gesag moet ŉ vrou of ŉ man aanstel as hoof van elke intelligensiediens wat ingevolge subartikel (1) ingestel word, en moet óf politieke verantwoordelikheid vir die beheer oor en bestuur van enige van die dienste aanvaar, óf ŉ lid van die Kabinet aanwys om dié verantwoordelikheid te aanvaar.

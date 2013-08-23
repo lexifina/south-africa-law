@@ -1,0 +1,5 @@
+# 108. Isikhathi sokusebenza kwezishayamthetho zezifundazwe
+(1) Isishayamthetho sesifundazwe sikhethelwa iminyaka emihlanu.
+(2) Uma isishayamthetho sesifundazwe sihlakazwa ngokwesigaba se 109, noma lapho isikhathi saso siphela, uNdunankulu wesifundazwe ngesimemezelo esishicilelwe, kufanele ahlele futhi abeke izinsuku zokhetho okufanele lubanjwe zingakapheli izinsuku ezingama 90 isishayamthetho sahlakazwa, noma kwaphela isikhathi sokusebenza kwaso. Isimemezelo esibiza nesibeka izinsuku zokhetho singakhishwa ngaphambi noma ngemuva kokuphela kwesikhathi sesishayamthetho sesifundazwe.
+(3) Uma umphumela wokhetho lwesishayamthetho sesifundazwe, ungamenyezelwanga kungakapheli isikhathi esishiwo esigabeni se 190, noma uma ukhetho luchithwa yinkantolo, uMongameli, ngesaziso, kufanele abize futhi abeke usuku lokhetho okufanele lubanjwe zingakapheli izinsuku ezingama 90 ngemuva kokwedlula kwaleso sikhathi noma kosuku ukhetho olwamiswa ngalo.
+(4) Isishayamthetho sesifundazwe siqhubeka sibe namandla okusebenza kusukela ngesikhathi sihlakazwa noma siphelelwa yisikhathi, kuze kube wusuku olungaphambi kosuku lokuqala lokuvotelwa kwesishayamthetho esilandelayo.

@@ -1,0 +1,6 @@
+# 231. Internasionale ooreenkomste
+(1) Die onderhandeling en ondertekening van alle internasionale ooreenkomste is die verantwoordelikheid van die nasionale uitvoerende gesag.
+(2) ŉ Internasionale ooreenkoms bind die Republiek slegs nadat dit in sowel die Nasionale Vergadering as die Nasionale Raad van Provinsies by besluit goedgekeur is, tensy dit ŉ ooreenkoms genoem in subartikel (3) is.
+(3) ŉ Internasionale ooreenkoms van tegniese, administratiewe of uitvoerende aard, of ŉ ooreenkoms wat nie bekragtiging of toetrede vereis nie, en wat deur die nasionale uitvoerende gesag aangegaan is, bind die Republiek sonder goedkeuring deur die Nasionale Vergadering en die Nasionale Raad van Provinsies, maar moet binne ŉ redelike tyd in die Vergadering en die Raad ter tafel gelê word.
+(4) ŉ Internasionale ooreenkoms verkry regskrag in die Republiek wanneer dit by nasionale wetgewing as wet verorden word; maar ŉ regstreeks uitvoerbare bepaling van ŉ ooreenkoms wat deur die Parlement goedgekeur is, verkry regskrag in die Republiek tensy die ooreenkoms met die Grondwet of ŉ Parlementswet onbestaanbaar is.
+(5) Die Republiek word gebind deur internasionale ooreenkomste wat die Republiek by die inwerkingtreding van hierdie Grondwet gebind het.

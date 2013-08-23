@@ -1,0 +1,3 @@
+# 224. Xikongomelo xo sungula
+(1) Xikongomelo xo sungula xa nkoka xa Bangi ya le Xikarhi ya Afrika Dzonga i ku sirhelela nkoka wa mali ya Riphabliki ku endlela leswaku ku va na ku kula ka ikhonomi leyi tiyeke no khomelela nkarhi wo leha laha eRiphabliki.
+(2) Bangi ya le Xikarhi ya Afrika Dzonga loko yi karhi yi hisekela xikongomelo-nkulu xa yona yi fanele ku tirha mitirho ya yona hi ku tiyimela ku ri hava ku chava, kumbe ku yima na tlhelo ro karhi; kambe, ku fanele ku va na ku tsundzuxana ka nkarhi na nkarhi exikarhi ka Bangi na xirho xa Khabinete lexi xi nga na vutihlamuleri eka timhaka ta timali ta rixaka.

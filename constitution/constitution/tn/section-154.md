@@ -1,0 +1,3 @@
+# 154. Tlhakanelo-puso ya Bommasepala
+(1) Puso ya bosetšhaba le ya porofense, ka molao le dikgato dingwe di tshwanetse thusa le go matlafatsa bokgoni jwa bommasepala go laola merero le ditiro tsa yona.
+(2) Molaotlhomo o o tshitsintsweng wa bosetšhaba kgotsa wa porofense o o amang maemo, ditheo, maatla kgotsa ditiro tsa pso ya selegae di tshwanela go phasaladiwa gore baagi ba kgone go tshwaela pele e tlhagisiwe mo Palamenteng kgotsa mo kgotlapeomolao ya porofense, ka mokgwa o o letlang puso selegae e e rulagantsweng, bommasepala, le batho bangwe ba ba na leng kgatlhego, ba tshwanetse go fiwa tšhono ya go dira ditlhagiso mabapi le Molaotlhomo.
