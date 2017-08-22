@@ -1,0 +1,17 @@
+SCHEDULE 1
+FINANCIAL SECTOR LAWS
+(Section 1(1))
+Pension Funds Act, 1956 (Act No. 24 of 1956)
+Friendly Societies Act, 1956 (Act No. 25 of 1956)
+Banks Act, 1990 (Act No. 94 of 1990)
+Financial Services Board Act, 1990 (Act No. 97 of 1990)
+Financial Supervision of the Road Accident Fund Act, 1993 (Act No. 8 of 1993)
+Mutual Banks Act, 1993 (Act No. 124 of 1993)
+Long-term Insurance Act, 1998 (Act No. 52 of 1998)
+Short-term Insurance Act, 1998 (Act No. 53 of 1998)
+Financial Institutions (Protection of Funds) Act, 2001 (Act No. 28 of 2001)
+Financial Advisory and Intermediary Services Act, 2002 (Act No. 37 of 2002)
+Collective Investment Schemes Control Act, 2002 (Act No. 45 of 2002)
+Co-operative Banks Act, 2007 (Act No. 40 of 2007)
+Financial Markets Act, 2012 (Act No. 19 of 2012)
+Credit Rating Services Act, 2012 (Act No. 24 of 2012)
