@@ -1,0 +1,34 @@
+SCHEDULE 2
+R'000 R'000 R'000
+Eastern Cape 72 230 960 72 230 960 -
+Free State 31 107 440 31 107 440 -
+Gauteng 120 041 881 120 041 881 -
+KwaZulu-Natal 114 509 371 48 500 114 557 871
+Limpopo 64 055 553 64 055 553 -
+Mpumalanga 45 961 922 45 961 922 -
+Northern Cape 14 942 081 14 942 081 -
+North West 39 540 134 39 540 134 -
+Western Cape 58 367 447 58 367 447 -
+TOTAL 560 756 789 48 500 560 805 289
+EQUITABLE DIVISION OF REVENUE RAISED NATIONALLY AMONG THE
+THREE SPHERES OF GOVERNMENT
+DETERMINATION OF EACH PROVINCE'S EQUITABLE SHARE OF THE
+PROVINCIAL SPHERE'S SHARE OF REVENUE RAISED NATIONALLY
+(as a direct charge against the National Revenue Fund)
+Province
+Spheres of Government 2022/23
+Main
+Allocation
+2022/23
+Main
+Allocation
+Column A
+Adjustment
+2022/23
+Adjusted
+Allocation
+Column A
+Adjustment
+2022/23
+Adjusted
+Allocation
