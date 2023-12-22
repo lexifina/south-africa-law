@@ -1,0 +1,8 @@
+# s. 28
+28. Section 80 of the Tax Administration Act, 2011, is hereby amended by the
+substitution in subsection (1) for paragraph (a)(iii) of the following paragraph:
+‘‘(iii) the pricing of goods or services supplied by or rendered to a connected
+person or associated enterprise, as defined in section 31 of the Income Tax
+Act, in relation to the ‘applicant’ or a ‘class member’;’’.
+Amendment of section 95 of Act 28 of 2011, as amended by section 29 of Act 24 of
+2020 and section 19 of Act 21 of 2021
