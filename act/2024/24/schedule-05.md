@@ -1,0 +1,37 @@
+SCHEDULE 3
+DETERMINATION OF EACH MUNICIPALITY'S EQUITABLE SHARE OF THE LOCAL
+GOVERNMENT SPHERE'S SHARE OF REVENUE RAISED NATIONALLY
+National Financial Year
+Column A Column B
+Forward Estimates
+2025/26 2026/27
+R'000 R'000 R'000
+Number Municipality 2024/25
+NORTH WEST
+B NW371 Moretele 469 371 477 865 478 895
+B NW372 Madibeng 1 123 765 1 183 885 1 241 275
+B NW373 Rustenburg 1 150 861 1 241 678 1 341 033
+B NW374 Kgetlengrivier 138 118 144 312 149 753
+B NW375 Moses Kotane 600 070 613 320 617 941
+C DC37 Bojanala Platinum District Municipality 407 135 417 302 426 154
+Total: Bojanala Platinum Municipalities 3 889 320 4 078 362 4 255 051
+B NW381 Ratlou 168 819 167 896 162 693
+B NW382 Tswaing 159 987 161 108 158 923
+B NW383 Mafikeng 379 249 383 925 381 330
+B NW384 Ditsobotla 184 896 189 068 190 426
+B NW385 Ramotshere Moiloa 244 093 243 361 236 632
+C DC38 Ngaka Modiri Molema District Municipality 1 110 786 1 176 209 1 245 822
+Total: Ngaka Modiri Molema Municipalities 2 247 830 2 321 567 2 375 826
+B NW392 Naledi 72 532 74 254 74 957
+B NW393 Mamusa 75 763 76 157 74 962
+B NW394 Greater Taung 257 199 254 523 244 817
+B NW396 Lekwa-Teemane 68 806 69 756 69 486
+B NW397 Kagisano-Molopo 161 140 159 698 153 963
+C DC39 Dr Ruth Segomotsi Mompati District Municipality 507 253 535 249 563 942
+Total: Dr Ruth Segomotsi Mompati Municipalities 1 142 693 1 169 637 1 182 127
+B NW403 City of Matlosana 641 421 683 738 727 597
+B NW404 Maquassi Hills 182 628 188 755 193 092
+B NW405 JB Marks 411 298 439 697 469 577
+C DC40 Dr Kenneth Kaunda District Municipality 218 309 224 759 231 200
+Total: Dr Kenneth Kaunda Municipalities 1 453 656 1 536 949 1 621 466
+Total: North West Municipalities 8 733 499 9 106 515 9 434 470
