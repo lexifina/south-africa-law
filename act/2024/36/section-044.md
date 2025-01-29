@@ -1,0 +1,4 @@
+# s. 44
+44. Audit means a systematic, independent and documented process for obtaining audit
+evidence and evaluating it objectively to determine the extent to which audit
+criteria are fulfilled.
