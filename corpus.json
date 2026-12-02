@@ -1,0 +1,17 @@
+{
+ "corpus": "za/national/acts",
+ "path": "south-africa/national/acts",
+ "acts": 195,
+ "future_branch": "future",
+ "publisher": "Government of South Africa (GCIS gov.za; Department of Justice)",
+ "name": "South Africa",
+ "code": "ZA",
+ "language": "en",
+ "coverage": "195 acts, 233 dated versions from 1993-07-02 to 2026-06-26",
+ "history": "in-force",
+ "history_from": "1993-07-02",
+ "record_to": "2026-11-04",
+ "checked_on": "2026-11-04",
+ "record_note": "Publisher: Government of South Africa (GCIS gov.za; Department of Justice).",
+ "in_force_trailer": "In-force"
+}
