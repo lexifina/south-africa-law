@@ -1,17 +1,17 @@
 {
  "corpus": "za/national/acts",
  "path": "south-africa/national/acts",
- "acts": 195,
+ "acts": 1918,
  "future_branch": "future",
  "publisher": "Government of South Africa (GCIS gov.za; Department of Justice)",
  "name": "South Africa",
  "code": "ZA",
  "language": "en",
- "coverage": "195 acts, 233 dated versions from 1993-07-02 to 2026-06-26",
+ "coverage": "1,918 acts (the Constitution and 1,917 Acts of Parliament) dated from 1912 to 2026",
  "history": "in-force",
- "history_from": "1993-07-02",
- "record_to": "2026-11-04",
- "checked_on": "2026-11-04",
+ "history_from": "1912-05-22",
+ "record_to": "2026-12-06",
+ "checked_on": "2026-12-06",
  "record_note": "Publisher: Government of South Africa (GCIS gov.za; Department of Justice).",
  "in_force_trailer": "In-force"
 }
